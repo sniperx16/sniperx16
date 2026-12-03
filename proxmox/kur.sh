@@ -5,7 +5,7 @@
 #
 #  Kullanım:
 #     ./kur.sh depo                 # ücretsiz güncelleme deposu + güncelleme
-#     ./kur.sh yedek-disk           # 256 GB diski "yedek" alanı yapar (SİLER!)
+#     ./kur.sh yedek-disk           # (ikinci disk varsa) onu "yedek" alanı yapar (SİLER!)
 #     ./kur.sh ha                   # Home Assistant OS sanal makinesi (VM 100)
 #     ./kur.sh jarvis               # Ubuntu + OpenJarvis sanal makinesi (VM 101)
 #     ./kur.sh yedekleme            # her gece 03:00 otomatik yedek
@@ -208,17 +208,22 @@ EOF
 
 # ---------------------------------------------------------------------
 adim_yedekleme() {
-  pvesm status 2>/dev/null | awk '{print $1}' | grep -qx yedek \
-    || dur "Önce './kur.sh yedek-disk' çalıştır."
-  if pvesh get /cluster/backup --output-format json 2>/dev/null | grep -q '"storage":"yedek"'; then
+  # İkinci disk ("yedek") varsa oraya, yoksa sistem diskindeki "local" alanına yedekler
+  local hedef=yedek tut=7
+  if ! pvesm status 2>/dev/null | awk '{print $1}' | grep -qx yedek; then
+    hedef=local; tut=3
+    sari "İkinci disk yok: yedekler aynı diske (local) alınacak, son $tut gün tutulacak."
+    sari "Not: disk arızasında bu yedekler de gider; ayda bir bilgisayarına kopyala."
+  fi
+  if pvesh get /cluster/backup --output-format json 2>/dev/null | grep -q '"comment":"Ev Jarvis'"'"'i gece yedegi"'; then
     yesil "Gece yedeği zaten tanımlı, atlanıyor."; return
   fi
   pvesh create /cluster/backup \
-    --schedule "03:00" --storage yedek --all 1 \
+    --schedule "03:00" --storage "$hedef" --all 1 \
     --mode snapshot --compress zstd \
-    --prune-backups "keep-last=7" --enabled 1 \
+    --prune-backups "keep-last=$tut" --enabled 1 \
     --comment "Ev Jarvis'i gece yedegi"
-  yesil "Her gece 03:00'te tüm sanal makineler yedeklenecek (son 7 gün tutulur)."
+  yesil "Her gece 03:00'te tüm sanal makineler '$hedef' alanına yedeklenecek (son $tut gün)."
 }
 
 # ---------------------------------------------------------------------

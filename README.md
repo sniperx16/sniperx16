@@ -63,7 +63,7 @@ cp jarvis.env.ornek jarvis.env && nano jarvis.env      # IP'leri, şifreyi, MAC'
 chmod +x proxmox/kur.sh openjarvis/kur.sh
 
 ./proxmox/kur.sh depo          # (4.1) güncellemeler – bittikten sonra: reboot
-./proxmox/kur.sh yedek-disk    # (4.2) 256 GB disk → "yedek"  (EVET yazarak onaylarsın)
+# ./proxmox/kur.sh yedek-disk  # (4.2) sadece ikinci disk varsa; tek SSD ise atla
 ./proxmox/kur.sh ha            # (5)   Home Assistant VM
 ./proxmox/kur.sh jarvis        # (6)   Ubuntu VM (kurulum ekranı yok, otomatik)
 ./proxmox/kur.sh yedekleme     # (9)   her gece 03:00 yedek

@@ -62,7 +62,7 @@ cd /root/jarvis-ev && cp jarvis.env.ornek jarvis.env && nano jarvis.env
 ```bash
 chmod +x proxmox/kur.sh openjarvis/kur.sh
 ./proxmox/kur.sh depo        # bitince: reboot  (sonra tekrar Shell → cd /root/jarvis-ev)
-./proxmox/kur.sh yedek-disk  # ~238 GB olan diski seç, EVET yaz
+# ./proxmox/kur.sh yedek-disk  # SADECE ikinci disk varsa (tek SSD ise bu satırı atla)
 ./proxmox/kur.sh ha
 ./proxmox/kur.sh jarvis
 ./proxmox/kur.sh yedekleme
