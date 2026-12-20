@@ -1,4 +1,4 @@
-# Şirket Mezarlığı: 1. hafta Shortları
+# Şirket Mezarlığı: 1. hafta videoları
 
 35 Short var: 7 gün, her gün 5 Short. Dosya adları şöyle okunur: `şirket-saat-tür.mp4`. Gün 1 Nokia, Gün 2 Blockbuster, Gün 3 Kodak, Gün 4 BlackBerry, Gün 5 Yahoo, Gün 6 MySpace, Gün 7 Toys"R"Us.
 
@@ -7,7 +7,7 @@
 | 08:30 | Biliyor muydun  | `<Şirket> hakkında kimsenin bilmediği şey 🪦 #shorts`   |
 | 12:30 | Şok rakam       | `<Rakam>: <Şirket>'nın çöküşü tek rakamda #shorts`      |
 | 16:00 | Kötü karar      | `<Şirket>'nın en pahalı kararı #shorts`                 |
-| 19:00 | Uzun video      | SEO paketindeki başlık (Nokia: `nokia-1900-uzun.mp4`)   |
+| 19:00 | Uzun video      | SEO paketindeki başlık (`<şirket>-1900-uzun.mp4`)        |
 | 21:00 | Fragman         | `<Şirket> nasıl öldü? Tam hikâye kanalda #shorts`       |
 | 23:00 | Tartışma        | `Sen olsan ne yapardın? #shorts`                        |
 
@@ -23,8 +23,23 @@
 | 6 | `myspace-0830-biliyor-muydun.mp4` | `myspace-1230-sok-rakam.mp4` | `myspace-1600-kotu-karar.mp4` | `myspace-2100-fragman.mp4` | `myspace-2300-tartisma.mp4` |
 | 7 | `toysrus-0830-biliyor-muydun.mp4` | `toysrus-1230-sok-rakam.mp4` | `toysrus-1600-kotu-karar.mp4` | `toysrus-2100-fragman.mp4` | `toysrus-2300-tartisma.mp4` |
 
+## Uzun videolar (19:00, 16:9)
+
+Her uzun videonun yanında iki dosya var: `-kucukresim.png` (1280×720 küçük resim) ve `-bolumler.txt` (açıklamaya yapıştırılacak bölüm zamanları).
+
+| Gün | Video | Süre |
+|-----|-------|------|
+| 1 | `nokia-1900-uzun.mp4` | 10:10 |
+| 2 | `blockbuster-1900-uzun.mp4` | 9:46 |
+| 3 | `kodak-1900-uzun.mp4` | 9:17 |
+| 4 | `blackberry-1900-uzun.mp4` | 9:41 |
+| 5 | `yahoo-1900-uzun.mp4` | 9:48 |
+| 6 | `myspace-1900-uzun.mp4` | 9:17 |
+| 7 | `toysrus-1900-uzun.mp4` | 9:24 |
+
 ## Notlar
 
 - Seslendirmede Microsoft'un ücretsiz "Ahmet" sesi (edge-tts) kullanıldı. Para kazanma başvurusundan önce kendi sesinle yeniden seslendirmen önerilir.
-- Videolar doorlessai/explainer-video motoruyla 1080×1920, 30 fps olarak render edildi. Ses -14 LUFS'e göre ayarlandı.
+- Videolar doorlessai/explainer-video motoruyla 30 fps olarak render edildi: Shortlar 1080×1920, uzun videolar 1920×1080. Ses -14 LUFS'e göre ayarlandı.
 - Shortlar her akşam 19:00'daki uzun videoya yönlendirir. Uzun videoyu yüklemeden 21:00 ve 23:00 Shortlarını yayınlama.
+- Uzun videolarda yabancı isimler (Blockbuster, Netflix, Zuckerberg, Toys"R"Us vb.) sesin doğru okuması için Türkçe telaffuzla yazıldı. Yüklemeden önce dinleyip kontrol et.
