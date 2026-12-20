@@ -7,7 +7,7 @@
 | 08:30 | Biliyor muydun  | `<Şirket> hakkında kimsenin bilmediği şey 🪦 #shorts`   |
 | 12:30 | Şok rakam       | `<Rakam>: <Şirket>'nın çöküşü tek rakamda #shorts`      |
 | 16:00 | Kötü karar      | `<Şirket>'nın en pahalı kararı #shorts`                 |
-| 19:00 | Uzun video      | (uzun video, SEO paketindeki başlık)                    |
+| 19:00 | Uzun video      | SEO paketindeki başlık (Nokia: `nokia-1900-uzun.mp4`)   |
 | 21:00 | Fragman         | `<Şirket> nasıl öldü? Tam hikâye kanalda #shorts`       |
 | 23:00 | Tartışma        | `Sen olsan ne yapardın? #shorts`                        |
 
