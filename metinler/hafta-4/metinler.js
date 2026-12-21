@@ -289,10 +289,14 @@ Kontak anahtarı: Saab'larda anahtar, iki ön koltuğun arasındaki konsoldaydı
 
 Turbo: 1978'de Saab 99 Turbo tanıtıldı. Turbo motorlar o yıllarda daha çok yarış arabalarında kullanılıyordu. Saab, turboyu günlük kullanılan bir aile arabasına koydu ve turbonun yaygınlaşmasında öncü rol oynadı.
 
+Ralli: 60'ların başında küçük Saab 96, dünyanın en zorlu rallilerinde kendinden çok daha güçlü arabalarla yarıştı. İsveçli pilot Erik Carlsson, bu arabayla Monte Carlo Rallisi'ni iki yıl üst üste kazandı. Önden çekişli küçük Saab, buzlu virajlarda devleri geride bırakıyordu.
+
 Ve her şeyin üstünde bir felsefe vardı. Saab sahipleri mimarlar, öğretmenler, mühendisler gibi farklı olmayı seven insanlar olarak bilinirdi. Saab, kalabalığın değil, kendi yolunu seçenlerin arabasıydı.`],
 [`Küçük ama pahalı`,`Ama farklı olmak pahalıydı.
 
 Saab küçük bir otomobil üreticisiydi. Yılda yaklaşık 100 bin araba civarında satıyordu. Oysa yeni bir model geliştirmenin maliyeti, milyonlarca araba satan devlerinkinden pek farklı değildi.
+
+Markanın simgesi Saab 900 oldu. 1978'de çıktı ve yıllarca neredeyse aynı tasarımla üretildi. Özellikle üstü açık versiyonu Amerika'da çok sevildi. Ama bir modeli bu kadar uzun süre üretmek, yeni modellere yatırım yapacak paranın kısıtlı olduğunun da bir işaretiydi.
 
 80'lerin sonunda Saab zorlanıyordu. Ve bir ortak aradı.
 
@@ -303,7 +307,7 @@ Kâğıt üzerinde bu bir kurtuluştu. Saab'ın arkasında artık dünyanın en 
 
 Maliyetleri düşürmek için Saab modelleri, General Motors'un diğer arabalarıyla ortak parçalar ve ortak altyapılar kullanmaya başladı. Bu mantıklıydı. Ama Saab'ı Saab yapan şeyler yavaş yavaş kayboldu.
 
-Bazı örnekler hayranları çileden çıkardı. Bir Saab modeli, aslında bir Japon arabasının üzerine Saab logosu takılmış haliydi. Bir diğeri bir Amerikan arazi aracının Saab kılığına sokulmuş versiyonuydu. Hayranlar bu arabalara alaycı lakaplar taktı.
+Bazı örnekler hayranları çileden çıkardı. Bir Saab modeli, aslında bir Japon arabasının üzerine Saab logosu takılmış haliydi. Bir diğeri bir Amerikan arazi aracının Saab kılığına sokulmuş versiyonuydu. Hayranlar bu arabalara alaycı lakaplar taktı. Japon arabasından türeyen modele "Saabaru" dendi.
 
 Bu arada Saab, General Motors'a yıllar boyunca zarar ettirdi. Raporlara göre General Motors döneminde Saab'ın kâr ettiği yıl sayısı çok azdı.
 
