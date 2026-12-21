@@ -29,17 +29,17 @@ Her uzun videonun yanında iki dosya var: `-kucukresim.png` (1280×720 küçük 
 
 | Gün | Video | Süre |
 |-----|-------|------|
-| 1 | `nokia-1900-uzun.mp4` | 10:10 |
-| 2 | `blockbuster-1900-uzun.mp4` | 9:46 |
-| 3 | `kodak-1900-uzun.mp4` | 9:17 |
-| 4 | `blackberry-1900-uzun.mp4` | 9:41 |
-| 5 | `yahoo-1900-uzun.mp4` | 9:48 |
-| 6 | `myspace-1900-uzun.mp4` | 9:17 |
-| 7 | `toysrus-1900-uzun.mp4` | 9:24 |
+| 1 | `nokia-1900-uzun.mp4` | 9:13 |
+| 2 | `blockbuster-1900-uzun.mp4` | 8:56 |
+| 3 | `kodak-1900-uzun.mp4` | 8:30 |
+| 4 | `blackberry-1900-uzun.mp4` | 8:51 |
+| 5 | `yahoo-1900-uzun.mp4` | 8:54 |
+| 6 | `myspace-1900-uzun.mp4` | 8:28 |
+| 7 | `toysrus-1900-uzun.mp4` | 8:33 |
 
 ## Notlar
 
-- Seslendirmede Microsoft'un ücretsiz "Ahmet" sesi (edge-tts) kullanıldı. Para kazanma başvurusundan önce kendi sesinle yeniden seslendirmen önerilir.
+- Seslendirme kesintisiz anlatımla yenilendi: Microsoft'un ücretsiz "Ahmet" sesi (edge-tts), normal hızda (+%0). Cümleler artık tek parça okunuyor, kelime kelime kesilmiyor. Para kazanma başvurusundan önce kendi sesinle yeniden seslendirmen yine de önerilir.
 - Videolar doorlessai/explainer-video motoruyla 30 fps olarak render edildi: Shortlar 1080×1920, uzun videolar 1920×1080. Ses -14 LUFS'e göre ayarlandı.
 - Shortlar her akşam 19:00'daki uzun videoya yönlendirir. Uzun videoyu yüklemeden 21:00 ve 23:00 Shortlarını yayınlama.
 - Uzun videolarda yabancı isimler (Blockbuster, Netflix, Zuckerberg, Toys"R"Us vb.) sesin doğru okuması için Türkçe telaffuzla yazıldı. Yüklemeden önce dinleyip kontrol et.

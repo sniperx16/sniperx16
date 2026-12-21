@@ -29,18 +29,18 @@ Her uzun videonun yanında iki dosya var: `-kucukresim.png` (1280×720 küçük 
 
 | Gün | Video | Süre |
 |-----|-------|------|
-| 1 | `theranos-1900-uzun.mp4` | 9:39 |
-| 2 | `ftx-1900-uzun.mp4` | 9:29 |
-| 3 | `enron-1900-uzun.mp4` | 9:26 |
-| 4 | `wirecard-1900-uzun.mp4` | 9:42 |
-| 5 | `madoff-1900-uzun.mp4` | 9:55 |
-| 6 | `wework-1900-uzun.mp4` | 9:17 |
-| 7 | `fyre-1900-uzun.mp4` | 9:34 |
+| 1 | `theranos-1900-uzun.mp4` | 8:48 |
+| 2 | `ftx-1900-uzun.mp4` | 8:39 |
+| 3 | `enron-1900-uzun.mp4` | 8:33 |
+| 4 | `wirecard-1900-uzun.mp4` | 8:51 |
+| 5 | `madoff-1900-uzun.mp4` | 9:02 |
+| 6 | `wework-1900-uzun.mp4` | 8:32 |
+| 7 | `fyre-1900-uzun.mp4` | 8:46 |
 
 ## Notlar
 
 - 08:30 ve 21:00 Shortları akşam 19:00'daki uzun videoya yönlendiriyor. Uzun videoyu yüklemeden 21:00 ve 23:00 Shortlarını yayınlama.
-- Seslendirmede Microsoft'un ücretsiz "Ahmet" sesi (edge-tts) kullanıldı. Para kazanma başvurusundan önce kendi sesinle yeniden seslendirmen önerilir.
+- Seslendirme kesintisiz anlatımla yenilendi: Microsoft'un ücretsiz "Ahmet" sesi (edge-tts), normal hızda (+%0). Cümleler artık tek parça okunuyor, kelime kelime kesilmiyor. Para kazanma başvurusundan önce kendi sesinle yeniden seslendirmen yine de önerilir.
 - Yabancı isimler (Theranos, FTX, Wirecard, Deutsche Bank, Madoff, Nasdaq, Wall Street, WeWork, Fyre) sesin doğru okuması için Türkçe telaffuzla yazıldı. Yüklemeden önce dinleyip kontrol et.
 - Hukuki dikkat: Yalnızca mahkeme kararıyla kesinleşen suçlar (Holmes, Madoff, FTX davası) kesin dille anlatılıyor. Wirecard yöneticisi ve Fyre tanıtımı gibi konularda "raporlara göre", "anlatıldı" dili korunmalı.
 - Uzun videolarda da yabancı isimler (Financial Times, BaFin, EY, Bernard, FBI, Adam Neumann, SoftBank, Billy McFarland, Exuma vb.) Türkçe telaffuzla yazıldı. Yüklemeden önce dinleyip kontrol et.
