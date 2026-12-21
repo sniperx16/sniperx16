@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Şirket Mezarlığı 4. hafta</title>
+<meta name="claude:search" content="Şirket Mezarlığı adlı YouTube kanalının dördüncü haftalık yayın planı: efsane markalar haftası: her gün bir uzun video ve beş Shorts, saat saat. Her gün için başlık, küçük resim taslağı, açılış kancası, bölüm akışı, uzun videonun açılır tam metni ve kopyalanabilir Shorts metinleri var. Gece mezarlığı temalı, koyu, mezar taşı çizimli bir içerik takvimi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#121418;--band:#181b21;--stone:#2b2f37;--line:#343943;--ink:#eeece6;--mut:#a9abb1;--red:#e5322d;--moon:#f3eedf}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:1.05;margin:0;letter-spacing:.01em}
+h1{font-size:clamp(36px,6vw,52px)}
+h2{font-size:clamp(30px,4.6vw,44px)}
+h3{font-size:clamp(22px,3vw,30px)}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.hero{position:relative;padding-bottom:0;background:linear-gradient(#0b1020,#151a2a 55%,var(--bg))}
+.hero .wrap{position:relative;z-index:1}
+.lead{font-size:clamp(17px,2vw,20px);color:var(--mut);max-width:60ch;margin-top:14px}
+.lead b{color:var(--ink)}
+.figs{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:24px}
+.figs div{font-size:14px;color:var(--mut)}
+.figs strong{display:block;font:400 clamp(34px,5vw,46px)/1 Anton,Impact,sans-serif;color:var(--ink)}
+.figs .r strong{color:var(--red)}
+#yard{display:block;width:100%;height:clamp(220px,34vw,400px);margin-top:12px}
+#yard a{cursor:pointer}
+#yard a:hover .st,#yard a:focus .st{fill:#4a505b}
+nav{position:sticky;top:0;z-index:5;background:rgba(18,20,24,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:6px;padding:10px max(5vw,16px);max-width:1240px;margin:0 auto}
+nav a{flex:none;color:var(--ink);text-decoration:none;padding:10px 14px;border-radius:999px;background:var(--stone);font-weight:600;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover,nav a:focus-visible{background:var(--red);outline:none}
+.scroll{overflow-x:auto}
+.rule{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:2px;margin-top:22px;border-radius:12px;overflow:hidden}
+.rule div{background:var(--stone);padding:14px 16px}
+.rule div.l{background:var(--red)}
+.rule b{display:block;font:400 26px/1.1 Anton,Impact,sans-serif}
+.rule span{font-size:14px;color:var(--mut)}
+.rule .l span{color:#ffe6e4}
+.day{border-top:1px solid var(--line)}
+.day:nth-child(even){background:var(--band)}
+.dh{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin-bottom:22px}
+.dh .tag{color:var(--red);font-weight:700;font-size:15px}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,3vw,40px);align-items:start}
+@media(max-width:820px){.top{grid-template-columns:minmax(0,1fr)}}
+.thumb svg{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.thumb p{font-size:14px;color:var(--mut);margin-top:10px}
+.ttl{font-size:clamp(20px,2.4vw,24px);font-weight:700;line-height:1.25}
+.hook{margin:16px 0 0;padding:16px 18px;background:var(--stone);border-radius:12px;font-size:17px}
+.hook small{display:block;color:var(--red);font-weight:700;font-size:14px;margin-bottom:4px}
+.beats{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+.beats li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;font-size:16px}
+.beats li b{color:var(--moon)}
+@media(max-width:480px){.beats li{grid-template-columns:minmax(0,1fr);gap:0}}
+.sched{margin-top:30px;display:grid;gap:10px}
+.slot{display:grid;grid-template-columns:5.2em minmax(0,1fr) auto;gap:14px;align-items:start;background:var(--stone);border-radius:12px;padding:14px 16px}
+.slot.long{background:var(--red)}
+.slot time{font:400 24px/1.1 Anton,Impact,sans-serif}
+.slot .k{font-weight:700;font-size:14px;color:var(--moon);margin-bottom:2px}
+.slot.long .k{color:#fff}
+.slot p{font-size:16px}
+.slot button{font:600 14px Inter,sans-serif;color:var(--ink);background:transparent;border:1px solid #5a606b;border-radius:999px;padding:0 14px;min-height:44px;cursor:pointer}
+.slot button:hover{background:#3a3f49}
+.slot button:focus-visible,nav a:focus-visible{outline:3px solid var(--moon);outline-offset:2px}
+@media(max-width:600px){.slot{grid-template-columns:minmax(0,1fr)}.slot button{justify-self:start}}
+.full{margin-top:28px;background:var(--stone);border-radius:12px;border-left:4px solid var(--red)}
+.full summary{cursor:pointer;padding:16px 18px;min-height:44px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;font:400 22px/1.2 Anton,Impact,sans-serif}
+.full summary em{font:400 14px Inter,sans-serif;color:var(--mut);font-style:normal}
+.full summary:focus-visible{outline:3px solid var(--moon);outline-offset:2px}
+.fb{padding:0 18px 20px;max-width:72ch}
+.fb h4{font:400 20px/1.2 Anton,Impact,sans-serif;color:var(--red);margin:22px 0 8px}
+.fb p{font-size:17px;margin:0 0 12px}
+.fb button{font:600 14px Inter,sans-serif;color:var(--ink);background:var(--red);border:0;border-radius:999px;padding:0 18px;min-height:44px;cursor:pointer}
+.fb button:focus-visible{outline:3px solid var(--moon);outline-offset:2px}
+footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
+footer p+p{margin-top:8px}
+</style>
+</head>
+<body>
+<header class="band hero">
+  <div class="wrap">
+    <h1>Bu hafta 7 efsane marka toprağa veriliyor</h1>
+    <p class="lead"><b>Şirket Mezarlığı</b> kanalının 4. haftası, efsane markalar (havayolu, mağaza zinciri, anlık fotoğraf, sesten hızlı uçak, otomobil, holding, banka): her gün 1 uzun video ve 5 Shorts. Başlık, küçük resim, 7 uzun videonun tam metni ve 35 Shorts metni hazır. Senin işin seslendirmek.</p>
+    <div class="figs">
+      <div><strong>7</strong>uzun video</div>
+      <div><strong>35</strong>Shorts</div>
+      <div class="r"><strong>19:00</strong>her gün ana yayın</div>
+    </div>
+  </div>
+  <svg id="yard" role="img" aria-label="Gece mezarlığında 4. haftanın yedi efsane markasının mezar taşları"></svg>
+</header>
+
+<nav aria-label="Günler"><div class="scroll" id="nav"></div></nav>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Her günün akışı aynı</h2>
+    <p class="lead">Shorts'lar o günün uzun videosundan çıkar. Tek araştırmadan 6 içerik elde edersin. Aralar en az 2 saat, böylece Shorts'lar birbirinin izlenmesini düşürmez.</p>
+    <div class="rule" id="rule"></div>
+  </div>
+</section>
+
+<main id="days"></main>
+
+<footer class="band">
+  <div class="wrap">
+    <p>Rakamlar kamuya açık haberlerden alınmış yaklaşık değerlerdir. Seslendirmeden önce her videonun kaynaklarını açıklamaya ekle.</p>
+    <p>Not: Pebble metni 2025 gelişmeleriyle bitiyor. Yeni saatlerin güncel durumunu yayından önce kontrol et. Gerçek kişilerle ilgili iddialarda "raporlara göre" ve "anlatılana göre" kalıplarını silme.</p>
+    <p>Kural: ses senin sesin olacak, her videoda Mezarcı'nın kendi yorumu olacak. YouTube'un seri üretim içerik kuralına takılmamanın yolu bu.</p>
+  </div>
+</footer>
+
+<script src="metinler.js"></script>
+<script>
+{
+const M=window.M||[];
+const D=[
+{n:`Pan Am`,y:`1927 – 1991`,c:`#4aa8ff`,th:[`GÖKYÜZÜNÜN`,`KRALI`],
+t:`Ay'a Bilet Satan Havayolu Nasıl Battı? | Pan Am'in Çöküşü`,
+h:`Mezarlıkta bugün yeni bir taş var. Bu havayolu okyanusları ilk aşanlardan biriydi. Jet çağını başlattı, dev Jumbo Jet'i ilk uçuranlardan oldu. Logosu bir dönem dünyanın en tanınan işaretlerinden biriydi. Hatta Ay'a gitmek için bekleme listesi bile tuttu. Ama 1991'in sonunda, son uçağı indiğinde geri dönecek bir evi kalmamıştı.`,
+b:[[`Yükseliş`,`1927'de Key West'ten Havana'ya posta taşıyarak başlıyor. Okyanus aşırı uçuşlarda öncü oluyor.`],
+[`Zirve`,`1958'de jet çağı, 1970'te Jumbo Jet. Pan Am, uluslararası uçuşun adeta kendisi.`],
+[`Çatlak`,`Dış hatlarda dev ama ABD içinde neredeyse hiç iç hat ağı yok. Yolcuyu besleyecek bir evi yok.`],
+[`Çöküş`,`1978 serbestleşmesi, pahalı National Airlines alımı, petrol krizleri. Şirket varlıklarını satarak ayakta kalıyor.`],
+[`Ölüm`,`Aralık 1988'de Lockerbie faciası. 1991'de iflas ve son uçuş.`],
+[`Ders`,`Sadece vitrinin parlak olması yetmez. Evin olmazsa, en uzak uçuş bile seni kurtarmaz.`]],
+s:[
+`Pan Am bir dönem Ay'a uçuş için bekleme listesi tuttu. 1968'den itibaren insanlar, bir gün Ay'a gidecek ilk ticari uçuşa yer ayırttı. Anlatılanlara göre listeye 90 binden fazla kişi yazıldı. Ay'a gidemediler. Pan Am ise bir gün kendi evine bile dönemedi. Tam hikâye bu akşam 19:00'da.`,
+`1970'te Jumbo Jet'le ilk ticari uçuşu yapan havayolu Pan Am'di. 18 yıl sonra, Aralık 1988'de Lockerbie üzerinde bir Pan Am uçağı bombayla düşürüldü. 270 kişi hayatını kaybetti. Ocak 1991'de şirket iflas başvurusu yaptı. Aralık 1991'de son uçuşunu yaptı. Bir efsanenin sonu kanalda.`,
+`1978'de ABD havacılığı serbestleşti. Pan Am'in sorunu açıktı: Dünyanın her yerine uçuyordu ama kendi ülkesinde yolcu toplayacak iç hat ağı yoktu. Çözüm olarak National Airlines'ı satın aldı. Raporlara göre pahalı bir alımdı ve iki şirketi birleştirmek beklenenden zor oldu. Borç büyüdü, şirket uçaklarını, binasını, rotalarını satmaya başladı.`,
+`Ekim 1958. New York'tan Paris'e bir Boeing 707 kalkıyor. Pan Am, Amerika'nın jet çağını başlatan şirketlerden biri oluyor. Gökyüzünün kralı. Peki bu kral nasıl tahtını kaybetti? Pan Am'in çöküşü şimdi kanalda.`,
+`Bir soru: Eskiden uçak yolculuğu bir lükstü. Takım elbise, porselen tabak, geniş koltuk. Bugün herkes uçabiliyor ama dizlerimiz koltuğa değiyor. Sen hangisini seçerdin? Pahalı ama lüks mü, ucuz ama sıkışık mı? Yorumlara yaz.`]},
+
+{n:`Polaroid`,y:`1937 – 2001`,c:`#ffb347`,th:[`ANINDA`,`ÖLÜM`],
+t:`Fotoğrafı Anında Verdi, Geleceği Göremedi | Polaroid'in Çöküşü`,
+h:`Mezarlıkta bugün yeni bir taş var. Bu şirket fotoğrafı sihre çevirdi. Deklanşöre bas, bir dakika bekle, fotoğraf elinde. Kurucusu yüzlerce patentle dahi sayıldı. Dünyanın en büyük fotoğraf şirketini mahkemede yendi. Ama dijital fotoğraf geldiğinde, fotoğrafı anında veren şirket, geleceği zamanında göremedi.`,
+b:[[`Yükseliş`,`Edwin Land polarize filtrelerle başlıyor. 1943'te kızının bir sorusu anlık fotoğrafı doğuruyor.`],
+[`Zirve`,`1972'de SX-70. Fotoğraf gözünün önünde beliriyor. Polaroid bir kültür oluyor.`],
+[`Çatlak`,`Kâr makinede değil filmde. Şirket film satışına bağımlı hale geliyor.`],
+[`Çöküş`,`Dijital fotoğraf yükselirken Polaroid film modeline tutunuyor. Borçlar büyüyor.`],
+[`Ölüm`,`Ekim 2001'de iflas. 2008'de anlık film üretimi duruyor.`],
+[`Ders`,`Seni zengin eden model, seni gömen model olabilir. Geleceği gör, kendi işini kendin yık.`]],
+s:[
+`1943'te Edwin Land ailesiyle tatildeydi. Küçük kızının fotoğrafını çekti. Kızı sordu: Fotoğrafı neden hemen göremiyorum? Land bu soruyu kafasından atamadı. Birkaç yıl sonra dünyanın ilk anlık fotoğraf makinesini tanıttı. Bir çocuğun sorusu, dev bir şirket doğurdu. Tam hikâye bu akşam 19:00'da.`,
+`Edwin Land'in adına 500'den fazla patent vardı. Kodak anlık fotoğraf pazarına girdiğinde Polaroid dava açtı. Kodak kaybetti ve 1991'de yaklaşık 925 milyon dolar ödedi. Bu, dönemin en büyük patent tazminatlarından biriydi. Ama sadece on yıl sonra, 2001'de, Polaroid iflas etti. Nasıl? Kanalda.`,
+`1977'de Polaroid, Polavision adında anlık film kamerası çıkardı. Fikir parlaktı: Çek, birkaç dakikada izle. Ama görüntü kısaydı, sessizdi, sadece özel bir cihazda oynuyordu. Aynı dönemde video kameralar yükseliyordu. Polavision kısa sürede piyasadan çekildi ve şirkete büyük bir zarar bıraktı.`,
+`Ekim 2001. Fotoğrafı anında veren şirket iflas ediyor. 2008'de anlık film üretimi tamamen duruyor. Ama hikâye burada bitmiyor. Bir grup hayran, Hollanda'daki son fabrikayı kapanmaktan kurtarıyor. Polaroid'in ölümü ve tuhaf dirilişi şimdi kanalda.`,
+`Bir soru: Eskiden bir fotoğraf çekerdik ve o tekti. Bugün bir anı yakalamak için kırk fotoğraf çekip hiçbirine bakmıyoruz. Sence fotoğraf o zaman mı daha değerliydi, şimdi mi? Yorumlara yaz.`]},
+
+{n:`Sears`,y:`1893 – 2018`,c:`#3a7bd5`,th:[`AMAZON'DAN`,`ÖNCE`],
+t:`Amazon'dan 100 Yıl Önce Amazon'du | Sears Nasıl Battı?`,
+h:`Mezarlıkta bugün yeni bir taş var. Bu şirket, Amazon'dan yaklaşık yüz yıl önce Amerika'nın her evine katalogla ulaştı. İğneden eve kadar her şeyi sattı. Evet, ev. Dünyanın en yüksek binasını yaptırdı. İnternet alışverişini kimse bilmezken bir çevrim içi servise ortak oldu. Ama 2018'de, Amerika'nın en büyük mağaza zinciri olan bu şirket, iflas masasındaydı.`,
+b:[[`Yükseliş`,`Bir istasyon memuru saat satarak başlıyor. Katalog, uzak çiftliklere kadar her şeyi taşıyor.`],
+[`Zirve`,`Mağazalar, Sears Tower, ABD'nin en büyük perakendecisi.`],
+[`Çatlak`,`Sigorta, emlak, borsa aracılığı. Şirket her şeyi yapmaya çalışıyor, asıl işi gölgede kalıyor.`],
+[`Çöküş`,`Walmart ve indirim zincirleri öne geçiyor. İnternet erkenden elinde olmasına rağmen kaçıyor.`],
+[`Ölüm`,`2005'te Kmart ile birleşme. Mağazalar kapanıyor, 2018'de iflas.`],
+[`Ders`,`Geleceği ilk görmek yetmez, ona sahip çıkmak gerekir.`]],
+s:[
+`Sears bir dönem katalogla ev sattı. Kelimenin tam anlamıyla ev. 1908'den 1940'a kadar insanlar katalogdan bir ev seçti, parçalar trenle geldi, ev kutudan çıkıp kuruldu. Tahminlere göre 70 binden fazla Sears evi satıldı. Birçoğu bugün hâlâ ayakta. Şirket ise değil. Tam hikâye bu akşam 19:00'da.`,
+`1973'te Sears, Chicago'da dünyanın en yüksek binasını tamamladı: Sears Tower. Yıllarca dünyanın en yüksek binası olarak kaldı. Yaklaşık 45 yıl sonra, 2018'de, şirketin kendisi iflas başvurusu yaptı. Binanın adı çoktan değişmişti. Dev nasıl düştü? Kanalda.`,
+`1980'lerin başında Sears, bir borsa aracı kurumu ve bir emlak şirketi satın aldı. Amaç basitti: Müşteri mağazaya gelsin, çorabını da alsın, hisse senedini de. Şirket bankacılığa, sigortaya, emlağa yayıldı. Ama bu sırada asıl işi olan perakende geride kaldı. Rakipleri ise sadece tek bir şeye odaklandı: ucuz satmak.`,
+`1984. Sears ve IBM, ileride Prodigy adını alacak bir çevrim içi servis için güçlerini birleştiriyor. İnternetten alışveriş, haber, mesaj. Kimse bu kelimeleri bilmezken. Amazon'u yüz yıl önce icat eden şirket, interneti de erkenden yakaladı. Sonra elinden kaçırdı. Sears'ın çöküşü şimdi kanalda.`,
+`Bir soru: Çocukken gittiğin ve artık olmayan bir mağaza var mı? Benim için hep o çarşının köşesindeki oyuncakçıydı. Senin özlediğin kapanmış mağaza hangisi? Yorumlara yaz.`]},
+
+{n:`Concorde`,y:`1976 – 2003`,c:`#e6e9ef`,th:[`SESTEN`,`HIZLIYDI`],
+t:`Londra'dan New York'a 3,5 Saat. Neden Artık Uçmuyor? | Concorde`,
+h:`Mezarlıkta bugün yeni bir taş var. Ama bu sefer bir şirket değil, bir uçak. Sesin iki katı hızla uçtu. Londra'dan New York'a yaklaşık üç buçuk saatte gitti. Yerel saate göre, kalktığın saatten önce varabiliyordun. Uçağın kendisi bir mühendislik mucizesiydi. Peki neden bugün sesten hızlı yolcu uçağı yok?`,
+b:[[`Yükseliş`,`İngiltere ve Fransa güçlerini birleştiriyor. Hedef: sesten hızlı yolcu uçağı.`],
+[`Zirve`,`1976'da ticari uçuşlar başlıyor. Ünlülerin, iş insanlarının uçağı.`],
+[`Çatlak`,`Petrol krizi, ses patlaması yasakları. Havayolları siparişlerini iptal ediyor.`],
+[`Çöküş`,`Sadece 20 uçak üretiliyor. Bilet çok pahalı, uçak çok az, bakım çok zor.`],
+[`Ölüm`,`Temmuz 2000'de Paris'te kaza. 2003'te son uçuş.`],
+[`Ders`,`Mühendislik harikası olmak yetmez. Ürün, müşterinin ödeyebileceği bir fiyata inmeli.`]],
+s:[
+`Concorde ile Londra'dan sabah kalkıp New York'a yerel saatle kalktığın saatten önce inebiliyordun. Nasıl mı? Yolculuk yaklaşık üç buçuk saat sürüyordu, saat farkı ise beş saatti. Yani kâğıt üzerinde zamanda geriye gidiyordun. Böyle bir uçak neden bugün yok? Tam hikâye bu akşam 19:00'da.`,
+`Concorde saatte 2 bin kilometreden hızlı uçtu. Yaklaşık 18 kilometre yükseklikte, yolcular dünyanın kıvrımını görebiliyordu. Havayolları onlarca sipariş opsiyonu vermişti. Ama sonunda sadece 20 uçak üretildi, bunlardan 14'ü yolcu taşıdı. Bu mucize neden satmadı? Kanalda.`,
+`Ekonomide bir kavram var: Concorde yanılgısı. Bir şeye o kadar çok para harcamışsın ki, kârsız olduğunu bildiğin halde vazgeçemiyorsun. Adını bu uçaktan alıyor. Projenin maliyeti katlanarak büyüdü ama iki hükümet de geri adım atmadı. Batık maliyet, bugün iş dünyasında bu uçağın adıyla anılıyor.`,
+`25 Temmuz 2000. Paris yakınlarında bir Concorde kalkıştan kısa süre sonra düşüyor. 113 kişi hayatını kaybediyor. Sesten hızlı yolculuk çağının sonu yaklaşıyor. Concorde'un hikâyesi şimdi kanalda.`,
+`Bir soru: Bilet on kat pahalı olsa ama yolculuk yarı sürse, alır mıydın? Ben İstanbul'dan New York'a üç saatte gitmek için çok şey verirdim. Ama on kat? Bilmiyorum. Sen hız mı seçerdin, ucuz bilet mi? Yorumlara yaz.`]},
+
+{n:`Saab`,y:`1947 – 2011`,c:`#8fd3ff`,th:[`JETTEN`,`DOĞDU`],
+t:`Jet Yapanların Arabası Neden Yok Oldu? | Saab'ın Sonu`,
+h:`Mezarlıkta bugün yeni bir taş var. Bu arabalar savaş uçağı yapan bir şirketten doğdu. Tasarımları rüzgâr tünelinde şekillendi. Kontak anahtarı iki koltuğun arasındaydı. Sahipleri onu bir araba değil, bir karakter olarak gördü. Ama dev bir otomobil grubunun parçası olduğunda, farklı olan her şey yavaş yavaş silindi.`,
+b:[[`Yükseliş`,`İsveçli uçak üreticisi savaş sonrası arabaya yöneliyor. İlk otomobil 1949'da satışta.`],
+[`Zirve`,`Turbo, güvenlik, tuhaf ama akıllı tasarım. Sadık bir hayran kitlesi.`],
+[`Çatlak`,`Küçük üretim hacmi, yüksek maliyet. Saab tek başına ayakta kalmakta zorlanıyor.`],
+[`Çöküş`,`GM dönemi. Başka modellerin Saab rozetli kopyaları. Kimlik kayboluyor.`],
+[`Ölüm`,`GM iflas ediyor, Saab satılıyor, 2011'de fabrika duruyor ve iflas geliyor.`],
+[`Ders`,`Seni farklı yapan şeyi kaybedersen, herkesin arasında kaybolursun.`]],
+s:[
+`Saab aslında bir uçak şirketiydi. Savaş uçakları yapıyordu. İlk otomobilinin gövdesi rüzgâr tüneline bakılarak şekillendirildi. Kontak anahtarı direksiyonda değil, iki ön koltuğun arasındaydı. Arabaları kendi tuhaflığıyla sevildi. Peki bu karakter nasıl yok oldu? Tam hikâye bu akşam 19:00'da.`,
+`1990'da General Motors, Saab'ın otomobil bölümünün yarısını aldı. 2000'de tamamını. 2009'da GM'nin kendisi iflas başvurusu yaptı. 2010'da Saab, Hollandalı küçük bir spor araba üreticisi Spyker'e satıldı. Bir yıl sonra, 2011'de Saab iflas etti. Ne oldu? Kanalda.`,
+`GM döneminde Saab'ın bazı modelleri aslında başka arabalardı. Biri bir Japon modelinin, biri bir Amerikan SUV'unun rozet değiştirilmiş haliydi. Hayranlar buna bir isim taktı. Saab'ı Saab yapan tuhaflık, dev bir grubun maliyet tablolarında eriyordu. İnsanlar bir Saab almak istiyordu, Saab logolu başka bir şey değil.`,
+`Bahar 2011. Tedarikçilere ödeme yapılamıyor, İsveç'teki fabrikada bantlar duruyor. Çinli alıcılar devreye giriyor ama eski sahibi GM teknoloji lisansları nedeniyle karşı çıkıyor. Ve Aralık 2011'de son geliyor. Saab'ın sonu şimdi kanalda.`,
+`Bir soru: Eski bir Saab sahibiysen ya da çevrende varsa, onu en çok hangi özelliğiyle hatırlıyorsun? Koltukların arasındaki anahtar mı, turbo sesi mi, uçak gibi gösterge paneli mi? Yorumlara yaz.`]},
+
+{n:`Daewoo`,y:`1967 – 1999`,c:`#2b6fd6`,th:[`80 MİLYAR $`,`BORÇ`],
+t:`Tarihin En Büyük İflaslarından Biri | Daewoo Nasıl Battı?`,
+h:`Mezarlıkta bugün yeni bir taş var. Beş kişilik bir tekstil şirketi olarak başladı. Otuz yılda arabadan gemiye, televizyondan inşaata yüzlerce şirketi olan bir dev haline geldi. Türkiye'de de evlere, yollara girdi. Kurucusu "Dünya geniş, yapılacak çok iş var" dedi. Ama 1999'da bu dev, dünya tarihinin en büyük çöküşlerinden biriyle dağıldı.`,
+b:[[`Yükseliş`,`1967'de beş çalışan ve küçük bir sermayeyle tekstil ihracatı.`],
+[`Zirve`,`Batık şirketleri alıp ayağa kaldırma. Otomobil, gemi, elektronik.`],
+[`Çatlak`,`Büyüme borçla finanse ediliyor. Dünya yönetimi stratejisi.`],
+[`Çöküş`,`1997 Asya krizi. Herkes küçülürken Daewoo büyümeye devam ediyor.`],
+[`Ölüm`,`1999'da grup dağılıyor. Kurucu yurt dışına gidiyor, sonra mahkûm ediliyor.`],
+[`Ders`,`Borçla büyümek, büyüdüğünü sandığın en kolay yoldur.`]],
+s:[
+`Daewoo 1967'de kuruldu. Anlatılanlara göre başlangıç sermayesi yaklaşık 10 bin dolardı, ilk çalışan sayısı sadece beşti. Otuz yıl sonra yüzlerce şirketi ve dünyanın birçok ülkesinde fabrikası olan bir devdi. Ve iki yıl sonra yoktu. Tam hikâye bu akşam 19:00'da.`,
+`1999'da Daewoo grubunun borcunun yaklaşık 80 milyar dolar olduğu açıklandı. Bu, o güne kadarki en büyük şirket çöküşlerinden biriydi. Grubun yöneticileri muhasebe hileleri nedeniyle mahkûm edildi. Kurucusu ise yıllarca yurt dışında kaldı. Nasıl oldu? Kanalda.`,
+`1997'de Asya finans krizi patladı. Güney Kore'nin dev şirketleri küçülmeye, şirket satmaya başladı. Daewoo ise tam tersini yaptı: büyümeye devam etti, yeni şirketler aldı. Anlatılana göre içerideki inanç şuydu: Bu kadar büyük bir şirketi devlet batırmaz. Yanılıyorlardı.`,
+`Ekim 1999. Daewoo'nun kurucusu Kim Woo-choong ülkeden ayrılıyor. Yıllarca yurt dışında kalıyor. 2005'te Kore'ye döndüğünde havaalanında gözaltına alınıyor. Dünya geniş ama borç daha genişti. Daewoo'nun çöküşü şimdi kanalda.`,
+`Bir soru: 90'larda Türkiye'de birçok evde Daewoo vardı. Kimi televizyonuyla, kimi buzdolabıyla, kimi de yollardaki o arabalarla hatırlıyor. Senin evinde ya da hayatında hangi Daewoo vardı? Yorumlara yaz.`]},
+
+{n:`Lehman Brothers`,y:`1850 – 2008`,c:`#c9a227`,th:[`158 YIL`,`48 SAAT`],
+t:`158 Yıllık Banka Bir Hafta Sonunda Nasıl Battı? | Lehman Brothers`,
+h:`Mezarlıkta bugün yeni bir taş var. Bu banka iç savaştan, büyük buhrandan, iki dünya savaşından sağ çıktı. 158 yıl boyunca ayakta kaldı. Wall Street'in en büyük bankalarından biri oldu. Sonra Eylül 2008'de, tek bir hafta sonunda, kimse onu kurtarmayınca, Amerikan tarihinin en büyük iflasını yaşadı. Ve dünyayı da yanında sürükledi.`,
+b:[[`Yükseliş`,`1850'de Alabama'da pamuk tüccarı olarak başlayan üç kardeş.`],
+[`Zirve`,`Wall Street'in dev yatırım bankalarından biri. 2000'lerde rekor kârlar.`],
+[`Çatlak`,`Konut kredileri makinesi. Kaldıraç her yıl biraz daha yükseliyor.`],
+[`Çöküş`,`2008'de konut balonu sönüyor. Banka güven kaybediyor.`],
+[`Ölüm`,`Eylül 2008, kurtarma bulunamıyor. 15 Eylül'de iflas başvurusu.`],
+[`Ders`,`Borçla büyüyen kendi ağırlığı altında ezilir. Güven giderse 158 yıl bile yetmez.`]],
+s:[
+`Lehman Brothers 1850'de Alabama'da kuruldu. Üç kardeş pamuk ticaretiyle başladı. Banka iç savaşı, büyük buhranı ve iki dünya savaşını atlattı. Toplam 158 yıl ayakta kaldı. Ama bir hafta sonu dayanamadı. Tam hikâye bu akşam 19:00'da.`,
+`15 Eylül 2008. Lehman Brothers iflas başvurusu yapıyor. Bankanın varlıkları yaklaşık 639 milyar dolar. Bu, Amerikan tarihinin en büyük iflası. Yaklaşık 25 bin çalışan, sabah ofise gidip eşyalarını kutulara koyuyor. Nasıl bu noktaya gelindi? Kanalda.`,
+`2007'de Lehman'ın kaldıracı raporlara göre yaklaşık 30'a 1'di. Yani elindeki her 1 dolar için yaklaşık 30 dolarlık varlık taşıyordu. Bu, varlıkların değeri sadece yüzde 3-4 düşse, bankanın sermayesinin neredeyse silinmesi demekti. Ve konut fiyatları düşmeye başladı.`,
+`Cuma, 12 Eylül 2008. New York Merkez Bankası'nda Wall Street'in en güçlü isimleri toplanıyor. Gündem tek: Lehman'ı kim kurtaracak? Pazartesi sabahına kadar bir cevap bulunamazsa, dünya değişecek. Lehman'ın son hafta sonu şimdi kanalda.`,
+`Bir soru: 2008 krizi sana ya da ailene dokundu mu? Kimi işini kaybetti, kimi birikimini, kimi sadece haberlerde izledi. Senin 2008 hatıran ne? Yorumlara yaz.`]}
+];
+const SL=[[`08:30`,`Biliyor muydun`],[`12:30`,`Şok rakam`],[`16:00`,`Kötü karar`],[`19:00`,`Uzun video`],[`21:00`,`Fragman`],[`23:00`,`Tartışma sorusu`]];
+
+document.getElementById('rule').innerHTML=SL.map(([t,k])=>`<div class="${t==='19:00'?'l':''}"><b>${t}</b><span>${k}${t==='19:00'?' · 8-10 dk':' · Short'}</span></div>`).join('');
+document.getElementById('nav').innerHTML=D.map((d,i)=>`<a href="#gun-${i+1}">Gün ${i+1} · ${d.n}</a>`).join('');
+
+const stone=(cx,base,w,h,cls)=>{const x=cx-w/2,r=w/2,top=base-h;return `<path class="${cls}" d="M${x} ${base} V${top+r} A${r} ${r*0.85} 0 0 1 ${x+w} ${top+r} V${base} Z"/>`};
+
+const thumb=d=>{
+  const sx=92,base=172,w=118,h=128,top=base-h;
+  return `<svg viewBox="0 0 320 180" role="img" aria-label="${d.n} için küçük resim taslağı">
+  <defs><linearGradient id="g${d.n.length}${d.y.slice(0,2)}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#1d2232"/></linearGradient></defs>
+  <rect width="320" height="180" fill="url(#g${d.n.length}${d.y.slice(0,2)})"/>
+  <circle cx="290" cy="30" r="16" fill="#f3eedf"/>
+  <ellipse cx="${sx+6}" cy="${base+2}" rx="80" ry="9" fill="#000" opacity=".5"/>
+  ${stone(sx,base,w,h,'')}
+  <path d="M${sx-w/2} ${base} V${top+w/2} A${w/2} ${w/2*0.85} 0 0 1 ${sx+w/2} ${top+w/2} V${base} Z" fill="#59606c"/>
+  <path d="M${sx+14} ${base} V${top+w/2} A${w/2} ${w/2*0.85} 0 0 0 ${sx-4} ${top+1} A${w/2} ${w/2*0.85} 0 0 1 ${sx+w/2} ${top+w/2} V${base} Z" fill="#454b56"/>
+  <path d="M${sx-10} ${top+6} l10 18 -8 14 12 20 -6 16 8 22" fill="none" stroke="#1b1e24" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="${sx}" y="${top+70}" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="${d.n.length>8?17:21}" fill="${d.c}">${d.n.toUpperCase()}</text>
+  <text x="${sx}" y="${top+92}" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="11" fill="#d9d6cc">${d.y}</text>
+  <rect x="0" y="168" width="320" height="12" fill="#1f2b22"/>
+  <text x="300" y="${d.th[1]?84:110}" text-anchor="end" font-family="Anton,Impact,sans-serif" font-size="40" fill="#fff" stroke="#000" stroke-width="5" paint-order="stroke">${d.th[0]}</text>
+  ${d.th[1]?`<text x="300" y="132" text-anchor="end" font-family="Anton,Impact,sans-serif" font-size="46" fill="#e5322d" stroke="#000" stroke-width="5" paint-order="stroke">${d.th[1]}</text>`:''}
+  </svg>`};
+
+const full=i=>{const m=M[i];if(!m)return '';const w=m.map(x=>x[1]).join(' ').split(/\s+/).length;
+  return `<details class="full"><summary><span>Tam metni aç</span><em>${w} kelime · yaklaşık ${Math.round(w/100)} dk okuma</em></summary>
+  <div class="fb"><button type="button" data-c="${i}-f">Tüm metni kopyala</button>${m.map(([k,v])=>`<h4>${k}</h4>${v.split('\n\n').map(x=>`<p>${x.replace(/\n/g,'<br>')}</p>`).join('')}`).join('')}</div></details>`};
+document.getElementById('days').innerHTML=D.map((d,i)=>{
+  const rows=SL.map(([t,k],j)=>{
+    if(t==='19:00')return `<div class="slot long"><time>${t}</time><div><div class="k">${k} · 8-10 dk</div><p>${d.t}</p></div><button type="button" data-c="${i}-t">Başlığı kopyala</button></div>`;
+    const si=j<3?j:j-1;
+    return `<div class="slot"><time>${t}</time><div><div class="k">Short · ${k}</div><p id="s-${i}-${si}">${d.s[si]}</p></div><button type="button" data-c="${i}-${si}">Kopyala</button></div>`}).join('');
+  return `<section class="band day" id="gun-${i+1}"><div class="wrap">
+    <div class="dh"><span class="tag">Gün ${i+1}</span><h2>${d.n}</h2></div>
+    <div class="top">
+      <div class="thumb">${thumb(d)}<p>Küçük resim: çatlak mezar taşı, marka adı kendi renginde, sağda en fazla 3 kelime.</p></div>
+      <div>
+        <p class="ttl">${d.t}</p>
+        <div class="hook"><small>İlk 15 saniye</small>${d.h}</div>
+        <ul class="beats">${d.b.map(([k,v])=>`<li><b>${k}</b><span>${v}</span></li>`).join('')}
+          <li><b>Kapanış</b><span>"Taşına ne yazalım? Yorumlara bırak." Ardından yarının mezarı: ${D[i+1]?D[i+1].n:'yeni hafta'}.</span></li></ul>
+      </div>
+    </div>
+    ${full(i)}
+    <div class="sched">${rows}</div>
+  </div></section>`}).join('');
+
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('button[data-c]');if(b)e.preventDefault();if(!b)return;
+  const [i,k]=b.dataset.c.split('-');const d=D[+i];
+  const txt=k==='t'?d.t:k==='f'?M[+i].map(([a,b])=>a.toUpperCase()+'\n\n'+b).join('\n\n'):d.s[+k];const old=b.textContent;
+  try{await navigator.clipboard.writeText(txt);b.textContent='Kopyalandı'}catch(err){b.textContent='Kopyalanamadı, metni seç'}
+  setTimeout(()=>b.textContent=old,1600);
+});
+
+const yard=document.getElementById('yard');
+const drawYard=()=>{
+  const W=yard.clientWidth||1200,H=yard.clientHeight||360,g=H-38;
+  const n=D.length,gap=W/(n+1),sw=Math.min(gap*0.88,170);
+  const hs=[0.62,0.78,0.56,0.86,0.66,0.74,0.6];
+  let s=`<defs><radialGradient id="mg"><stop offset="0" stop-color="#f3eedf" stop-opacity=".35"/><stop offset="1" stop-color="#f3eedf" stop-opacity="0"/></radialGradient></defs>
+  <circle cx="${W*0.84}" cy="${H*0.3}" r="${H*0.24}" fill="url(#mg)"/><circle cx="${W*0.84}" cy="${H*0.3}" r="${Math.max(18,H*0.08)}" fill="#f3eedf"/>
+  <path d="M0 ${g-H*0.18} Q${W*0.25} ${g-H*0.32} ${W*0.5} ${g-H*0.2} T${W} ${g-H*0.24} V${H} H0Z" fill="#1c2233"/>
+  <path d="M0 ${g-H*0.06} Q${W*0.3} ${g-H*0.14} ${W*0.62} ${g-H*0.05} T${W} ${g-H*0.09} V${H} H0Z" fill="#171c28"/>`;
+  D.forEach((d,i)=>{
+    const cx=gap*(i+1),h=Math.min(H*hs[i],sw*1.9),top=g-h,fs=Math.max(11,Math.min(sw*0.16,22));
+    s+=`<a href="#gun-${i+1}" aria-label="Gün ${i+1}: ${d.n}"><ellipse cx="${cx+sw*0.12}" cy="${g+4}" rx="${sw*0.62}" ry="7" fill="#000" opacity=".45"/>
+    ${stone(cx,g,sw,h,'st').replace('<path','<path fill="#3c414b"')}
+    <path d="M${cx+sw*0.12} ${g} V${top+sw/2} A${sw/2} ${sw/2*0.85} 0 0 0 ${cx} ${top+1} A${sw/2} ${sw/2*0.85} 0 0 1 ${cx+sw/2} ${top+sw/2} V${g} Z" fill="#2a2e36" pointer-events="none"/>
+    <text x="${cx}" y="${top+sw*0.55}" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="${Math.max(11,fs*0.62)}" fill="#c9c5ba" pointer-events="none">GÜN ${i+1}</text>
+    <text x="${cx}" y="${top+sw*0.55+fs*1.25}" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="${d.n.length>8?fs*0.82:fs}" fill="${d.c}" pointer-events="none">${d.n.toUpperCase()}</text>
+    <text x="${cx}" y="${top+sw*0.55+fs*2.2}" text-anchor="middle" font-family="Inter,sans-serif" font-size="${Math.max(11,fs*0.55)}" fill="#b8b4a9" pointer-events="none">${d.y}</text></a>`});
+  s+=`<rect x="0" y="${g}" width="${W}" height="${H-g}" fill="#1e2a20"/><path d="M0 ${g} ${Array.from({length:Math.ceil(W/14)},(_,k)=>`L${k*14+7} ${g-6-(k%3)*3} L${k*14+14} ${g}`).join(' ')}" fill="#1e2a20"/>`;
+  yard.setAttribute('viewBox',`0 0 ${W} ${H}`);yard.innerHTML=s;
+};
+const ro=new ResizeObserver(drawYard);ro.observe(yard);
+}
+</script>
+</body>
+</html>
