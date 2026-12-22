@@ -1,0 +1,1866 @@
+[
+ {
+  "id": "panam-0830-biliyor-muydun",
+  "co": {
+   "n": "PAN AM",
+   "y": "1927 – 1991",
+   "c": "#4aa8ff"
+  },
+  "slot": "BİLİYOR MUYDUN?",
+  "beats": [
+   [
+    "Pan Am bir dönem Ay'a uçuş için bekleme listesi tuttu.",
+    "K",
+    {
+     "v": "AY'A BEKLEME LİSTESİ",
+     "k": "PAN AM"
+    }
+   ],
+   [
+    "1968'den itibaren insanlar, bir gün Ay'a gidecek ilk ticari uçuşa yer ayırttı.",
+    "Y",
+    {
+     "v": "1968",
+     "k": "İLK TİCARİ AY UÇUŞU"
+    }
+   ],
+   [
+    "Anlatılanlara göre listeye 90 binden fazla kişi yazıldı.",
+    "P",
+    {
+     "cnt": [
+      0,
+      90000,
+      0,
+      " +"
+     ],
+     "k": "ANLATILANLARA GÖRE · LİSTEDEKİ KİŞİ"
+    }
+   ],
+   [
+    "Ay'a gidemediler.",
+    "K",
+    {
+     "red": 1,
+     "v": "AY'A GİDEMEDİLER"
+    }
+   ],
+   [
+    "Pan Am ise bir gün kendi evine bile dönemedi.",
+    "K",
+    {
+     "red": 1,
+     "v": "EVİNE BİLE DÖNEMEDİ",
+     "k": "PAN AM"
+    }
+   ],
+   [
+    "Tam hikâye bu akşam {19:00'da|saat yedide}.",
+    "T",
+    {
+     "cta": "BU AKŞAM 19:00"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "panam-1230-sok-rakam",
+  "co": {
+   "n": "PAN AM",
+   "y": "1927 – 1991",
+   "c": "#4aa8ff"
+  },
+  "slot": "ŞOK RAKAM",
+  "beats": [
+   [
+    "1970'te Jumbo Jet'le ilk ticari uçuşu yapan havayolu Pan Am'di.",
+    "Y",
+    {
+     "v": "1970",
+     "k": "JUMBO JET · İLK TİCARİ UÇUŞ"
+    }
+   ],
+   [
+    "18 yıl sonra, Aralık 1988'de Lockerbie üzerinde bir Pan Am uçağı bombayla düşürüldü.",
+    "Y",
+    {
+     "red": 1,
+     "v": "ARALIK 1988",
+     "k": "LOCKERBIE"
+    }
+   ],
+   [
+    "270 kişi hayatını kaybetti.",
+    "P",
+    {
+     "red": 1,
+     "v": "270",
+     "k": "HAYATINI KAYBEDEN"
+    }
+   ],
+   [
+    "Ocak 1991'de şirket iflas başvurusu yaptı.",
+    "Y",
+    {
+     "v": "OCAK 1991",
+     "k": "İFLAS BAŞVURUSU"
+    }
+   ],
+   [
+    "Aralık 1991'de son uçuşunu yaptı.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "SON UÇUŞ",
+     "k": "ARALIK 1991"
+    }
+   ],
+   [
+    "Bir efsanenin sonu kanalda.",
+    "T",
+    {
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "panam-1600-kotu-karar",
+  "co": {
+   "n": "PAN AM",
+   "y": "1927 – 1991",
+   "c": "#4aa8ff"
+  },
+  "slot": "KÖTÜ KARAR",
+  "beats": [
+   [
+    "1978'de ABD havacılığı serbestleşti.",
+    "Y",
+    {
+     "v": "1978",
+     "k": "ABD HAVACILIĞI SERBESTLEŞTİ"
+    }
+   ],
+   [
+    "Pan Am'in sorunu açıktı: Dünyanın her yerine uçuyordu ama kendi ülkesinde yolcu toplayacak iç hat ağı yoktu.",
+    "C",
+    {
+     "a": "DÜNYA: HER YER",
+     "b": "İÇ HAT: YOK",
+     "h": 0,
+     "v": "PAN AM'İN SORUNU"
+    }
+   ],
+   [
+    "Çözüm olarak National Airlines'ı satın aldı.",
+    "K",
+    {
+     "v": "NATIONAL AIRLINES",
+     "k": "ÇÖZÜM: SATIN AL"
+    }
+   ],
+   [
+    "Raporlara göre pahalı bir alımdı ve iki şirketi birleştirmek beklenenden zor oldu.",
+    "K",
+    {
+     "red": 1,
+     "v": "PAHALI ALIM",
+     "k": "RAPORLARA GÖRE"
+    }
+   ],
+   [
+    "Borç büyüdü, şirket uçaklarını, binasını, rotalarını satmaya başladı.",
+    "T",
+    {
+     "v": "HER ŞEY SATILIĞA",
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "panam-2100-fragman",
+  "co": {
+   "n": "PAN AM",
+   "y": "1927 – 1991",
+   "c": "#4aa8ff"
+  },
+  "slot": "FRAGMAN",
+  "beats": [
+   [
+    "Ekim 1958. New York'tan Paris'e bir Boeing 707 kalkıyor.",
+    "Y",
+    {
+     "v": "EKİM 1958",
+     "k": "NEW YORK → PARİS"
+    }
+   ],
+   [
+    "Pan Am, Amerika'nın jet çağını başlatan şirketlerden biri oluyor.",
+    "K",
+    {
+     "v": "JET ÇAĞI",
+     "k": "AMERİKA'NIN İLKLERİNDEN"
+    }
+   ],
+   [
+    "Gökyüzünün kralı.",
+    "K",
+    {
+     "v": "GÖKYÜZÜNÜN KRALI"
+    }
+   ],
+   [
+    "Peki bu kral nasıl tahtını kaybetti?",
+    "K",
+    {
+     "red": 1,
+     "v": "TAHTINI NASIL KAYBETTİ?"
+    }
+   ],
+   [
+    "Pan Am'in çöküşü şimdi kanalda.",
+    "T",
+    {
+     "cta": "ŞİMDİ KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "panam-2300-tartisma",
+  "co": {
+   "n": "PAN AM",
+   "y": "1927 – 1991",
+   "c": "#4aa8ff"
+  },
+  "slot": "TARTIŞMA",
+  "beats": [
+   [
+    "Bir soru: Eskiden uçak yolculuğu bir lükstü. Takım elbise, porselen tabak, geniş koltuk.",
+    "L",
+    {
+     "i": [
+      "TAKIM ELBİSE",
+      "PORSELEN TABAK",
+      "GENİŞ KOLTUK"
+     ]
+    }
+   ],
+   [
+    "Bugün herkes uçabiliyor ama dizlerimiz koltuğa değiyor.",
+    "K",
+    {
+     "red": 1,
+     "v": "DİZLER KOLTUKTA",
+     "k": "BUGÜN HERKES UÇUYOR"
+    }
+   ],
+   [
+    "Sen hangisini seçerdin? Pahalı ama lüks mü, ucuz ama sıkışık mı?",
+    "C",
+    {
+     "a": "PAHALI AMA LÜKS",
+     "b": "UCUZ AMA SIKIŞIK",
+     "h": 0,
+     "v": "SEN HANGİSİNİ SEÇERDİN?"
+    }
+   ],
+   [
+    "Yorumlara yaz.",
+    "T",
+    {
+     "cta": "YORUMLARA YAZ"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "polaroid-0830-biliyor-muydun",
+  "co": {
+   "n": "POLAROID",
+   "y": "1937 – 2001",
+   "c": "#ffb347"
+  },
+  "slot": "BİLİYOR MUYDUN?",
+  "beats": [
+   [
+    "1943'te Edwin Land ailesiyle tatildeydi. Küçük kızının fotoğrafını çekti.",
+    "Y",
+    {
+     "v": "1943",
+     "k": "EDWIN LAND · AİLE TATİLİ"
+    }
+   ],
+   [
+    "Kızı sordu: Fotoğrafı neden hemen göremiyorum?",
+    "Q",
+    {
+     "v": "Fotoğrafı neden hemen göremiyorum?",
+     "k": "KÜÇÜK KIZININ SORUSU"
+    }
+   ],
+   [
+    "Land bu soruyu kafasından atamadı.",
+    "K",
+    {
+     "v": "AKLINDAN ÇIKMADI"
+    }
+   ],
+   [
+    "Birkaç yıl sonra dünyanın ilk anlık fotoğraf makinesini tanıttı.",
+    "K",
+    {
+     "v": "İLK ANLIK FOTOĞRAF MAKİNESİ",
+     "k": "BİRKAÇ YIL SONRA"
+    }
+   ],
+   [
+    "Bir çocuğun sorusu, dev bir şirket doğurdu.",
+    "K",
+    {
+     "red": 1,
+     "v": "BİR SORU · DEV BİR ŞİRKET"
+    }
+   ],
+   [
+    "Tam hikâye bu akşam {19:00'da|saat yedide}.",
+    "T",
+    {
+     "cta": "BU AKŞAM 19:00"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "polaroid-1230-sok-rakam",
+  "co": {
+   "n": "POLAROID",
+   "y": "1937 – 2001",
+   "c": "#ffb347"
+  },
+  "slot": "ŞOK RAKAM",
+  "beats": [
+   [
+    "Edwin Land'in adına 500'den fazla patent vardı.",
+    "P",
+    {
+     "v": "500+",
+     "k": "EDWIN LAND · PATENT"
+    }
+   ],
+   [
+    "Kodak anlık fotoğraf pazarına girdiğinde Polaroid dava açtı.",
+    "C",
+    {
+     "a": "KODAK",
+     "b": "POLAROID",
+     "h": 1,
+     "v": "PATENT DAVASI"
+    }
+   ],
+   [
+    "Kodak kaybetti ve 1991'de yaklaşık 925 milyon dolar ödedi.",
+    "P",
+    {
+     "cnt": [
+      0,
+      925,
+      0,
+      " MİLYON $"
+     ],
+     "k": "1991 · KODAK ÖDEDİ"
+    }
+   ],
+   [
+    "Bu, dönemin en büyük patent tazminatlarından biriydi.",
+    "K",
+    {
+     "v": "EN BÜYÜKLERDEN",
+     "k": "PATENT TAZMİNATI"
+    }
+   ],
+   [
+    "Ama sadece on yıl sonra, 2001'de, Polaroid iflas etti.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "İFLAS",
+     "k": "2001 · ON YIL SONRA"
+    }
+   ],
+   [
+    "Nasıl? Kanalda.",
+    "T",
+    {
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "polaroid-1600-kotu-karar",
+  "co": {
+   "n": "POLAROID",
+   "y": "1937 – 2001",
+   "c": "#ffb347"
+  },
+  "slot": "KÖTÜ KARAR",
+  "beats": [
+   [
+    "1977'de Polaroid, Polavision adında anlık film kamerası çıkardı.",
+    "Y",
+    {
+     "v": "1977",
+     "k": "POLAVISION"
+    }
+   ],
+   [
+    "Fikir parlaktı: Çek, birkaç dakikada izle.",
+    "K",
+    {
+     "v": "ÇEK · BİRKAÇ DAKİKADA İZLE",
+     "k": "FİKİR PARLAKTI"
+    }
+   ],
+   [
+    "Ama görüntü kısaydı, sessizdi, sadece özel bir cihazda oynuyordu.",
+    "L",
+    {
+     "red": 1,
+     "i": [
+      "KISA",
+      "SESSİZ",
+      "ÖZEL CİHAZ"
+     ]
+    }
+   ],
+   [
+    "Aynı dönemde video kameralar yükseliyordu.",
+    "K",
+    {
+     "v": "VİDEO KAMERALAR YÜKSELİYOR",
+     "k": "AYNI DÖNEM"
+    }
+   ],
+   [
+    "Polavision kısa sürede piyasadan çekildi ve şirkete büyük bir zarar bıraktı.",
+    "T",
+    {
+     "v": "BÜYÜK ZARAR",
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "polaroid-2100-fragman",
+  "co": {
+   "n": "POLAROID",
+   "y": "1937 – 2001",
+   "c": "#ffb347"
+  },
+  "slot": "FRAGMAN",
+  "beats": [
+   [
+    "Ekim 2001. Fotoğrafı anında veren şirket iflas ediyor.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "İFLAS",
+     "k": "EKİM 2001"
+    }
+   ],
+   [
+    "2008'de anlık film üretimi tamamen duruyor.",
+    "Y",
+    {
+     "v": "2008",
+     "k": "ANLIK FİLM ÜRETİMİ DURUYOR"
+    }
+   ],
+   [
+    "Ama hikâye burada bitmiyor.",
+    "K",
+    {
+     "v": "HİKÂYE BİTMİYOR"
+    }
+   ],
+   [
+    "Bir grup hayran, Hollanda'daki son fabrikayı kapanmaktan kurtarıyor.",
+    "K",
+    {
+     "v": "SON FABRİKA KURTARILDI",
+     "k": "HOLLANDA · BİR GRUP HAYRAN"
+    }
+   ],
+   [
+    "Polaroid'in ölümü ve tuhaf dirilişi şimdi kanalda.",
+    "T",
+    {
+     "cta": "ŞİMDİ KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "polaroid-2300-tartisma",
+  "co": {
+   "n": "POLAROID",
+   "y": "1937 – 2001",
+   "c": "#ffb347"
+  },
+  "slot": "TARTIŞMA",
+  "beats": [
+   [
+    "Bir soru: Eskiden bir fotoğraf çekerdik ve o tekti.",
+    "K",
+    {
+     "v": "TEK BİR FOTOĞRAF",
+     "k": "ESKİDEN"
+    }
+   ],
+   [
+    "Bugün bir anı yakalamak için kırk fotoğraf çekip hiçbirine bakmıyoruz.",
+    "P",
+    {
+     "v": "40 FOTOĞRAF",
+     "k": "BİR ANI İÇİN"
+    }
+   ],
+   [
+    "Sence fotoğraf o zaman mı daha değerliydi, şimdi mi?",
+    "C",
+    {
+     "a": "O ZAMAN",
+     "b": "ŞİMDİ",
+     "h": 0,
+     "v": "FOTOĞRAF NE ZAMAN DAHA DEĞERLİYDİ?"
+    }
+   ],
+   [
+    "Yorumlara yaz.",
+    "T",
+    {
+     "cta": "YORUMLARA YAZ"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "sears-0830-biliyor-muydun",
+  "co": {
+   "n": "SEARS",
+   "y": "1893 – 2018",
+   "c": "#3a7bd5"
+  },
+  "slot": "BİLİYOR MUYDUN?",
+  "beats": [
+   [
+    "Sears bir dönem katalogla ev sattı. Kelimenin tam anlamıyla ev.",
+    "K",
+    {
+     "v": "KATALOGLA EV",
+     "k": "SEARS"
+    }
+   ],
+   [
+    "1908'den 1940'a kadar insanlar katalogdan bir ev seçti, parçalar trenle geldi, ev kutudan çıkıp kuruldu.",
+    "L",
+    {
+     "i": [
+      "KATALOGDAN SEÇ",
+      "TRENLE GELSİN",
+      "KUTUDAN KUR"
+     ]
+    }
+   ],
+   [
+    "Tahminlere göre 70 binden fazla Sears evi satıldı.",
+    "P",
+    {
+     "cnt": [
+      0,
+      70000,
+      0,
+      " +"
+     ],
+     "k": "TAHMİNLERE GÖRE · SATILAN EV"
+    }
+   ],
+   [
+    "Birçoğu bugün hâlâ ayakta.",
+    "K",
+    {
+     "v": "HÂLÂ AYAKTA",
+     "k": "BİRÇOĞU"
+    }
+   ],
+   [
+    "Şirket ise değil.",
+    "K",
+    {
+     "red": 1,
+     "v": "ŞİRKET DEĞİL"
+    }
+   ],
+   [
+    "Tam hikâye bu akşam {19:00'da|saat yedide}.",
+    "T",
+    {
+     "cta": "BU AKŞAM 19:00"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "sears-1230-sok-rakam",
+  "co": {
+   "n": "SEARS",
+   "y": "1893 – 2018",
+   "c": "#3a7bd5"
+  },
+  "slot": "ŞOK RAKAM",
+  "beats": [
+   [
+    "1973'te Sears, Chicago'da dünyanın en yüksek binasını tamamladı: Sears Tower.",
+    "Y",
+    {
+     "v": "1973",
+     "k": "SEARS TOWER · CHICAGO"
+    }
+   ],
+   [
+    "Yıllarca dünyanın en yüksek binası olarak kaldı.",
+    "K",
+    {
+     "v": "DÜNYANIN EN YÜKSEĞİ",
+     "k": "YILLARCA"
+    }
+   ],
+   [
+    "Yaklaşık 45 yıl sonra, 2018'de, şirketin kendisi iflas başvurusu yaptı.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "İFLAS",
+     "k": "2018 · YAKLAŞIK 45 YIL SONRA"
+    }
+   ],
+   [
+    "Binanın adı çoktan değişmişti.",
+    "K",
+    {
+     "v": "BİNANIN ADI DEĞİŞTİ",
+     "k": "ÇOKTAN"
+    }
+   ],
+   [
+    "Dev nasıl düştü? Kanalda.",
+    "T",
+    {
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "sears-1600-kotu-karar",
+  "co": {
+   "n": "SEARS",
+   "y": "1893 – 2018",
+   "c": "#3a7bd5"
+  },
+  "slot": "KÖTÜ KARAR",
+  "beats": [
+   [
+    "1980'lerin başında Sears, bir borsa aracı kurumu ve bir emlak şirketi satın aldı.",
+    "L",
+    {
+     "i": [
+      "BORSA ARACI KURUMU",
+      "EMLAK ŞİRKETİ"
+     ]
+    }
+   ],
+   [
+    "Amaç basitti: Müşteri mağazaya gelsin, çorabını da alsın, hisse senedini de.",
+    "C",
+    {
+     "a": "ÇORAP",
+     "b": "HİSSE SENEDİ",
+     "h": 1,
+     "v": "AYNI MAĞAZADA"
+    }
+   ],
+   [
+    "Şirket bankacılığa, sigortaya, emlağa yayıldı.",
+    "L",
+    {
+     "i": [
+      "BANKACILIK",
+      "SİGORTA",
+      "EMLAK"
+     ]
+    }
+   ],
+   [
+    "Ama bu sırada asıl işi olan perakende geride kaldı.",
+    "K",
+    {
+     "red": 1,
+     "v": "PERAKENDE GERİDE KALDI",
+     "k": "ASIL İŞ"
+    }
+   ],
+   [
+    "Rakipleri ise sadece tek bir şeye odaklandı: ucuz satmak.",
+    "T",
+    {
+     "v": "UCUZ SATMAK",
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "sears-2100-fragman",
+  "co": {
+   "n": "SEARS",
+   "y": "1893 – 2018",
+   "c": "#3a7bd5"
+  },
+  "slot": "FRAGMAN",
+  "beats": [
+   [
+    "1984. Sears ve IBM, ileride Prodigy adını alacak bir çevrim içi servis için güçlerini birleştiriyor.",
+    "Y",
+    {
+     "v": "1984",
+     "k": "SEARS + IBM"
+    }
+   ],
+   [
+    "İnternetten alışveriş, haber, mesaj. Kimse bu kelimeleri bilmezken.",
+    "L",
+    {
+     "i": [
+      "ALIŞVERİŞ",
+      "HABER",
+      "MESAJ"
+     ]
+    }
+   ],
+   [
+    "Amazon'u yüz yıl önce icat eden şirket, interneti de erkenden yakaladı.",
+    "K",
+    {
+     "v": "AMAZON'DAN ÖNCE",
+     "k": "İNTERNETİ ERKEN YAKALADI"
+    }
+   ],
+   [
+    "Sonra elinden kaçırdı.",
+    "K",
+    {
+     "red": 1,
+     "v": "ELİNDEN KAÇIRDI"
+    }
+   ],
+   [
+    "Sears'ın çöküşü şimdi kanalda.",
+    "T",
+    {
+     "cta": "ŞİMDİ KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "sears-2300-tartisma",
+  "co": {
+   "n": "SEARS",
+   "y": "1893 – 2018",
+   "c": "#3a7bd5"
+  },
+  "slot": "TARTIŞMA",
+  "beats": [
+   [
+    "Bir soru: Çocukken gittiğin ve artık olmayan bir mağaza var mı?",
+    "K",
+    {
+     "v": "ARTIK OLMAYAN MAĞAZA",
+     "k": "ÇOCUKLUĞUNDAN"
+    }
+   ],
+   [
+    "Benim için hep o çarşının köşesindeki oyuncakçıydı.",
+    "K",
+    {
+     "v": "ÇARŞININ KÖŞESİNDEKİ OYUNCAKÇI",
+     "k": "BENİM İÇİN"
+    }
+   ],
+   [
+    "Senin özlediğin kapanmış mağaza hangisi?",
+    "K",
+    {
+     "v": "SENİNKİ HANGİSİ?",
+     "k": "ÖZLEDİĞİN MAĞAZA"
+    }
+   ],
+   [
+    "Yorumlara yaz.",
+    "T",
+    {
+     "cta": "YORUMLARA YAZ"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "concorde-0830-biliyor-muydun",
+  "co": {
+   "n": "CONCORDE",
+   "y": "1976 – 2003",
+   "c": "#e6e9ef"
+  },
+  "slot": "BİLİYOR MUYDUN?",
+  "beats": [
+   [
+    "Concorde ile Londra'dan sabah kalkıp New York'a yerel saatle kalktığın saatten önce inebiliyordun.",
+    "C",
+    {
+     "a": "LONDRA: SABAH",
+     "b": "NEW YORK: DAHA ERKEN",
+     "h": 1,
+     "v": "YEREL SAATLE"
+    }
+   ],
+   [
+    "Nasıl mı? Yolculuk yaklaşık üç buçuk saat sürüyordu,",
+    "P",
+    {
+     "v": "3,5 SAAT",
+     "k": "YOLCULUK"
+    }
+   ],
+   [
+    "saat farkı ise beş saatti.",
+    "P",
+    {
+     "v": "5 SAAT",
+     "k": "SAAT FARKI"
+    }
+   ],
+   [
+    "Yani kâğıt üzerinde zamanda geriye gidiyordun.",
+    "K",
+    {
+     "red": 1,
+     "v": "ZAMANDA GERİYE",
+     "k": "KÂĞIT ÜZERİNDE"
+    }
+   ],
+   [
+    "Böyle bir uçak neden bugün yok?",
+    "K",
+    {
+     "v": "NEDEN BUGÜN YOK?"
+    }
+   ],
+   [
+    "Tam hikâye bu akşam {19:00'da|saat yedide}.",
+    "T",
+    {
+     "cta": "BU AKŞAM 19:00"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "concorde-1230-sok-rakam",
+  "co": {
+   "n": "CONCORDE",
+   "y": "1976 – 2003",
+   "c": "#e6e9ef"
+  },
+  "slot": "ŞOK RAKAM",
+  "beats": [
+   [
+    "Concorde saatte 2 bin kilometreden hızlı uçtu.",
+    "P",
+    {
+     "v": "2.000+ KM/S",
+     "k": "CONCORDE'UN HIZI"
+    }
+   ],
+   [
+    "Yaklaşık 18 kilometre yükseklikte, yolcular dünyanın kıvrımını görebiliyordu.",
+    "P",
+    {
+     "v": "18 KM",
+     "k": "DÜNYANIN KIVRIMI GÖRÜNÜYOR"
+    }
+   ],
+   [
+    "Havayolları onlarca sipariş opsiyonu vermişti.",
+    "K",
+    {
+     "v": "ONLARCA OPSİYON",
+     "k": "HAVAYOLLARI"
+    }
+   ],
+   [
+    "Ama sonunda sadece 20 uçak üretildi, bunlardan 14'ü yolcu taşıdı.",
+    "C",
+    {
+     "a": "ÜRETİLEN: 20",
+     "b": "YOLCU TAŞIYAN: 14",
+     "h": 0,
+     "v": "SONUNDA"
+    }
+   ],
+   [
+    "Bu mucize neden satmadı? Kanalda.",
+    "T",
+    {
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "concorde-1600-kotu-karar",
+  "co": {
+   "n": "CONCORDE",
+   "y": "1976 – 2003",
+   "c": "#e6e9ef"
+  },
+  "slot": "KÖTÜ KARAR",
+  "beats": [
+   [
+    "Ekonomide bir kavram var: Concorde yanılgısı.",
+    "K",
+    {
+     "v": "CONCORDE YANILGISI",
+     "k": "EKONOMİDE BİR KAVRAM"
+    }
+   ],
+   [
+    "Bir şeye o kadar çok para harcamışsın ki, kârsız olduğunu bildiğin halde vazgeçemiyorsun.",
+    "K",
+    {
+     "red": 1,
+     "v": "VAZGEÇEMİYORSUN",
+     "k": "KÂRSIZ OLDUĞUNU BİLE BİLE"
+    }
+   ],
+   [
+    "Adını bu uçaktan alıyor.",
+    "K",
+    {
+     "v": "ADINI BU UÇAKTAN ALIYOR"
+    }
+   ],
+   [
+    "Projenin maliyeti katlanarak büyüdü ama iki hükümet de geri adım atmadı.",
+    "K",
+    {
+     "red": 1,
+     "v": "GERİ ADIM YOK",
+     "k": "İKİ HÜKÜMET"
+    }
+   ],
+   [
+    "Batık maliyet, bugün iş dünyasında bu uçağın adıyla anılıyor.",
+    "T",
+    {
+     "v": "BATIK MALİYET",
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "concorde-2100-fragman",
+  "co": {
+   "n": "CONCORDE",
+   "y": "1976 – 2003",
+   "c": "#e6e9ef"
+  },
+  "slot": "FRAGMAN",
+  "beats": [
+   [
+    "25 Temmuz 2000. Paris yakınlarında bir Concorde kalkıştan kısa süre sonra düşüyor.",
+    "Y",
+    {
+     "red": 1,
+     "v": "25 TEMMUZ 2000",
+     "k": "PARİS YAKINLARI"
+    }
+   ],
+   [
+    "113 kişi hayatını kaybediyor.",
+    "P",
+    {
+     "red": 1,
+     "v": "113",
+     "k": "HAYATINI KAYBEDEN"
+    }
+   ],
+   [
+    "Sesten hızlı yolculuk çağının sonu yaklaşıyor.",
+    "K",
+    {
+     "red": 1,
+     "v": "SONU YAKLAŞIYOR",
+     "k": "SESTEN HIZLI YOLCULUK ÇAĞI"
+    }
+   ],
+   [
+    "Concorde'un hikâyesi şimdi kanalda.",
+    "T",
+    {
+     "cta": "ŞİMDİ KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "concorde-2300-tartisma",
+  "co": {
+   "n": "CONCORDE",
+   "y": "1976 – 2003",
+   "c": "#e6e9ef"
+  },
+  "slot": "TARTIŞMA",
+  "beats": [
+   [
+    "Bir soru: Bilet on kat pahalı olsa ama yolculuk yarı sürse, alır mıydın?",
+    "C",
+    {
+     "a": "10 KAT PAHALI",
+     "b": "YARI SÜRE",
+     "h": 0,
+     "v": "ALIR MIYDIN?"
+    }
+   ],
+   [
+    "Ben İstanbul'dan New York'a üç saatte gitmek için çok şey verirdim.",
+    "P",
+    {
+     "v": "3 SAAT",
+     "k": "İSTANBUL → NEW YORK"
+    }
+   ],
+   [
+    "Ama on kat? Bilmiyorum.",
+    "K",
+    {
+     "red": 1,
+     "v": "AMA ON KAT?"
+    }
+   ],
+   [
+    "Sen hız mı seçerdin, ucuz bilet mi?",
+    "C",
+    {
+     "a": "HIZ",
+     "b": "UCUZ BİLET",
+     "h": 0,
+     "v": "SEN HANGİSİNİ SEÇERDİN?"
+    }
+   ],
+   [
+    "Yorumlara yaz.",
+    "T",
+    {
+     "cta": "YORUMLARA YAZ"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "saab-0830-biliyor-muydun",
+  "co": {
+   "n": "SAAB",
+   "y": "1947 – 2011",
+   "c": "#8fd3ff"
+  },
+  "slot": "BİLİYOR MUYDUN?",
+  "beats": [
+   [
+    "Saab aslında bir uçak şirketiydi. Savaş uçakları yapıyordu.",
+    "K",
+    {
+     "v": "UÇAK ŞİRKETİ",
+     "k": "SAAB ASLINDA"
+    }
+   ],
+   [
+    "İlk otomobilinin gövdesi rüzgâr tüneline bakılarak şekillendirildi.",
+    "K",
+    {
+     "v": "RÜZGÂR TÜNELİ",
+     "k": "İLK OTOMOBİLİN GÖVDESİ"
+    }
+   ],
+   [
+    "Kontak anahtarı direksiyonda değil, iki ön koltuğun arasındaydı.",
+    "C",
+    {
+     "a": "DİREKSİYON",
+     "b": "KOLTUKLARIN ARASI",
+     "h": 1,
+     "v": "KONTAK ANAHTARI NEREDE?"
+    }
+   ],
+   [
+    "Arabaları kendi tuhaflığıyla sevildi.",
+    "K",
+    {
+     "v": "TUHAFLIĞIYLA SEVİLDİ"
+    }
+   ],
+   [
+    "Peki bu karakter nasıl yok oldu?",
+    "K",
+    {
+     "red": 1,
+     "v": "KARAKTER NASIL YOK OLDU?"
+    }
+   ],
+   [
+    "Tam hikâye bu akşam {19:00'da|saat yedide}.",
+    "T",
+    {
+     "cta": "BU AKŞAM 19:00"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "saab-1230-sok-rakam",
+  "co": {
+   "n": "SAAB",
+   "y": "1947 – 2011",
+   "c": "#8fd3ff"
+  },
+  "slot": "ŞOK RAKAM",
+  "beats": [
+   [
+    "1990'da General Motors, Saab'ın otomobil bölümünün yarısını aldı.",
+    "Y",
+    {
+     "v": "1990",
+     "k": "GM YARISINI ALDI"
+    }
+   ],
+   [
+    "2000'de tamamını.",
+    "Y",
+    {
+     "v": "2000",
+     "k": "TAMAMI"
+    }
+   ],
+   [
+    "2009'da GM'nin kendisi iflas başvurusu yaptı.",
+    "Y",
+    {
+     "red": 1,
+     "v": "2009",
+     "k": "GM İFLAS BAŞVURUSU"
+    }
+   ],
+   [
+    "2010'da Saab, Hollandalı küçük bir spor araba üreticisi Spyker'e satıldı.",
+    "Y",
+    {
+     "v": "2010",
+     "k": "SPYKER'E SATILDI"
+    }
+   ],
+   [
+    "Bir yıl sonra, 2011'de Saab iflas etti.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "İFLAS",
+     "k": "2011"
+    }
+   ],
+   [
+    "Ne oldu? Kanalda.",
+    "T",
+    {
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "saab-1600-kotu-karar",
+  "co": {
+   "n": "SAAB",
+   "y": "1947 – 2011",
+   "c": "#8fd3ff"
+  },
+  "slot": "KÖTÜ KARAR",
+  "beats": [
+   [
+    "GM döneminde Saab'ın bazı modelleri aslında başka arabalardı.",
+    "K",
+    {
+     "v": "BAŞKA ARABALAR",
+     "k": "GM DÖNEMİ"
+    }
+   ],
+   [
+    "Biri bir Japon modelinin, biri bir Amerikan SUV'unun rozet değiştirilmiş haliydi.",
+    "L",
+    {
+     "i": [
+      "JAPON MODELİ",
+      "AMERİKAN SUV"
+     ]
+    }
+   ],
+   [
+    "Hayranlar buna bir isim taktı.",
+    "K",
+    {
+     "v": "HAYRANLAR İSİM TAKTI"
+    }
+   ],
+   [
+    "Saab'ı Saab yapan tuhaflık, dev bir grubun maliyet tablolarında eriyordu.",
+    "K",
+    {
+     "red": 1,
+     "v": "TUHAFLIK ERİYORDU",
+     "k": "MALİYET TABLOLARI"
+    }
+   ],
+   [
+    "İnsanlar bir Saab almak istiyordu, Saab logolu başka bir şey değil.",
+    "T",
+    {
+     "v": "SAAB LOGOLU BAŞKA ŞEY",
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "saab-2100-fragman",
+  "co": {
+   "n": "SAAB",
+   "y": "1947 – 2011",
+   "c": "#8fd3ff"
+  },
+  "slot": "FRAGMAN",
+  "beats": [
+   [
+    "Bahar 2011. Tedarikçilere ödeme yapılamıyor, İsveç'teki fabrikada bantlar duruyor.",
+    "Y",
+    {
+     "v": "BAHAR 2011",
+     "k": "BANTLAR DURUYOR"
+    }
+   ],
+   [
+    "Çinli alıcılar devreye giriyor ama eski sahibi GM teknoloji lisansları nedeniyle karşı çıkıyor.",
+    "C",
+    {
+     "a": "ÇİNLİ ALICILAR",
+     "b": "GM: LİSANS",
+     "h": -1,
+     "v": "KURTARMA ENGELLENDİ"
+    }
+   ],
+   [
+    "Ve Aralık 2011'de son geliyor.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "SON",
+     "k": "ARALIK 2011"
+    }
+   ],
+   [
+    "Saab'ın sonu şimdi kanalda.",
+    "T",
+    {
+     "cta": "ŞİMDİ KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "saab-2300-tartisma",
+  "co": {
+   "n": "SAAB",
+   "y": "1947 – 2011",
+   "c": "#8fd3ff"
+  },
+  "slot": "TARTIŞMA",
+  "beats": [
+   [
+    "Bir soru: Eski bir Saab sahibiysen ya da çevrende varsa, onu en çok hangi özelliğiyle hatırlıyorsun?",
+    "K",
+    {
+     "v": "SAAB HATIRAN",
+     "k": "SENDE YA DA ÇEVRENDE"
+    }
+   ],
+   [
+    "Koltukların arasındaki anahtar mı, turbo sesi mi, uçak gibi gösterge paneli mi?",
+    "L",
+    {
+     "i": [
+      "KOLTUK ARASINDAKİ ANAHTAR",
+      "TURBO SESİ",
+      "UÇAK GİBİ PANEL"
+     ]
+    }
+   ],
+   [
+    "Yorumlara yaz.",
+    "T",
+    {
+     "cta": "YORUMLARA YAZ"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "daewoo-0830-biliyor-muydun",
+  "co": {
+   "n": "DAEWOO",
+   "y": "1967 – 1999",
+   "c": "#2b6fd6"
+  },
+  "slot": "BİLİYOR MUYDUN?",
+  "beats": [
+   [
+    "Daewoo 1967'de kuruldu.",
+    "Y",
+    {
+     "v": "1967",
+     "k": "DAEWOO KURULDU"
+    }
+   ],
+   [
+    "Anlatılanlara göre başlangıç sermayesi yaklaşık 10 bin dolardı,",
+    "P",
+    {
+     "v": "10.000 $",
+     "k": "ANLATILANLARA GÖRE · SERMAYE"
+    }
+   ],
+   [
+    "ilk çalışan sayısı sadece beşti.",
+    "P",
+    {
+     "v": "5",
+     "k": "İLK ÇALIŞAN SAYISI"
+    }
+   ],
+   [
+    "Otuz yıl sonra yüzlerce şirketi ve dünyanın birçok ülkesinde fabrikası olan bir devdi.",
+    "K",
+    {
+     "v": "YÜZLERCE ŞİRKET",
+     "k": "OTUZ YIL SONRA"
+    }
+   ],
+   [
+    "Ve iki yıl sonra yoktu.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "YOKTU",
+     "k": "İKİ YIL SONRA"
+    }
+   ],
+   [
+    "Tam hikâye bu akşam {19:00'da|saat yedide}.",
+    "T",
+    {
+     "cta": "BU AKŞAM 19:00"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "daewoo-1230-sok-rakam",
+  "co": {
+   "n": "DAEWOO",
+   "y": "1967 – 1999",
+   "c": "#2b6fd6"
+  },
+  "slot": "ŞOK RAKAM",
+  "beats": [
+   [
+    "1999'da Daewoo grubunun borcunun yaklaşık 80 milyar dolar olduğu açıklandı.",
+    "P",
+    {
+     "red": 1,
+     "cnt": [
+      0,
+      80,
+      0,
+      " MİLYAR $"
+     ],
+     "k": "1999 · GRUBUN BORCU"
+    }
+   ],
+   [
+    "Bu, o güne kadarki en büyük şirket çöküşlerinden biriydi.",
+    "K",
+    {
+     "v": "EN BÜYÜK ÇÖKÜŞLERDEN",
+     "k": "O GÜNE KADAR"
+    }
+   ],
+   [
+    "Grubun yöneticileri muhasebe hileleri nedeniyle mahkûm edildi.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "MAHKÛM",
+     "k": "MUHASEBE HİLELERİ"
+    }
+   ],
+   [
+    "Kurucusu ise yıllarca yurt dışında kaldı.",
+    "K",
+    {
+     "v": "YILLARCA YURT DIŞINDA",
+     "k": "KURUCU"
+    }
+   ],
+   [
+    "Nasıl oldu? Kanalda.",
+    "T",
+    {
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "daewoo-1600-kotu-karar",
+  "co": {
+   "n": "DAEWOO",
+   "y": "1967 – 1999",
+   "c": "#2b6fd6"
+  },
+  "slot": "KÖTÜ KARAR",
+  "beats": [
+   [
+    "1997'de Asya finans krizi patladı.",
+    "Y",
+    {
+     "v": "1997",
+     "k": "ASYA FİNANS KRİZİ"
+    }
+   ],
+   [
+    "Güney Kore'nin dev şirketleri küçülmeye, şirket satmaya başladı.",
+    "K",
+    {
+     "v": "KÜÇÜLÜYORLAR",
+     "k": "KORE'NİN DEVLERİ"
+    }
+   ],
+   [
+    "Daewoo ise tam tersini yaptı: büyümeye devam etti, yeni şirketler aldı.",
+    "K",
+    {
+     "red": 1,
+     "v": "BÜYÜMEYE DEVAM",
+     "k": "DAEWOO TAM TERSİNİ YAPTI"
+    }
+   ],
+   [
+    "Anlatılana göre içerideki inanç şuydu: Bu kadar büyük bir şirketi devlet batırmaz.",
+    "Q",
+    {
+     "v": "Bu kadar büyük bir şirketi devlet batırmaz.",
+     "k": "ANLATILANA GÖRE · İÇERİDEKİ İNANÇ"
+    }
+   ],
+   [
+    "Yanılıyorlardı.",
+    "T",
+    {
+     "v": "YANILIYORLARDI",
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "daewoo-2100-fragman",
+  "co": {
+   "n": "DAEWOO",
+   "y": "1967 – 1999",
+   "c": "#2b6fd6"
+  },
+  "slot": "FRAGMAN",
+  "beats": [
+   [
+    "Ekim 1999. Daewoo'nun kurucusu Kim Woo-choong ülkeden ayrılıyor.",
+    "Y",
+    {
+     "v": "EKİM 1999",
+     "k": "KİM WOO-CHOONG ÜLKEDEN AYRILIYOR"
+    }
+   ],
+   [
+    "Yıllarca yurt dışında kalıyor.",
+    "K",
+    {
+     "v": "YILLARCA YURT DIŞINDA"
+    }
+   ],
+   [
+    "2005'te Kore'ye döndüğünde havaalanında gözaltına alınıyor.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "GÖZALTI",
+     "k": "2005 · HAVAALANI"
+    }
+   ],
+   [
+    "Dünya geniş ama borç daha genişti.",
+    "K",
+    {
+     "red": 1,
+     "v": "BORÇ DAHA GENİŞTİ"
+    }
+   ],
+   [
+    "Daewoo'nun çöküşü şimdi kanalda.",
+    "T",
+    {
+     "cta": "ŞİMDİ KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "daewoo-2300-tartisma",
+  "co": {
+   "n": "DAEWOO",
+   "y": "1967 – 1999",
+   "c": "#2b6fd6"
+  },
+  "slot": "TARTIŞMA",
+  "beats": [
+   [
+    "Bir soru: 90'larda Türkiye'de birçok evde Daewoo vardı.",
+    "K",
+    {
+     "v": "EVLERDE DAEWOO",
+     "k": "90'LARDA TÜRKİYE"
+    }
+   ],
+   [
+    "Kimi televizyonuyla, kimi buzdolabıyla, kimi de yollardaki o arabalarla hatırlıyor.",
+    "L",
+    {
+     "i": [
+      "TELEVİZYON",
+      "BUZDOLABI",
+      "ARABA"
+     ]
+    }
+   ],
+   [
+    "Senin evinde ya da hayatında hangi Daewoo vardı?",
+    "K",
+    {
+     "v": "SENİNKİ HANGİSİYDİ?"
+    }
+   ],
+   [
+    "Yorumlara yaz.",
+    "T",
+    {
+     "cta": "YORUMLARA YAZ"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "lehman-0830-biliyor-muydun",
+  "co": {
+   "n": "LEHMAN BROTHERS",
+   "y": "1850 – 2008",
+   "c": "#c9a227"
+  },
+  "slot": "BİLİYOR MUYDUN?",
+  "beats": [
+   [
+    "Lehman Brothers 1850'de Alabama'da kuruldu.",
+    "Y",
+    {
+     "v": "1850",
+     "k": "ALABAMA"
+    }
+   ],
+   [
+    "Üç kardeş pamuk ticaretiyle başladı.",
+    "K",
+    {
+     "v": "ÜÇ KARDEŞ · PAMUK"
+    }
+   ],
+   [
+    "Banka iç savaşı, büyük buhranı ve iki dünya savaşını atlattı.",
+    "L",
+    {
+     "i": [
+      "İÇ SAVAŞ",
+      "BÜYÜK BUHRAN",
+      "İKİ DÜNYA SAVAŞI"
+     ]
+    }
+   ],
+   [
+    "Toplam 158 yıl ayakta kaldı.",
+    "P",
+    {
+     "v": "158 YIL",
+     "k": "AYAKTA KALDI"
+    }
+   ],
+   [
+    "Ama bir hafta sonu dayanamadı.",
+    "K",
+    {
+     "red": 1,
+     "v": "BİR HAFTA SONU",
+     "k": "DAYANAMADI"
+    }
+   ],
+   [
+    "Tam hikâye bu akşam {19:00'da|saat yedide}.",
+    "T",
+    {
+     "cta": "BU AKŞAM 19:00"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "lehman-1230-sok-rakam",
+  "co": {
+   "n": "LEHMAN BROTHERS",
+   "y": "1850 – 2008",
+   "c": "#c9a227"
+  },
+  "slot": "ŞOK RAKAM",
+  "beats": [
+   [
+    "15 Eylül 2008. Lehman Brothers iflas başvurusu yapıyor.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "İFLAS",
+     "k": "15 EYLÜL 2008"
+    }
+   ],
+   [
+    "Bankanın varlıkları yaklaşık 639 milyar dolar.",
+    "P",
+    {
+     "cnt": [
+      0,
+      639,
+      0,
+      " MİLYAR $"
+     ],
+     "k": "BANKANIN VARLIKLARI"
+    }
+   ],
+   [
+    "Bu, Amerikan tarihinin en büyük iflası.",
+    "K",
+    {
+     "red": 1,
+     "v": "EN BÜYÜK İFLAS",
+     "k": "AMERİKAN TARİHİ"
+    }
+   ],
+   [
+    "Yaklaşık 25 bin çalışan, sabah ofise gidip eşyalarını kutulara koyuyor.",
+    "P",
+    {
+     "cnt": [
+      0,
+      25000,
+      0,
+      ""
+     ],
+     "k": "ÇALIŞAN · EŞYALAR KUTULARDA"
+    }
+   ],
+   [
+    "Nasıl bu noktaya gelindi? Kanalda.",
+    "T",
+    {
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "lehman-1600-kotu-karar",
+  "co": {
+   "n": "LEHMAN BROTHERS",
+   "y": "1850 – 2008",
+   "c": "#c9a227"
+  },
+  "slot": "KÖTÜ KARAR",
+  "beats": [
+   [
+    "2007'de Lehman'ın kaldıracı raporlara göre yaklaşık 30'a 1'di.",
+    "P",
+    {
+     "v": "30'A 1",
+     "k": "2007 · RAPORLARA GÖRE KALDIRAÇ"
+    }
+   ],
+   [
+    "Yani elindeki her 1 dolar için yaklaşık 30 dolarlık varlık taşıyordu.",
+    "C",
+    {
+     "a": "1 $",
+     "b": "30 $ VARLIK",
+     "h": 1,
+     "v": "ELDEKİ HER DOLAR İÇİN"
+    }
+   ],
+   [
+    "Bu, varlıkların değeri sadece yüzde 3-4 düşse, bankanın sermayesinin neredeyse silinmesi demekti.",
+    "P",
+    {
+     "red": 1,
+     "v": "%3-4",
+     "k": "DÜŞÜŞ = SERMAYE SİLİNİR"
+    }
+   ],
+   [
+    "Ve konut fiyatları düşmeye başladı.",
+    "T",
+    {
+     "v": "KONUT FİYATLARI DÜŞTÜ",
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "lehman-2100-fragman",
+  "co": {
+   "n": "LEHMAN BROTHERS",
+   "y": "1850 – 2008",
+   "c": "#c9a227"
+  },
+  "slot": "FRAGMAN",
+  "beats": [
+   [
+    "Cuma, 12 Eylül 2008. New York Merkez Bankası'nda Wall Street'in en güçlü isimleri toplanıyor.",
+    "Y",
+    {
+     "v": "CUMA, 12 EYLÜL 2008",
+     "k": "NEW YORK MERKEZ BANKASI"
+    }
+   ],
+   [
+    "Gündem tek: Lehman'ı kim kurtaracak?",
+    "K",
+    {
+     "red": 1,
+     "v": "KİM KURTARACAK?",
+     "k": "GÜNDEM TEK"
+    }
+   ],
+   [
+    "Pazartesi sabahına kadar bir cevap bulunamazsa, dünya değişecek.",
+    "K",
+    {
+     "red": 1,
+     "v": "DÜNYA DEĞİŞECEK",
+     "k": "PAZARTESİ SABAHINA KADAR"
+    }
+   ],
+   [
+    "Lehman'ın son hafta sonu şimdi kanalda.",
+    "T",
+    {
+     "cta": "ŞİMDİ KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "lehman-2300-tartisma",
+  "co": {
+   "n": "LEHMAN BROTHERS",
+   "y": "1850 – 2008",
+   "c": "#c9a227"
+  },
+  "slot": "TARTIŞMA",
+  "beats": [
+   [
+    "Bir soru: 2008 krizi sana ya da ailene dokundu mu?",
+    "K",
+    {
+     "v": "2008 SANA DOKUNDU MU?"
+    }
+   ],
+   [
+    "Kimi işini kaybetti, kimi birikimini, kimi sadece haberlerde izledi.",
+    "L",
+    {
+     "i": [
+      "İŞ",
+      "BİRİKİM",
+      "HABERLER"
+     ]
+    }
+   ],
+   [
+    "Senin 2008 hatıran ne?",
+    "K",
+    {
+     "v": "SENİN 2008 HATIRAN"
+    }
+   ],
+   [
+    "Yorumlara yaz.",
+    "T",
+    {
+     "cta": "YORUMLARA YAZ"
+    }
+   ]
+  ]
+ }
+]

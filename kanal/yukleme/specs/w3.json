@@ -1,0 +1,1892 @@
+[
+ {
+  "id": "vine-0830-biliyor-muydun",
+  "co": {
+   "n": "VINE",
+   "y": "2012 – 2016",
+   "c": "#2fd3a5"
+  },
+  "slot": "BİLİYOR MUYDUN?",
+  "beats": [
+   [
+    "Twitter, Vine'ı daha uygulama piyasaya çıkmadan, 2012 sonbaharında satın aldı.",
+    "Y",
+    {
+     "v": "2012",
+     "k": "UYGULAMA DAHA ÇIKMADAN"
+    }
+   ],
+   [
+    "Raporlara göre fiyat yaklaşık 30 milyon dolardı.",
+    "P",
+    {
+     "cnt": [
+      0,
+      30,
+      0,
+      " MİLYON $"
+     ],
+     "k": "RAPORLARA GÖRE FİYAT"
+    }
+   ],
+   [
+    "Yani Twitter henüz kimsenin kullanmadığı bir uygulamaya bu parayı ödedi.",
+    "K",
+    {
+     "v": "KİMSE KULLANMIYORDU",
+     "k": "HENÜZ"
+    }
+   ],
+   [
+    "Birkaç ay sonra Vine, App Store'un en çok indirilen ücretsiz uygulaması oldu.",
+    "K",
+    {
+     "v": "1 NUMARA",
+     "k": "APP STORE · ÜCRETSİZ"
+    }
+   ],
+   [
+    "Peki bu kadar hızlı yükselen bir şey nasıl bu kadar hızlı öldü?",
+    "K",
+    {
+     "red": 1,
+     "v": "NASIL BU KADAR HIZLI ÖLDÜ?"
+    }
+   ],
+   [
+    "Bu akşam {19:00'da|saat yedide}.",
+    "T",
+    {
+     "cta": "BU AKŞAM 19:00"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "vine-1230-sok-rakam",
+  "co": {
+   "n": "VINE",
+   "y": "2012 – 2016",
+   "c": "#2fd3a5"
+  },
+  "slot": "ŞOK RAKAM",
+  "beats": [
+   [
+    "Vine'ın sınırı 6 saniyeydi.",
+    "P",
+    {
+     "v": "6 SANİYE",
+     "k": "VINE'IN SINIRI"
+    }
+   ],
+   [
+    "Bu kadar kısa bir sürede insanlar şaka yaptı, sihir yaptı, şarkı söyledi.",
+    "L",
+    {
+     "i": [
+      "ŞAKA",
+      "SİHİR",
+      "ŞARKI"
+     ]
+    }
+   ],
+   [
+    "Platform yaklaşık 200 milyon aktif kullanıcıya ulaştı.",
+    "P",
+    {
+     "cnt": [
+      0,
+      200,
+      0,
+      " MİLYON"
+     ],
+     "k": "AKTİF KULLANICI"
+    }
+   ],
+   [
+    "Ve 2016'da kapandı.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "KAPANDI",
+     "k": "2016"
+    }
+   ],
+   [
+    "İki yıl sonra benzer bir fikirle dünyayı ele geçiren uygulamanın adını hepimiz biliyoruz: TikTok.",
+    "K",
+    {
+     "v": "TIKTOK",
+     "k": "İKİ YIL SONRA"
+    }
+   ],
+   [
+    "Vine erken mi geldi, yoksa yanlış ellerde miydi? Kanalda.",
+    "T",
+    {
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "vine-1600-kotu-karar",
+  "co": {
+   "n": "VINE",
+   "y": "2012 – 2016",
+   "c": "#2fd3a5"
+  },
+  "slot": "KÖTÜ KARAR",
+  "beats": [
+   [
+    "Anlatılanlara göre 2015'te Vine'ın en popüler yıldızlarından bir grup, şirketle bir toplantı yaptı.",
+    "Y",
+    {
+     "v": "2015",
+     "k": "ANLATILANLARA GÖRE"
+    }
+   ],
+   [
+    "Teklifleri: Her birimize yılda yaklaşık 1,2 milyon dolar verin, biz de ayda belli sayıda video üretelim.",
+    "P",
+    {
+     "v": "1,2 MİLYON $",
+     "k": "KİŞİ BAŞI · YILLIK TEKLİF"
+    }
+   ],
+   [
+    "Vine bu teklifi kabul etmedi.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "RED"
+    }
+   ],
+   [
+    "Yıldızlar YouTube'a ve Instagram'a geçti.",
+    "L",
+    {
+     "i": [
+      "YOUTUBE",
+      "INSTAGRAM"
+     ]
+    }
+   ],
+   [
+    "İzleyiciler de onları takip etti.",
+    "T",
+    {
+     "v": "İZLEYİCİ DE GİTTİ",
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "vine-2100-fragman",
+  "co": {
+   "n": "VINE",
+   "y": "2012 – 2016",
+   "c": "#2fd3a5"
+  },
+  "slot": "FRAGMAN",
+  "beats": [
+   [
+    "Haziran 2013. Vine'ın çıkışından sadece beş ay sonra Instagram tek bir özellik ekliyor: 15 saniyelik video.",
+    "Y",
+    {
+     "v": "HAZİRAN 2013",
+     "k": "ÇIKIŞTAN 5 AY SONRA"
+    }
+   ],
+   [
+    "Vine'ın yıldızları ilk kez başka bir sahneye bakmaya başlıyor.",
+    "C",
+    {
+     "a": "6 SANİYE",
+     "b": "15 SANİYE",
+     "h": 1,
+     "v": "VINE VS INSTAGRAM"
+    }
+   ],
+   [
+    "Ve kısa video tarihinin ilk büyük savaşı başlıyor.",
+    "K",
+    {
+     "red": 1,
+     "v": "İLK BÜYÜK SAVAŞ",
+     "k": "KISA VİDEO TARİHİ"
+    }
+   ],
+   [
+    "Vine'ın çöküşü şimdi kanalda.",
+    "T",
+    {
+     "cta": "ŞİMDİ KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "vine-2300-tartisma",
+  "co": {
+   "n": "VINE",
+   "y": "2012 – 2016",
+   "c": "#2fd3a5"
+  },
+  "slot": "TARTIŞMA",
+  "beats": [
+   [
+    "Bir soru: Sence 6 saniye mi daha komikti, yoksa bugünün 60 saniyelik videoları mı?",
+    "C",
+    {
+     "a": "6 SANİYE",
+     "b": "60 SANİYE",
+     "h": -1,
+     "v": "HANGİSİ DAHA KOMİK?"
+    }
+   ],
+   [
+    "Ben açık konuşayım, bugün bir videonun ilk 6 saniyesinde bir şey olmazsa kaydırıyorum.",
+    "K",
+    {
+     "v": "İLK 6 SANİYE",
+     "k": "BENİM KURALIM"
+    }
+   ],
+   [
+    "Belki de Vine haklıydı.",
+    "K",
+    {
+     "v": "BELKİ VINE HAKLIYDI"
+    }
+   ],
+   [
+    "Sen ne düşünüyorsun? Yorumlara yaz.",
+    "T",
+    {
+     "cta": "YORUMLARA YAZ"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "googleplus-0830-biliyor-muydun",
+  "co": {
+   "n": "GOOGLE+",
+   "y": "2011 – 2019",
+   "c": "#ff6b57"
+  },
+  "slot": "BİLİYOR MUYDUN?",
+  "beats": [
+   [
+    "Google+ ilk açıldığında sadece davetiyeyle girilebiliyordu.",
+    "K",
+    {
+     "v": "SADECE DAVETİYEYLE",
+     "k": "İLK GÜNLER"
+    }
+   ],
+   [
+    "Davetiye bulmak bir statü göstergesiydi, internette davetiye satanlar bile çıktı.",
+    "K",
+    {
+     "v": "STATÜ",
+     "k": "DAVETİYE SATANLAR BİLE ÇIKTI"
+    }
+   ],
+   [
+    "İlk birkaç haftada on milyonlarca kişi kaydoldu.",
+    "K",
+    {
+     "v": "ON MİLYONLARCA KAYIT",
+     "k": "İLK BİRKAÇ HAFTA"
+    }
+   ],
+   [
+    "Tarihin en hızlı büyüyen sosyal ağlarından biriydi.",
+    "K",
+    {
+     "v": "EN HIZLI BÜYÜYENLERDEN",
+     "k": "SOSYAL AĞ TARİHİ"
+    }
+   ],
+   [
+    "Sonra herkes kayıt oldu, ama kimse geri gelmedi.",
+    "K",
+    {
+     "red": 1,
+     "v": "KİMSE GERİ GELMEDİ"
+    }
+   ],
+   [
+    "Bu akşam {19:00'da|saat yedide}.",
+    "T",
+    {
+     "cta": "BU AKŞAM 19:00"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "googleplus-1230-sok-rakam",
+  "co": {
+   "n": "GOOGLE+",
+   "y": "2011 – 2019",
+   "c": "#ff6b57"
+  },
+  "slot": "ŞOK RAKAM",
+  "beats": [
+   [
+    "Google'ın kendi açıklamasına göre, Google+ kapanmadan önce kullanıcı oturumlarının yüzde 90'ı beş saniyeden kısa sürüyordu.",
+    "P",
+    {
+     "v": "%90",
+     "k": "5 SANİYEDEN KISA OTURUM"
+    }
+   ],
+   [
+    "Beş saniye.",
+    "P",
+    {
+     "red": 1,
+     "v": "5 SANİYE"
+    }
+   ],
+   [
+    "Bir sayfayı açıp kapatmaya yetecek kadar.",
+    "K",
+    {
+     "v": "AÇ · KAPAT"
+    }
+   ],
+   [
+    "Dünyanın en büyük internet şirketi, kullanıcıların beş saniyede terk ettiği bir sosyal ağı sekiz yıl ayakta tuttu.",
+    "P",
+    {
+     "v": "8 YIL",
+     "k": "AYAKTA TUTULDU"
+    }
+   ],
+   [
+    "Kanalda.",
+    "T",
+    {
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "googleplus-1600-kotu-karar",
+  "co": {
+   "n": "GOOGLE+",
+   "y": "2011 – 2019",
+   "c": "#ff6b57"
+  },
+  "slot": "KÖTÜ KARAR",
+  "beats": [
+   [
+    "2013'te Google bir karar aldı:",
+    "Y",
+    {
+     "v": "2013",
+     "k": "GOOGLE'IN KARARI"
+    }
+   ],
+   [
+    "YouTube'da yorum yapmak isteyen herkes Google+ hesabı açmak zorunda.",
+    "C",
+    {
+     "a": "YOUTUBE YORUMU",
+     "b": "GOOGLE+ HESABI",
+     "h": 1,
+     "v": "ZORUNLU"
+    }
+   ],
+   [
+    "Kullanıcılar isyan etti.",
+    "K",
+    {
+     "red": 1,
+     "v": "İSYAN"
+    }
+   ],
+   [
+    "Hatta YouTube'un kurucularından biri, yıllardır ilk kez bir yorum yazıp tam olarak şunu sordu: Bir videoya yorum yapmak için neden Google+ hesabına ihtiyacım var?",
+    "Q",
+    {
+     "v": "Bir videoya yorum yapmak için neden Google+ hesabına ihtiyacım var?",
+     "k": "YOUTUBE'UN KURUCULARINDAN BİRİ"
+    }
+   ],
+   [
+    "Google sonunda geri adım attı.",
+    "K",
+    {
+     "v": "GERİ ADIM"
+    }
+   ],
+   [
+    "Ama iş işten geçmişti.",
+    "T",
+    {
+     "v": "İŞ İŞTEN GEÇTİ",
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "googleplus-2100-fragman",
+  "co": {
+   "n": "GOOGLE+",
+   "y": "2011 – 2019",
+   "c": "#ff6b57"
+  },
+  "slot": "FRAGMAN",
+  "beats": [
+   [
+    "Ekim 2018. Google bir açıklama yapıyor:",
+    "Y",
+    {
+     "v": "EKİM 2018",
+     "k": "GOOGLE AÇIKLAMA YAPIYOR"
+    }
+   ],
+   [
+    "Google+ üzerinde bir yazılım hatası, kullanıcıların bazı profil bilgilerinin dışarıdan uygulamalar tarafından görülebilmesine yol açmış olabilir.",
+    "K",
+    {
+     "red": 1,
+     "v": "YAZILIM HATASI",
+     "k": "PROFİL BİLGİLERİ"
+    }
+   ],
+   [
+    "Ve aynı açıklamada şu cümle: Google+ kapatılacak.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "KAPATILACAK",
+     "k": "AYNI AÇIKLAMADA"
+    }
+   ],
+   [
+    "Google'ın sosyal ağ hayali nasıl bitti? Şimdi kanalda.",
+    "T",
+    {
+     "cta": "ŞİMDİ KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "googleplus-2300-tartisma",
+  "co": {
+   "n": "GOOGLE+",
+   "y": "2011 – 2019",
+   "c": "#ff6b57"
+  },
+  "slot": "TARTIŞMA",
+  "beats": [
+   [
+    "Dürüst ol: Hiç Google+ hesabın oldu mu?",
+    "K",
+    {
+     "v": "HESABIN OLDU MU?",
+     "k": "DÜRÜST OL"
+    }
+   ],
+   [
+    "Olduysa, en son ne zaman girdin?",
+    "K",
+    {
+     "v": "EN SON NE ZAMAN?"
+    }
+   ],
+   [
+    "Ben bir kere girdim, profil fotoğrafımı koydum ve bir daha hiç açmadım.",
+    "K",
+    {
+     "v": "BİR KERE",
+     "k": "BENİM HİKÂYEM"
+    }
+   ],
+   [
+    "Senin Google+ hikâyen ne? Yorumlara yaz.",
+    "T",
+    {
+     "cta": "YORUMLARA YAZ"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "segway-0830-biliyor-muydun",
+  "co": {
+   "n": "SEGWAY",
+   "y": "2001 – 2020",
+   "c": "#9fc3dd"
+  },
+  "slot": "BİLİYOR MUYDUN?",
+  "beats": [
+   [
+    "Segway tanıtılmadan önce kod adı \"Ginger\"dı.",
+    "K",
+    {
+     "v": "\"GINGER\"",
+     "k": "KOD ADI"
+    }
+   ],
+   [
+    "Mucidi hakkında yazılacak bir kitabın teklifi internete sızdı ve dünyayı değiştirecek gizli bir icattan bahsediliyordu.",
+    "K",
+    {
+     "v": "GİZLİ İCAT",
+     "k": "SIZAN KİTAP TEKLİFİ"
+    }
+   ],
+   [
+    "Aylarca herkes tahmin yürüttü: Bir uçan araba mı? Yeni bir enerji kaynağı mı?",
+    "L",
+    {
+     "i": [
+      "UÇAN ARABA?",
+      "YENİ ENERJİ?"
+     ]
+    }
+   ],
+   [
+    "Aralık 2001'de perde açıldı.",
+    "Y",
+    {
+     "v": "ARALIK 2001",
+     "k": "PERDE AÇILIYOR"
+    }
+   ],
+   [
+    "Ve karşılarında iki tekerlekli bir scooter vardı.",
+    "K",
+    {
+     "red": 1,
+     "v": "İKİ TEKERLEKLİ SCOOTER"
+    }
+   ],
+   [
+    "Bu akşam {19:00'da|saat yedide}.",
+    "T",
+    {
+     "cta": "BU AKŞAM 19:00"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "segway-1230-sok-rakam",
+  "co": {
+   "n": "SEGWAY",
+   "y": "2001 – 2020",
+   "c": "#9fc3dd"
+  },
+  "slot": "ŞOK RAKAM",
+  "beats": [
+   [
+    "Segway'in mucidinin, satışların kısa sürede haftada 10 bin adede ulaşacağını öngördüğü anlatılır.",
+    "P",
+    {
+     "cnt": [
+      0,
+      10000,
+      0,
+      ""
+     ],
+     "k": "HAFTADA · ÖNGÖRÜ"
+    }
+   ],
+   [
+    "Gerçekte ise ilk birkaç yılda toplam satış, beklenen tek bir yılın çok altında kaldı.",
+    "K",
+    {
+     "red": 1,
+     "v": "ÇOK ALTINDA",
+     "k": "GERÇEK SATIŞ"
+    }
+   ],
+   [
+    "Fiyat yaklaşık 5.000 dolar.",
+    "P",
+    {
+     "cnt": [
+      0,
+      5000,
+      0,
+      " $"
+     ],
+     "k": "FİYAT"
+    }
+   ],
+   [
+    "Yani bir ikinci el araba fiyatına, yürüyerek gidebileceğin yere biraz daha hızlı gitmek.",
+    "C",
+    {
+     "a": "İKİNCİ EL ARABA",
+     "b": "SEGWAY",
+     "h": -1,
+     "v": "AYNI FİYAT"
+    }
+   ],
+   [
+    "Kanalda.",
+    "T",
+    {
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "segway-1600-kotu-karar",
+  "co": {
+   "n": "SEGWAY",
+   "y": "2001 – 2020",
+   "c": "#9fc3dd"
+  },
+  "slot": "KÖTÜ KARAR",
+  "beats": [
+   [
+    "Segway'in en büyük sorunu nerede kullanılacağıydı.",
+    "K",
+    {
+     "v": "NEREDE KULLANILACAK?",
+     "k": "EN BÜYÜK SORUN"
+    }
+   ],
+   [
+    "Kaldırım için fazla hızlı, yol için fazla yavaş.",
+    "C",
+    {
+     "a": "KALDIRIM: HIZLI",
+     "b": "YOL: YAVAŞ",
+     "h": -1,
+     "v": "ARADA KALDI"
+    }
+   ],
+   [
+    "Pek çok şehir onu kaldırımlarda yasakladı.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "YASAK",
+     "k": "KALDIRIMLARDA"
+    }
+   ],
+   [
+    "Yani dünyayı değiştirecek araç, gidebileceği bir yer bulamadı.",
+    "K",
+    {
+     "v": "GİDECEK YER YOK"
+    }
+   ],
+   [
+    "Mühendislik harikası bir makine, hiç kimsenin sorusuna cevap değildi.",
+    "T",
+    {
+     "v": "SORUSUZ CEVAP",
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "segway-2100-fragman",
+  "co": {
+   "n": "SEGWAY",
+   "y": "2001 – 2020",
+   "c": "#9fc3dd"
+  },
+  "slot": "FRAGMAN",
+  "beats": [
+   [
+    "2015, Pekin. Dünya Atletizm Şampiyonası.",
+    "Y",
+    {
+     "v": "2015 · PEKİN",
+     "k": "DÜNYA ATLETİZM ŞAMPİYONASI"
+    }
+   ],
+   [
+    "Tarihin en hızlı insanı Usain Bolt, zafer turunu atıyor.",
+    "K",
+    {
+     "v": "USAIN BOLT",
+     "k": "ZAFER TURU"
+    }
+   ],
+   [
+    "Arkasından bir kameraman Segway'le geliyor.",
+    "K",
+    {
+     "v": "SEGWAY'LE KAMERAMAN"
+    }
+   ],
+   [
+    "Ve Segway, dünyanın en hızlı adamına çarpıyor.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "ÇARPTI"
+    }
+   ],
+   [
+    "Bu görüntü Segway'in hikâyesini özetliyordu.",
+    "K",
+    {
+     "v": "HİKÂYENİN ÖZETİ"
+    }
+   ],
+   [
+    "Şimdi kanalda.",
+    "T",
+    {
+     "cta": "ŞİMDİ KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "segway-2300-tartisma",
+  "co": {
+   "n": "SEGWAY",
+   "y": "2001 – 2020",
+   "c": "#9fc3dd"
+  },
+  "slot": "TARTIŞMA",
+  "beats": [
+   [
+    "Segway başarısız oldu.",
+    "K",
+    {
+     "v": "BAŞARISIZ",
+     "k": "AMA"
+    }
+   ],
+   [
+    "Ama bugün şehirlerde kiralık elektrikli scooter'lar her yerde.",
+    "K",
+    {
+     "v": "ELEKTRİKLİ SCOOTER",
+     "k": "BUGÜN HER YERDE"
+    }
+   ],
+   [
+    "Yani belki Segway fikirde haklıydı, sadece fiyatta ve zamanlamada yanıldı.",
+    "C",
+    {
+     "a": "FİKİR",
+     "b": "FİYAT · ZAMANLAMA",
+     "h": 0,
+     "v": "SEGWAY NEREDE HAKLIYDI?"
+    }
+   ],
+   [
+    "Sen elektrikli scooter kullanıyor musun?",
+    "K",
+    {
+     "v": "SCOOTER KULLANIYOR MUSUN?"
+    }
+   ],
+   [
+    "Sence şehirler için iyi bir şey mi, yoksa kaldırımların yeni belası mı?",
+    "C",
+    {
+     "a": "İYİ BİR ŞEY",
+     "b": "YENİ BELA",
+     "h": -1,
+     "v": "ŞEHİRLER İÇİN"
+    }
+   ],
+   [
+    "Yorumlara yaz.",
+    "T",
+    {
+     "cta": "YORUMLARA YAZ"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "quibi-0830-biliyor-muydun",
+  "co": {
+   "n": "QUIBI",
+   "y": "Nis 2020 – Ara 2020",
+   "c": "#ff8a3d"
+  },
+  "slot": "BİLİYOR MUYDUN?",
+  "beats": [
+   [
+    "Quibi'nin adı iki kelimenin kısaltmasıydı: hızlı lokmalar.",
+    "K",
+    {
+     "v": "HIZLI LOKMALAR",
+     "k": "İSMİN SIRRI"
+    }
+   ],
+   [
+    "Fikir, her bölümü 10 dakikadan kısa, Hollywood kalitesinde diziler.",
+    "K",
+    {
+     "v": "10 DAKİKADAN KISA",
+     "k": "HOLLYWOOD KALİTESİ"
+    }
+   ],
+   [
+    "Telefonunu yan çevirdiğinde görüntü de yatay, dik tuttuğunda dikey oluyordu.",
+    "C",
+    {
+     "a": "YATAY",
+     "b": "DİKEY",
+     "h": -1,
+     "v": "TELEFONU ÇEVİR"
+    }
+   ],
+   [
+    "Bunun için özel bir teknoloji geliştirmişlerdi.",
+    "K",
+    {
+     "v": "ÖZEL TEKNOLOJİ"
+    }
+   ],
+   [
+    "Ve bu teknoloji bile bir patent davasına konu oldu.",
+    "K",
+    {
+     "red": 1,
+     "v": "PATENT DAVASI"
+    }
+   ],
+   [
+    "Bu akşam {19:00'da|saat yedide}.",
+    "T",
+    {
+     "cta": "BU AKŞAM 19:00"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "quibi-1230-sok-rakam",
+  "co": {
+   "n": "QUIBI",
+   "y": "Nis 2020 – Ara 2020",
+   "c": "#ff8a3d"
+  },
+  "slot": "ŞOK RAKAM",
+  "beats": [
+   [
+    "Quibi yaklaşık 1,75 milyar dolar topladı.",
+    "P",
+    {
+     "cnt": [
+      0,
+      1.75,
+      2,
+      " MİLYAR $"
+     ],
+     "k": "TOPLANAN PARA"
+    }
+   ],
+   [
+    "Uygulama 6 Nisan 2020'de açıldı.",
+    "Y",
+    {
+     "v": "6 NİSAN 2020",
+     "k": "AÇILIŞ"
+    }
+   ],
+   [
+    "21 Ekim 2020'de kapanacağını duyurdu.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "KAPANIŞ",
+     "k": "21 EKİM 2020"
+    }
+   ],
+   [
+    "Yaklaşık 6,5 ay.",
+    "P",
+    {
+     "v": "6,5 AY",
+     "k": "ÖMRÜ"
+    }
+   ],
+   [
+    "Kabaca hesaplarsan, açık kaldığı her gün yaklaşık 8 milyon dolar yaktı.",
+    "P",
+    {
+     "red": 1,
+     "cnt": [
+      0,
+      8,
+      0,
+      " MİLYON $"
+     ],
+     "k": "GÜNDE YAKILAN"
+    }
+   ],
+   [
+    "Tarihin en pahalı ve en kısa ömürlü yayın platformlarından biri. Kanalda.",
+    "T",
+    {
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "quibi-1600-kotu-karar",
+  "co": {
+   "n": "QUIBI",
+   "y": "Nis 2020 – Ara 2020",
+   "c": "#ff8a3d"
+  },
+  "slot": "KÖTÜ KARAR",
+  "beats": [
+   [
+    "Quibi ilk çıktığında uygulamadaki videoların ekran görüntüsünü almak ya da onları televizyona yansıtmak mümkün değildi.",
+    "K",
+    {
+     "red": 1,
+     "v": "EKRAN GÖRÜNTÜSÜ YOK",
+     "k": "İLK ÇIKTIĞINDA"
+    }
+   ],
+   [
+    "Yani bir sahneyi arkadaşına gösteremiyordun, internette paylaşamıyordun, mem yapamıyordun.",
+    "L",
+    {
+     "i": [
+      "GÖSTEREMEZSİN",
+      "PAYLAŞAMAZSIN",
+      "MEM YAPAMAZSIN"
+     ]
+    }
+   ],
+   [
+    "Ücretsiz reklamın en güçlü yolunu, kendi elleriyle kapattılar.",
+    "T",
+    {
+     "v": "KAPIYI KENDİ KAPATTI",
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "quibi-2100-fragman",
+  "co": {
+   "n": "QUIBI",
+   "y": "Nis 2020 – Ara 2020",
+   "c": "#ff8a3d"
+  },
+  "slot": "FRAGMAN",
+  "beats": [
+   [
+    "Mart 2020. Quibi'nin açılışına birkaç hafta kala dünya kapanıyor.",
+    "Y",
+    {
+     "v": "MART 2020",
+     "k": "AÇILIŞA HAFTALAR KALA"
+    }
+   ],
+   [
+    "Pandemi. İnsanlar evde.",
+    "K",
+    {
+     "red": 1,
+     "v": "PANDEMİ"
+    }
+   ],
+   [
+    "Otobüs yok, kuyruk yok, kahve molası yok.",
+    "L",
+    {
+     "i": [
+      "OTOBÜS YOK",
+      "KUYRUK YOK",
+      "KAHVE MOLASI YOK"
+     ]
+    }
+   ],
+   [
+    "Quibi tam da o boş dakikalar için tasarlanmıştı.",
+    "K",
+    {
+     "v": "BOŞ DAKİKALAR",
+     "k": "QUIBI'NİN HEDEFİ"
+    }
+   ],
+   [
+    "Ve o dakikalar bir gecede yok oldu.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "YOK OLDU",
+     "k": "BİR GECEDE"
+    }
+   ],
+   [
+    "1,75 milyar dolarlık zamanlama şimdi kanalda.",
+    "T",
+    {
+     "cta": "ŞİMDİ KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "quibi-2300-tartisma",
+  "co": {
+   "n": "QUIBI",
+   "y": "Nis 2020 – Ara 2020",
+   "c": "#ff8a3d"
+  },
+  "slot": "TARTIŞMA",
+  "beats": [
+   [
+    "Quibi'nin hatası ne olursa olsun, kısa video fikri öldü mü? Hayır.",
+    "K",
+    {
+     "v": "KISA VİDEO ÖLDÜ MÜ?"
+    }
+   ],
+   [
+    "Bugün YouTube Shorts, TikTok, Reels milyarlarca kişiye ulaşıyor.",
+    "L",
+    {
+     "i": [
+      "SHORTS",
+      "TIKTOK",
+      "REELS"
+     ]
+    }
+   ],
+   [
+    "Hem de ücretsiz.",
+    "K",
+    {
+     "v": "ÜCRETSİZ"
+    }
+   ],
+   [
+    "Sence insanlar kısa video için para öder mi? Sen öder miydin?",
+    "K",
+    {
+     "v": "PARA ÖDER MİSİN?"
+    }
+   ],
+   [
+    "Yorumlara yaz.",
+    "T",
+    {
+     "cta": "YORUMLARA YAZ"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pebble-0830-biliyor-muydun",
+  "co": {
+   "n": "PEBBLE",
+   "y": "2012 – 2016",
+   "c": "#ff7262"
+  },
+  "slot": "BİLİYOR MUYDUN?",
+  "beats": [
+   [
+    "Pebble'ın kurucusu, akıllı saat fikri için yatırımcılara gittiğinde pek çoğu kapıyı kapattı.",
+    "K",
+    {
+     "red": 1,
+     "v": "KAPILAR KAPANDI",
+     "k": "YATIRIMCILAR"
+    }
+   ],
+   [
+    "O da doğrudan insanlara sordu.",
+    "K",
+    {
+     "v": "DOĞRUDAN İNSANLARA"
+    }
+   ],
+   [
+    "2012'de Kickstarter'da 100 bin dolarlık bir hedef koydu.",
+    "P",
+    {
+     "v": "100.000 $",
+     "k": "2012 · KICKSTARTER HEDEFİ"
+    }
+   ],
+   [
+    "Kampanya bittiğinde toplanan para 10 milyon doları geçmişti.",
+    "P",
+    {
+     "cnt": [
+      0,
+      10,
+      0,
+      " MİLYON $+"
+     ],
+     "k": "TOPLANAN"
+    }
+   ],
+   [
+    "O güne kadar sitenin rekoru.",
+    "K",
+    {
+     "v": "REKOR",
+     "k": "O GÜNE KADAR"
+    }
+   ],
+   [
+    "Bu akşam {19:00'da|saat yedide}.",
+    "T",
+    {
+     "cta": "BU AKŞAM 19:00"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pebble-1230-sok-rakam",
+  "co": {
+   "n": "PEBBLE",
+   "y": "2012 – 2016",
+   "c": "#ff7262"
+  },
+  "slot": "ŞOK RAKAM",
+  "beats": [
+   [
+    "2012: Pebble Kickstarter'da 10 milyon doları aşan destek topluyor.",
+    "P",
+    {
+     "cnt": [
+      0,
+      10,
+      0,
+      " MİLYON $+"
+     ],
+     "k": "2012 · KICKSTARTER"
+    }
+   ],
+   [
+    "2015: Yeni modeli için 20 milyon dolardan fazla topluyor, yine rekor.",
+    "P",
+    {
+     "cnt": [
+      0,
+      20,
+      0,
+      " MİLYON $+"
+     ],
+     "k": "2015 · YİNE REKOR"
+    }
+   ],
+   [
+    "Aralık 2016: Şirketin varlıkları, raporlara göre birkaç on milyon dolara satılıyor.",
+    "K",
+    {
+     "red": 1,
+     "v": "SATILDI",
+     "k": "ARALIK 2016"
+    }
+   ],
+   [
+    "İnsanlar Pebble'ı sevdi. Ama sevgi, bir şirketi ayakta tutmaya yetmedi.",
+    "C",
+    {
+     "a": "SEVGİ",
+     "b": "ŞİRKET",
+     "h": -1,
+     "v": "YETMEDİ"
+    }
+   ],
+   [
+    "Kanalda.",
+    "T",
+    {
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pebble-1600-kotu-karar",
+  "co": {
+   "n": "PEBBLE",
+   "y": "2012 – 2016",
+   "c": "#ff7262"
+  },
+  "slot": "KÖTÜ KARAR",
+  "beats": [
+   [
+    "Raporlara göre 2015'te ünlü bir saat üreticisi Pebble'ı yüz milyonlarca dolara almak istedi.",
+    "Y",
+    {
+     "v": "2015",
+     "k": "RAPORLARA GÖRE"
+    }
+   ],
+   [
+    "Pebble reddetti.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "RED"
+    }
+   ],
+   [
+    "Bir yıl sonra, büyük ihtimalle bunun çok altında bir fiyata satılmak zorunda kaldı.",
+    "C",
+    {
+     "a": "TEKLİF",
+     "b": "SATIŞ FİYATI",
+     "h": 0,
+     "v": "BİR YIL SONRA"
+    }
+   ],
+   [
+    "Bazen en iyi teklif, kalbin \"daha iyisini yapabiliriz\" dediği andadır.",
+    "T",
+    {
+     "v": "EN İYİ TEKLİF",
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pebble-2100-fragman",
+  "co": {
+   "n": "PEBBLE",
+   "y": "2012 – 2016",
+   "c": "#ff7262"
+  },
+  "slot": "FRAGMAN",
+  "beats": [
+   [
+    "2016 sonu. Pebble kapandığında herkes saatlerin öleceğini düşündü.",
+    "Y",
+    {
+     "v": "2016 SONU",
+     "k": "PEBBLE KAPANIYOR"
+    }
+   ],
+   [
+    "Çünkü sunucular kapanacaktı.",
+    "K",
+    {
+     "red": 1,
+     "v": "SUNUCULAR KAPANIYOR"
+    }
+   ],
+   [
+    "Ama hayranlar pes etmedi.",
+    "K",
+    {
+     "v": "HAYRANLAR PES ETMEDİ"
+    }
+   ],
+   [
+    "Kendi sunucularını kurdular, saatleri yaşattılar.",
+    "K",
+    {
+     "v": "KENDİ SUNUCULARI"
+    }
+   ],
+   [
+    "Ve yıllar sonra beklenmedik bir şey oldu. Mezar taşı kımıldadı.",
+    "K",
+    {
+     "v": "MEZAR TAŞI KIMILDADI",
+     "k": "YILLAR SONRA"
+    }
+   ],
+   [
+    "Pebble'ın hikâyesi şimdi kanalda.",
+    "T",
+    {
+     "cta": "ŞİMDİ KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pebble-2300-tartisma",
+  "co": {
+   "n": "PEBBLE",
+   "y": "2012 – 2016",
+   "c": "#ff7262"
+  },
+  "slot": "TARTIŞMA",
+  "beats": [
+   [
+    "Akıllı saat kullanıyor musun? Kullanıyorsan en çok hangi özelliğini kullanıyorsun?",
+    "K",
+    {
+     "v": "AKILLI SAAT?",
+     "k": "BİR SORU"
+    }
+   ],
+   [
+    "Ben itiraf edeyim, çoğunlukla saate bakıyorum ve bildirimleri kapatıyorum.",
+    "K",
+    {
+     "v": "SAATE BAKIYORUM",
+     "k": "İTİRAF"
+    }
+   ],
+   [
+    "Pebble haftalarca giden piliyle övünüyordu. Bugünün saatleri her gün şarj istiyor.",
+    "C",
+    {
+     "a": "UZUN PİL",
+     "b": "GÜNLÜK ŞARJ",
+     "h": -1,
+     "v": "PEBBLE VS BUGÜN"
+    }
+   ],
+   [
+    "Sence ilerleme mi bu, gerileme mi?",
+    "C",
+    {
+     "a": "İLERLEME",
+     "b": "GERİLEME",
+     "h": -1,
+     "v": "SENCE?"
+    }
+   ],
+   [
+    "Yorumlara yaz.",
+    "T",
+    {
+     "cta": "YORUMLARA YAZ"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "atari-0830-biliyor-muydun",
+  "co": {
+   "n": "ATARI",
+   "y": "1972 – 1984",
+   "c": "#ff6a4d"
+  },
+  "slot": "BİLİYOR MUYDUN?",
+  "beats": [
+   [
+    "Steve Jobs, Apple'ı kurmadan önce nerede çalışıyordu biliyor musun? Atari'de.",
+    "K",
+    {
+     "v": "STEVE JOBS",
+     "k": "APPLE'DAN ÖNCE"
+    }
+   ],
+   [
+    "Anlatılana göre Atari'de bir oyun tasarımı işi aldı ve arkadaşı Steve Wozniak'tan yardım istedi.",
+    "K",
+    {
+     "v": "OYUN TASARIMI",
+     "k": "ANLATILANA GÖRE"
+    }
+   ],
+   [
+    "Yani Apple'ın iki kurucusu, ilk büyük ortak işlerinden birini bir Atari oyunu için yaptı.",
+    "K",
+    {
+     "v": "İLK ORTAK İŞ",
+     "k": "APPLE'IN İKİ KURUCUSU"
+    }
+   ],
+   [
+    "Bu akşam {19:00'da|saat yedide}.",
+    "T",
+    {
+     "cta": "BU AKŞAM 19:00"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "atari-1230-sok-rakam",
+  "co": {
+   "n": "ATARI",
+   "y": "1972 – 1984",
+   "c": "#ff6a4d"
+  },
+  "slot": "ŞOK RAKAM",
+  "beats": [
+   [
+    "1983'te Amerika'daki ev video oyun pazarı çöktü.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "ÇÖKÜŞ",
+     "k": "1983 · EV OYUN PAZARI"
+    }
+   ],
+   [
+    "Bazı tahminlere göre sektörün gelirleri birkaç yıl içinde yüzde 90'dan fazla düştü.",
+    "P",
+    {
+     "red": 1,
+     "v": "%90+",
+     "k": "GELİR KAYBI · TAHMİNİ"
+    }
+   ],
+   [
+    "Bu çöküşün merkezinde bir şirket vardı: Atari.",
+    "K",
+    {
+     "v": "ATARI",
+     "k": "ÇÖKÜŞÜN MERKEZİ"
+    }
+   ],
+   [
+    "Video oyununu evlere sokan şirket, onu neredeyse evlerden de çıkaracaktı.",
+    "C",
+    {
+     "a": "EVLERE SOKTU",
+     "b": "EVLERDEN ÇIKARDI",
+     "h": 1,
+     "v": "ATARI"
+    }
+   ],
+   [
+    "Kanalda.",
+    "T",
+    {
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "atari-1600-kotu-karar",
+  "co": {
+   "n": "ATARI",
+   "y": "1972 – 1984",
+   "c": "#ff6a4d"
+  },
+  "slot": "KÖTÜ KARAR",
+  "beats": [
+   [
+    "1982'de Atari, dönemin en büyük gişe filmlerinden birinin oyununu yapma hakkını yüklü bir paraya aldı.",
+    "Y",
+    {
+     "v": "1982",
+     "k": "GİŞE FİLMİNİN OYUNU"
+    }
+   ],
+   [
+    "Ama oyunun yılbaşına yetişmesi gerekiyordu.",
+    "K",
+    {
+     "v": "YILBAŞI",
+     "k": "SON TARİH"
+    }
+   ],
+   [
+    "Tek bir programcıya yaklaşık beş hafta verildi.",
+    "P",
+    {
+     "red": 1,
+     "v": "5 HAFTA",
+     "k": "TEK PROGRAMCI"
+    }
+   ],
+   [
+    "Oyun çıktı, kafa karıştırıcıydı, hayal kırıklığı yarattı.",
+    "L",
+    {
+     "i": [
+      "KAFA KARIŞTIRICI",
+      "HAYAL KIRIKLIĞI"
+     ]
+    }
+   ],
+   [
+    "Ve bugün hâlâ tarihin en kötü oyunları listelerinde.",
+    "T",
+    {
+     "v": "EN KÖTÜLER LİSTESİ",
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "atari-2100-fragman",
+  "co": {
+   "n": "ATARI",
+   "y": "1972 – 1984",
+   "c": "#ff6a4d"
+  },
+  "slot": "FRAGMAN",
+  "beats": [
+   [
+    "Eylül 1983. New Mexico'daki Alamogordo kasabası.",
+    "Y",
+    {
+     "v": "EYLÜL 1983",
+     "k": "ALAMOGORDO · NEW MEXICO"
+    }
+   ],
+   [
+    "Kamyonlar şehir çöplüğüne geliyor ve tonlarca Atari kartuşunu, konsolunu döküyor.",
+    "K",
+    {
+     "red": 1,
+     "v": "TONLARCA KARTUŞ",
+     "k": "ŞEHİR ÇÖPLÜĞÜ"
+    }
+   ],
+   [
+    "Yıllarca bir şehir efsanesi olarak anlatıldı.",
+    "K",
+    {
+     "v": "ŞEHİR EFSANESİ",
+     "k": "YILLARCA"
+    }
+   ],
+   [
+    "2014'te bir belgesel ekibi çöplüğü kazdı.",
+    "Y",
+    {
+     "v": "2014",
+     "k": "BELGESEL EKİBİ KAZIYOR"
+    }
+   ],
+   [
+    "Ve efsane gerçek çıktı.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "GERÇEK"
+    }
+   ],
+   [
+    "Atari'nin çöküşü şimdi kanalda.",
+    "T",
+    {
+     "cta": "ŞİMDİ KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "atari-2300-tartisma",
+  "co": {
+   "n": "ATARI",
+   "y": "1972 – 1984",
+   "c": "#ff6a4d"
+  },
+  "slot": "TARTIŞMA",
+  "beats": [
+   [
+    "İlk oynadığın oyun konsolu neydi?",
+    "K",
+    {
+     "v": "İLK KONSOLUN?"
+    }
+   ],
+   [
+    "Atari mi, Sega mı, Nintendo mu, PlayStation mı?",
+    "L",
+    {
+     "i": [
+      "ATARI",
+      "SEGA",
+      "NINTENDO",
+      "PLAYSTATION"
+     ]
+    }
+   ],
+   [
+    "Yoksa atari salonlarında jetonla mı başladın?",
+    "K",
+    {
+     "v": "JETONLA MI?"
+    }
+   ],
+   [
+    "Türkiye'de bir zamanlar bütün oyun salonlarına \"atari salonu\" denirdi.",
+    "K",
+    {
+     "v": "\"ATARİ SALONU\"",
+     "k": "TÜRKİYE'DE"
+    }
+   ],
+   [
+    "Senin ilk oyunun neydi? Yorumlara yaz.",
+    "T",
+    {
+     "cta": "YORUMLARA YAZ"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "commodore-0830-biliyor-muydun",
+  "co": {
+   "n": "COMMODORE",
+   "y": "1954 – 1994",
+   "c": "#7fb2ff"
+  },
+  "slot": "BİLİYOR MUYDUN?",
+  "beats": [
+   [
+    "Commodore'un kurucusu Jack Tramiel, İkinci Dünya Savaşı'nda bir toplama kampından sağ kurtulmuş bir göçmendi.",
+    "K",
+    {
+     "v": "JACK TRAMIEL",
+     "k": "KURUCU"
+    }
+   ],
+   [
+    "ABD'ye geldi, daktilo tamirciliğiyle başladı.",
+    "K",
+    {
+     "v": "DAKTİLO TAMİRCİSİ",
+     "k": "BAŞLANGIÇ"
+    }
+   ],
+   [
+    "Sloganı netti: Bilgisayarlar seçkinler için değil, kitleler için.",
+    "Q",
+    {
+     "v": "Bilgisayarlar seçkinler için değil, kitleler için.",
+     "k": "SLOGAN"
+    }
+   ],
+   [
+    "Ve bu sloganla milyonlarca eve bilgisayar soktu.",
+    "K",
+    {
+     "v": "MİLYONLARCA EV"
+    }
+   ],
+   [
+    "Bu akşam {19:00'da|saat yedide}.",
+    "T",
+    {
+     "cta": "BU AKŞAM 19:00"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "commodore-1230-sok-rakam",
+  "co": {
+   "n": "COMMODORE",
+   "y": "1954 – 1994",
+   "c": "#7fb2ff"
+  },
+  "slot": "ŞOK RAKAM",
+  "beats": [
+   [
+    "Commodore 64, 1982'de çıktı.",
+    "Y",
+    {
+     "v": "1982",
+     "k": "COMMODORE 64"
+    }
+   ],
+   [
+    "Tahminlere göre 12 ila 17 milyon adet arasında satıldı.",
+    "P",
+    {
+     "v": "12–17 MİLYON",
+     "k": "SATIŞ · TAHMİNİ"
+    }
+   ],
+   [
+    "Tarihin en çok satan tek bilgisayar modellerinden biri.",
+    "K",
+    {
+     "v": "EN ÇOK SATANLARDAN",
+     "k": "TEK BİLGİSAYAR MODELİ"
+    }
+   ],
+   [
+    "12 yıl sonra, 1994'te, onu yapan şirket iflas etti.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "İFLAS",
+     "k": "1994"
+    }
+   ],
+   [
+    "Bu kadar başarılı bir ürün yapan bir şirket nasıl yok olur? Kanalda.",
+    "T",
+    {
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "commodore-1600-kotu-karar",
+  "co": {
+   "n": "COMMODORE",
+   "y": "1954 – 1994",
+   "c": "#7fb2ff"
+  },
+  "slot": "KÖTÜ KARAR",
+  "beats": [
+   [
+    "Ocak 1984. Commodore 64 rekor satıyor.",
+    "Y",
+    {
+     "v": "OCAK 1984",
+     "k": "REKOR SATIŞ"
+    }
+   ],
+   [
+    "Ve tam o sırada, şirketin kurucusu Jack Tramiel, şirketin en büyük hissedarıyla tartıştıktan sonra şirketten ayrılıyor.",
+    "K",
+    {
+     "red": 1,
+     "v": "KURUCU GİDİYOR",
+     "k": "JACK TRAMIEL"
+    }
+   ],
+   [
+    "Birkaç ay sonra gidip rakip Atari'nin bilgisayar bölümünü satın alıyor.",
+    "K",
+    {
+     "v": "RAKİBE GEÇTİ",
+     "k": "ATARI'NİN BİLGİSAYAR BÖLÜMÜ"
+    }
+   ],
+   [
+    "Commodore, kendi kaptanını kaybetti.",
+    "T",
+    {
+     "v": "KAPTANSIZ",
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "commodore-2100-fragman",
+  "co": {
+   "n": "COMMODORE",
+   "y": "1954 – 1994",
+   "c": "#7fb2ff"
+  },
+  "slot": "FRAGMAN",
+  "beats": [
+   [
+    "1985. Commodore, Amiga adlı yeni bir bilgisayar tanıtıyor.",
+    "Y",
+    {
+     "v": "1985",
+     "k": "AMIGA"
+    }
+   ],
+   [
+    "Renkli grafik, çok kanallı ses, aynı anda birden fazla program.",
+    "L",
+    {
+     "i": [
+      "RENKLİ GRAFİK",
+      "ÇOK KANALLI SES",
+      "AYNI ANDA ÇOK PROGRAM"
+     ]
+    }
+   ],
+   [
+    "O dönem için bilim kurgu gibi.",
+    "K",
+    {
+     "v": "BİLİM KURGU",
+     "k": "O DÖNEM İÇİN"
+    }
+   ],
+   [
+    "Ama Commodore bu harika makineyi nasıl satacağını bilemiyor.",
+    "K",
+    {
+     "red": 1,
+     "v": "NASIL SATILIR?"
+    }
+   ],
+   [
+    "Amiga'nın hikâyesi şimdi kanalda.",
+    "T",
+    {
+     "cta": "ŞİMDİ KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "commodore-2300-tartisma",
+  "co": {
+   "n": "COMMODORE",
+   "y": "1954 – 1994",
+   "c": "#7fb2ff"
+  },
+  "slot": "TARTIŞMA",
+  "beats": [
+   [
+    "Türkiye'de 80'lerde ve 90'larda Commodore ve Amiga başka bir yerdeydi.",
+    "K",
+    {
+     "v": "80'LER · 90'LAR",
+     "k": "TÜRKİYE'DE"
+    }
+   ],
+   [
+    "Kasetten oyun yüklemek, disket değiş tokuşu, mahallede Amiga'sı olan çocuğun evi.",
+    "L",
+    {
+     "i": [
+      "KASETTEN OYUN",
+      "DİSKET TAKASI",
+      "AMIGA'LI EV"
+     ]
+    }
+   ],
+   [
+    "Senin ya da ailenin bir Commodore veya Amiga'sı var mıydı?",
+    "K",
+    {
+     "v": "SENDE VAR MIYDI?"
+    }
+   ],
+   [
+    "En sevdiğin oyun neydi? Yorumlara yaz.",
+    "T",
+    {
+     "cta": "YORUMLARA YAZ"
+    }
+   ]
+  ]
+ }
+]
