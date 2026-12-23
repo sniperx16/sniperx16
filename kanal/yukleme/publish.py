@@ -9,6 +9,7 @@ for m,tm in zip(meta.day(day),times):
     t=datetime.datetime.fromisoformat(f"{date}T{tm}:00+03:00").astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     sn={"title":m["title"],"description":m["desc"],"tags":m["tags"],"categoryId":"27","defaultLanguage":"tr","defaultAudioLanguage":"tr"}
     st={"privacyStatus":"private","publishAt":t,"selfDeclaredMadeForKids":False,"embeddable":True,"publicStatsViewable":True}
+    if key in up and os.environ.get("ONLY_NEW"): continue
     if key in up:
         s,h,b=yt.api("PUT","https://www.googleapis.com/youtube/v3/videos?part=snippet,status",{"id":up[key],"snippet":sn,"status":st})
         if s!=200: print("FAIL update",key,s,b[:300]); continue
