@@ -18,7 +18,7 @@ def api(method,url,body=None,ctype="application/json",headers={}):
 def upload(path,meta):
     import os
     size=os.path.getsize(path)
-    s,h,b=api("POST","https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",meta,"application/json; charset=UTF-8",{"X-Upload-Content-Type":"video/mp4","X-Upload-Content-Length":str(size)})
+    s,h,b=api("POST","https://youtube.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",meta,"application/json; charset=UTF-8",{"X-Upload-Content-Type":"video/mp4","X-Upload-Content-Length":str(size)})
     if s!=200: raise Exception(f"init {s} {b[:500]}")
     loc=h.get("Location") or h.get("location")
     data=open(path,"rb").read()

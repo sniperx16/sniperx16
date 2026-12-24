@@ -8,7 +8,7 @@ def post(u,d):
     try: return json.load(urllib.request.urlopen(r))
     except urllib.error.HTTPError as e: return json.load(e)
 if sys.argv[1]=="start":
-    r=post("https://oauth2.googleapis.com/device/code",{"client_id":C["id"],"scope":"https://www.googleapis.com/auth/youtube"})
+    r=post("https://oauth2.googleapis.com/device/code",{"client_id":C["id"],"scope":"https://youtube.googleapis.com/auth/youtube"})
     json.dump(r,open(D+"/device.json","w")); print(r.get("user_code"),r.get("verification_url"),r.get("error"),r.get("error_description"))
 else:
     d=json.load(open(D+"/device.json"))
