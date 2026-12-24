@@ -2,6 +2,10 @@
 import sys,json,os,datetime,yt,meta
 D=os.path.dirname(os.path.abspath(__file__)); U=D+"/uploads.json"
 up=json.load(open(U)) if os.path.exists(U) else {}
+CH="UCqgED6fX9MZE0M1SNhinWZg"  # Şirket Mezarlığı
+_s,_h,_b=yt.api("GET","https://www.googleapis.com/youtube/v3/channels?part=id&mine=true")
+_me=[i["id"] for i in json.loads(_b).get("items",[])] if _s==200 else []
+if CH not in _me: print("FAIL wrong_channel token kanalı:",_me,"beklenen:",CH); sys.exit(2)
 day=int(sys.argv[1]); date=sys.argv[2]
 times=sys.argv[3:] or ["08:30","12:30","16:00","19:00","21:00","23:00"]
 for m,tm in zip(meta.day(day),times):
