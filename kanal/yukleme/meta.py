@@ -6,6 +6,8 @@ V=json.load(open(H+"/seo.json"))
 SPEC={}
 for w in range(1,5):
     for s in json.load(open(f"{H}/specs/w{w}.json")): SPEC[s["id"]]=s
+import os.path
+TT=json.load(open(H+"/titles.json")) if os.path.exists(H+"/titles.json") else {}
 SLOTS=["0830-biliyor-muydun","1230-sok-rakam","1600-kotu-karar","1900-uzun","2100-fragman","2300-tartisma"]
 def clean(t): return re.sub(r"\{([^|}]*)\|[^}]*\}",r"\1",t).strip()
 def day(d):  # d = 1..28
@@ -27,6 +29,7 @@ def day(d):  # d = 1..28
             if len(hook)>lim: hook=hook[:lim-1].rsplit(" ",1)[0].rstrip(",.:;")+"…"
             hook=(hook.rstrip(".") if suf else hook)+suf
             title=f"{hook} #shorts"
+            if sid in TT: title=TT[sid]+" #shorts"
             body=" ".join(b[:3])
             extra={"2300-tartisma":"Sen olsan ne yapardın? Yorumlara yaz.","2100-fragman":f"{name} hikâyesinin tamamı kanalda.","1600-kotu-karar":f"{name} hikâyesinin tamamı her akşam 19:00'da Şirket Mezarlığı'nda."}.get(sl,"Tam hikâye her akşam 19:00'da Şirket Mezarlığı'nda.")
             tagname=re.sub(r"[^\wçğıöşüÇĞİÖŞÜ]","",name)
