@@ -16,3 +16,4 @@ Rakamlar ve alıntılar kaynaklı kalır. Mahkeme kararı yoksa "raporlara göre
   - Yeni başlıklar yalnızca videoda zaten söylenen bilgiyi kullanır.
 - Açıklamalar videonun ilk üç cümlesinden üretiliyor, değiştirilmedi.
 - Yayındaki ve planlanmış videolara (1–5. günler), yükleme saatlerine ve videoların kendisine dokunulmadı.
+- Kanal sahibinin kararı: uzun videolar sabit "Mezarlıkta bugün yeni bir taş var." açılışıyla kalır. Bu cümle kanalın imzasıdır ve 4. kurala istisnadır.
