@@ -1,0 +1,1919 @@
+[
+ {
+  "id": "theranos-0830-biliyor-muydun",
+  "co": {
+   "n": "THERANOS",
+   "y": "2003 – 2018",
+   "c": "#7fd1ae"
+  },
+  "slot": "BİLİYOR MUYDUN?",
+  "beats": [
+   [
+    "Theranos adı iki kelimenin birleşiminden geliyor: terapi ve teşhis.",
+    "K",
+    {
+     "v": "TERAPİ + TEŞHİS",
+     "k": "İSMİN SIRRI"
+    }
+   ],
+   [
+    "Kurucusu Elizabeth Holmes çocukken iğneden korktuğunu anlatırdı.",
+    "K",
+    {
+     "v": "İĞNE KORKUSU",
+     "k": "ELIZABETH HOLMES"
+    }
+   ],
+   [
+    "Fikri buydu: Koca bir tüp kan yerine parmaktan bir damla.",
+    "C",
+    {
+     "a": "KOCA TÜP",
+     "b": "BİR DAMLA",
+     "h": 1,
+     "v": "FİKİR"
+    }
+   ],
+   [
+    "Ve bu fikir onu dünyanın en genç kendi kendini yapmış kadın milyarderi ilan ettirdi.",
+    "K",
+    {
+     "v": "EN GENÇ MİLYARDER",
+     "k": "KENDİ KENDİNİ YAPMIŞ KADIN"
+    }
+   ],
+   [
+    "Kâğıt üzerinde.",
+    "K",
+    {
+     "red": 1,
+     "v": "KÂĞIT ÜZERİNDE"
+    }
+   ],
+   [
+    "Bu akşam {19:00'da|saat yedide}.",
+    "T",
+    {
+     "cta": "BU AKŞAM 19:00"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "theranos-1230-sok-rakam",
+  "co": {
+   "n": "THERANOS",
+   "y": "2003 – 2018",
+   "c": "#7fd1ae"
+  },
+  "slot": "ŞOK RAKAM",
+  "beats": [
+   [
+    "2014: Theranos'un değeri yaklaşık 9 milyar dolar.",
+    "P",
+    {
+     "cnt": [
+      0,
+      9,
+      0,
+      " MİLYAR $"
+     ],
+     "k": "2014 · DEĞER"
+    }
+   ],
+   [
+    "Kurucusunun kâğıt üzerindeki serveti 4,5 milyar dolar.",
+    "P",
+    {
+     "v": "4,5 MİLYAR $",
+     "k": "KURUCUNUN KÂĞIT SERVETİ"
+    }
+   ],
+   [
+    "2018: Şirket dağılıyor, değeri sıfır.",
+    "P",
+    {
+     "red": 1,
+     "cnt": [
+      9,
+      0,
+      0,
+      " $"
+     ],
+     "k": "2018 · DEĞER"
+    }
+   ],
+   [
+    "Ortada satılabilecek tek bir çalışan ürün bile yok.",
+    "K",
+    {
+     "red": 1,
+     "v": "ÇALIŞAN ÜRÜN YOK"
+    }
+   ],
+   [
+    "Dört yılda 9 milyar dolardan sıfıra.",
+    "C",
+    {
+     "a": "9 MİLYAR $",
+     "b": "0 $",
+     "h": 1,
+     "v": "DÖRT YIL"
+    }
+   ],
+   [
+    "Peki bu kadar insan nasıl kandı? Hikâyenin tamamı kanalda.",
+    "T",
+    {
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "theranos-1600-kotu-karar",
+  "co": {
+   "n": "THERANOS",
+   "y": "2003 – 2018",
+   "c": "#7fd1ae"
+  },
+  "slot": "KÖTÜ KARAR",
+  "beats": [
+   [
+    "Theranos'un yönetim kurulunda kimler vardı biliyor musun?",
+    "K",
+    {
+     "v": "YÖNETİM KURULU",
+     "k": "KİMLER VARDI?"
+    }
+   ],
+   [
+    "Eski dışişleri bakanları, eski bir savunma bakanı, emekli generaller.",
+    "L",
+    {
+     "i": [
+      "BAKANLAR",
+      "SAVUNMA BAKANI",
+      "GENERALLER"
+     ]
+    }
+   ],
+   [
+    "Çok güçlü isimler.",
+    "K",
+    {
+     "v": "GÜÇLÜ İSİMLER"
+    }
+   ],
+   [
+    "Tek bir eksikle: Aralarında kan testi konusunda uzman neredeyse kimse yoktu.",
+    "K",
+    {
+     "red": 1,
+     "v": "KAN UZMANI YOK",
+     "k": "TEK EKSİK"
+    }
+   ],
+   [
+    "Tıp şirketinin kurulunu, tıbbı bilmeyenlerle doldurdular.",
+    "C",
+    {
+     "a": "TIP ŞİRKETİ",
+     "b": "TIP BİLMEYEN KURUL",
+     "h": 1,
+     "v": "TERS KURUL"
+    }
+   ],
+   [
+    "Kimse doğru soruyu sormadı.",
+    "T",
+    {
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "theranos-2100-fragman",
+  "co": {
+   "n": "THERANOS",
+   "y": "2003 – 2018",
+   "c": "#7fd1ae"
+  },
+  "slot": "FRAGMAN",
+  "beats": [
+   [
+    "2015. Theranos'ta çalışan iki genç bir şeyin yanlış olduğunu fark ediyor.",
+    "Y",
+    {
+     "v": "2015",
+     "k": "İÇERİDE BİR ŞEY YANLIŞ"
+    }
+   ],
+   [
+    "Biri, yönetim kurulundaki eski bir bakanın torunu.",
+    "K",
+    {
+     "v": "BAKANIN TORUNU",
+     "k": "ÇALIŞANLARDAN BİRİ"
+    }
+   ],
+   [
+    "Şirketin avukatları peşlerine düşüyor.",
+    "K",
+    {
+     "red": 1,
+     "v": "AVUKATLAR PEŞİNDE"
+    }
+   ],
+   [
+    "Ama onlar konuşuyor.",
+    "K",
+    {
+     "v": "KONUŞUYORLAR"
+    }
+   ],
+   [
+    "Ve bir gazeteci, 9 milyar dolarlık şirketi tek bir haberle yerinden oynatıyor.",
+    "K",
+    {
+     "v": "TEK BİR HABER",
+     "k": "9 MİLYAR $ SARSILIYOR"
+    }
+   ],
+   [
+    "Theranos'un çöküşü şimdi kanalda.",
+    "T",
+    {
+     "cta": "ŞİMDİ KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "theranos-2300-tartisma",
+  "co": {
+   "n": "THERANOS",
+   "y": "2003 – 2018",
+   "c": "#7fd1ae"
+  },
+  "slot": "TARTIŞMA",
+  "beats": [
+   [
+    "Bir soru: Theranos çöktüğünde sence suçlu sadece kurucu muydu?",
+    "K",
+    {
+     "v": "SUÇLU KİM?",
+     "k": "BİR SORU"
+    }
+   ],
+   [
+    "Yoksa hiçbir şeyi kontrol etmeden milyonlar yatıran yatırımcılar, kapak yapan dergiler, alkışlayan medya da mı suçluydu?",
+    "L",
+    {
+     "i": [
+      "YATIRIMCILAR",
+      "DERGİLER",
+      "MEDYA"
+     ]
+    }
+   ],
+   [
+    "Ben ikincisini düşünüyorum.",
+    "C",
+    {
+     "a": "SADECE KURUCU",
+     "b": "HERKES",
+     "h": 1,
+     "v": "BENCE"
+    }
+   ],
+   [
+    "Sen ne düşünüyorsun? Yorumlara yaz.",
+    "T",
+    {
+     "cta": "YORUMLARA YAZ"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "ftx-0830-biliyor-muydun",
+  "co": {
+   "n": "FTX",
+   "y": "2019 – 2022",
+   "c": "#5fcade"
+  },
+  "slot": "BİLİYOR MUYDUN?",
+  "beats": [
+   [
+    "2022 Super Bowl'unda FTX'in bir reklamı yayınlandı.",
+    "Y",
+    {
+     "v": "2022",
+     "k": "SUPER BOWL REKLAMI"
+    }
+   ],
+   [
+    "Reklamda ünlü bir komedyen tarih boyunca tüm büyük icatlara \"Bu tutmaz\" diyordu: tekerlek, ampul, kripto.",
+    "L",
+    {
+     "i": [
+      "TEKERLEK",
+      "AMPUL",
+      "KRİPTO"
+     ]
+    }
+   ],
+   [
+    "Reklamın mesajı: \"Bu adam gibi olma, fırsatı kaçırma.\"",
+    "Q",
+    {
+     "v": "Bu adam gibi olma, fırsatı kaçırma.",
+     "k": "REKLAMIN MESAJI"
+    }
+   ],
+   [
+    "Dokuz ay sonra FTX çöktü.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "ÇÖKTÜ",
+     "k": "DOKUZ AY SONRA"
+    }
+   ],
+   [
+    "Reklamdaki adam, belki de haklı çıkan tek kişiydi.",
+    "K",
+    {
+     "v": "HAKLI ÇIKAN TEK KİŞİ",
+     "k": "REKLAMDAKİ ADAM"
+    }
+   ],
+   [
+    "Bu akşam {19:00'da|saat yedide}.",
+    "T",
+    {
+     "cta": "BU AKŞAM 19:00"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "ftx-1230-sok-rakam",
+  "co": {
+   "n": "FTX",
+   "y": "2019 – 2022",
+   "c": "#5fcade"
+  },
+  "slot": "ŞOK RAKAM",
+  "beats": [
+   [
+    "Ocak 2022: FTX'in değeri 32 milyar dolar.",
+    "P",
+    {
+     "cnt": [
+      0,
+      32,
+      0,
+      " MİLYAR $"
+     ],
+     "k": "OCAK 2022 · DEĞER"
+    }
+   ],
+   [
+    "6 Kasım 2022: Müşteriler paralarını çekmeye başlıyor.",
+    "K",
+    {
+     "v": "PARALAR ÇEKİLİYOR",
+     "k": "6 KASIM 2022"
+    }
+   ],
+   [
+    "72 saat içinde milyarlarca dolarlık çekim talebi.",
+    "P",
+    {
+     "red": 1,
+     "v": "72 SAAT",
+     "k": "MİLYARLARCA DOLARLIK ÇEKİM"
+    }
+   ],
+   [
+    "11 Kasım: İflas.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "İFLAS",
+     "k": "11 KASIM"
+    }
+   ],
+   [
+    "Bir şirketin ömrü, bir haftasonu tatilinden kısa sürede bitti.",
+    "K",
+    {
+     "v": "BİR HAFTASONU",
+     "k": "ŞİRKETİN SON ÖMRÜ"
+    }
+   ],
+   [
+    "Peki o paralar nereye gitmişti? Kanalda.",
+    "T",
+    {
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "ftx-1600-kotu-karar",
+  "co": {
+   "n": "FTX",
+   "y": "2019 – 2022",
+   "c": "#5fcade"
+  },
+  "slot": "KÖTÜ KARAR",
+  "beats": [
+   [
+    "FTX'in kardeş şirketi Alameda'nın, FTX'te özel bir ayrıcalığa sahip olduğu mahkemede ortaya kondu.",
+    "K",
+    {
+     "v": "ALAMEDA",
+     "k": "MAHKEMEDE ORTAYA KONDU"
+    }
+   ],
+   [
+    "Diğer herkesin hesabı sıfırın altına düşemezken, Alameda'nın hesabı neredeyse sınırsız eksiye gidebiliyordu.",
+    "C",
+    {
+     "a": "HERKES: SIFIR",
+     "b": "ALAMEDA: SINIRSIZ EKSİ",
+     "h": 1,
+     "v": "HESAP LİMİTİ"
+    }
+   ],
+   [
+    "Yani müşterilerin parası, bir kapıdan diğer şirkete akıyordu.",
+    "C",
+    {
+     "a": "MÜŞTERİ PARASI",
+     "b": "ALAMEDA",
+     "h": 1,
+     "v": "PARA NEREYE AKIYOR?"
+    }
+   ],
+   [
+    "Kimse görmüyordu.",
+    "K",
+    {
+     "v": "GÖRÜNMEZ"
+    }
+   ],
+   [
+    "Ta ki herkes aynı anda parasını isteyene kadar.",
+    "T",
+    {
+     "v": "HERKES AYNI ANDA",
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "ftx-2100-fragman",
+  "co": {
+   "n": "FTX",
+   "y": "2019 – 2022",
+   "c": "#5fcade"
+  },
+  "slot": "FRAGMAN",
+  "beats": [
+   [
+    "6 Kasım 2022, pazar.",
+    "Y",
+    {
+     "v": "6 KASIM 2022",
+     "k": "PAZAR"
+    }
+   ],
+   [
+    "Dünyanın en büyük kripto borsasının patronu tek bir tweet atıyor: Elimizdeki FTX koinlerini satıyoruz.",
+    "K",
+    {
+     "v": "TEK BİR TWEET",
+     "k": "EN BÜYÜK BORSANIN PATRONU"
+    }
+   ],
+   [
+    "Paniğin fitili ateşleniyor.",
+    "K",
+    {
+     "red": 1,
+     "v": "PANİK"
+    }
+   ],
+   [
+    "Müşteriler sıraya giriyor.",
+    "K",
+    {
+     "v": "SIRA"
+    }
+   ],
+   [
+    "Ve FTX'in kasası boşalıyor.",
+    "K",
+    {
+     "red": 1,
+     "v": "KASA BOŞ"
+    }
+   ],
+   [
+    "32 milyar dolarlık bir imparatorluğun 72 saati.",
+    "P",
+    {
+     "v": "72 SAAT",
+     "k": "32 MİLYAR $ İMPARATORLUK"
+    }
+   ],
+   [
+    "Şimdi kanalda.",
+    "T",
+    {
+     "cta": "ŞİMDİ KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "ftx-2300-tartisma",
+  "co": {
+   "n": "FTX",
+   "y": "2019 – 2022",
+   "c": "#5fcade"
+  },
+  "slot": "TARTIŞMA",
+  "beats": [
+   [
+    "Dürüst ol: Kripto paraya hiç para yatırdın mı?",
+    "K",
+    {
+     "v": "KRİPTO?",
+     "k": "DÜRÜST OL"
+    }
+   ],
+   [
+    "FTX gibi çöküşler senin güvenini sarstı mı, yoksa \"her yatırımda risk var\" mı diyorsun?",
+    "C",
+    {
+     "a": "GÜVEN SARSILDI",
+     "b": "HER YATIRIMDA RİSK",
+     "h": -1,
+     "v": "FTX SONRASI"
+    }
+   ],
+   [
+    "Ben şunu öğrendim: Anahtarı sende olmayan cüzdan, senin cüzdanın değildir.",
+    "Q",
+    {
+     "v": "Anahtarı sende olmayan cüzdan, senin cüzdanın değildir.",
+     "k": "BENİM KURALIM"
+    }
+   ],
+   [
+    "Senin kuralın ne? Yorumlara yaz.",
+    "T",
+    {
+     "cta": "YORUMLARA YAZ"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "enron-0830-biliyor-muydun",
+  "co": {
+   "n": "ENRON",
+   "y": "1985 – 2001",
+   "c": "#f2c14e"
+  },
+  "slot": "BİLİYOR MUYDUN?",
+  "beats": [
+   [
+    "Enron'un etik kuralları 60 sayfayı aşan bir kitapçıktı.",
+    "P",
+    {
+     "v": "60+ SAYFA",
+     "k": "ENRON ETİK KURALLARI"
+    }
+   ],
+   [
+    "Şirketin dört temel değeri vardı: Saygı, dürüstlük, iletişim ve mükemmellik.",
+    "L",
+    {
+     "i": [
+      "SAYGI",
+      "DÜRÜSTLÜK",
+      "İLETİŞİM",
+      "MÜKEMMELLİK"
+     ]
+    }
+   ],
+   [
+    "Duvarlarda asılıydı, çalışanlara dağıtılıyordu.",
+    "K",
+    {
+     "v": "DUVARLARDA"
+    }
+   ],
+   [
+    "Bugün o kitapçıklar koleksiyoncular arasında bir şaka olarak satılıyor.",
+    "K",
+    {
+     "v": "KOLEKSİYONLUK ŞAKA",
+     "k": "O KİTAPÇIKLAR BUGÜN"
+    }
+   ],
+   [
+    "Çünkü Enron, tarihin en büyük muhasebe skandallarından birinin adı oldu.",
+    "K",
+    {
+     "red": 1,
+     "v": "MUHASEBE SKANDALI",
+     "k": "TARİHİN EN BÜYÜKLERİNDEN"
+    }
+   ],
+   [
+    "Bu akşam {19:00'da|saat yedide}.",
+    "T",
+    {
+     "cta": "BU AKŞAM 19:00"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "enron-1230-sok-rakam",
+  "co": {
+   "n": "ENRON",
+   "y": "1985 – 2001",
+   "c": "#f2c14e"
+  },
+  "slot": "ŞOK RAKAM",
+  "beats": [
+   [
+    "Ağustos 2000: Enron hissesi yaklaşık 90 dolar.",
+    "P",
+    {
+     "v": "~90 $",
+     "k": "AĞUSTOS 2000 · HİSSE"
+    }
+   ],
+   [
+    "Aralık 2001: Bir doların altında.",
+    "P",
+    {
+     "red": 1,
+     "v": "<1 $",
+     "k": "ARALIK 2001"
+    }
+   ],
+   [
+    "Binlerce çalışan işini kaybetti.",
+    "K",
+    {
+     "red": 1,
+     "v": "BİNLERCE İŞSİZ"
+    }
+   ],
+   [
+    "Daha da acısı, pek çoğunun emeklilik birikimi Enron hissesindeydi.",
+    "K",
+    {
+     "red": 1,
+     "v": "EMEKLİLİK DE ENRON'DA",
+     "k": "DAHA DA ACISI"
+    }
+   ],
+   [
+    "Şirket batarken birikimleri de buhar oldu.",
+    "K",
+    {
+     "v": "BUHAR OLDU"
+    }
+   ],
+   [
+    "Üst yöneticilerin bir kısmı ise hisselerini çoktan satmıştı.",
+    "C",
+    {
+     "a": "ÇALIŞANLAR: KAYBETTİ",
+     "b": "YÖNETİCİLER: SATMIŞTI",
+     "h": 1,
+     "v": "AYNI ŞİRKET"
+    }
+   ],
+   [
+    "Kanalda.",
+    "T",
+    {
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "enron-1600-kotu-karar",
+  "co": {
+   "n": "ENRON",
+   "y": "1985 – 2001",
+   "c": "#f2c14e"
+  },
+  "slot": "KÖTÜ KARAR",
+  "beats": [
+   [
+    "Enron'un en büyük hilesi bir muhasebe yöntemiydi.",
+    "K",
+    {
+     "v": "MUHASEBE YÖNTEMİ",
+     "k": "EN BÜYÜK HİLE"
+    }
+   ],
+   [
+    "Diyelim 20 yıllık bir enerji anlaşması imzaladın.",
+    "P",
+    {
+     "v": "20 YIL",
+     "k": "BİR ENERJİ ANLAŞMASI"
+    }
+   ],
+   [
+    "Enron, bu anlaşmadan 20 yılda kazanacağını tahmin ettiği kârı hemen bugün kâr olarak yazabiliyordu.",
+    "C",
+    {
+     "a": "20 YILLIK KÂR",
+     "b": "BUGÜN",
+     "h": 1,
+     "v": "NE ZAMAN YAZILIYOR?"
+    }
+   ],
+   [
+    "Tahmin tutmasa bile.",
+    "K",
+    {
+     "red": 1,
+     "v": "TAHMİN TUTMASA BİLE"
+    }
+   ],
+   [
+    "Kâğıt üzerinde her şey parlıyordu.",
+    "K",
+    {
+     "v": "PARLIYORDU",
+     "k": "KÂĞIT ÜZERİNDE"
+    }
+   ],
+   [
+    "Gerçekte ise şirket geleceğini bugünden yiyordu.",
+    "T",
+    {
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "enron-2100-fragman",
+  "co": {
+   "n": "ENRON",
+   "y": "1985 – 2001",
+   "c": "#f2c14e"
+  },
+  "slot": "FRAGMAN",
+  "beats": [
+   [
+    "Ağustos 2001. Enron'da çalışan bir muhasebeci, şirketin başkanına bir mektup yazıyor.",
+    "Y",
+    {
+     "v": "AĞUSTOS 2001",
+     "k": "BİR MUHASEBECİ"
+    }
+   ],
+   [
+    "Mektupta şu korku var: Şirket bir muhasebe skandalları dalgasıyla çökebilir.",
+    "Q",
+    {
+     "v": "Şirket bir muhasebe skandalları dalgasıyla çökebilir.",
+     "k": "MEKTUPTAKİ KORKU"
+    }
+   ],
+   [
+    "Dört ay sonra Enron tarihin en büyük iflaslarından birini yaşıyor.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "İFLAS",
+     "k": "DÖRT AY SONRA"
+    }
+   ],
+   [
+    "O mektup hâlâ okunuyor.",
+    "K",
+    {
+     "v": "HÂLÂ OKUNUYOR",
+     "k": "O MEKTUP"
+    }
+   ],
+   [
+    "Enron'un çöküşü şimdi kanalda.",
+    "T",
+    {
+     "cta": "ŞİMDİ KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "enron-2300-tartisma",
+  "co": {
+   "n": "ENRON",
+   "y": "1985 – 2001",
+   "c": "#f2c14e"
+  },
+  "slot": "TARTIŞMA",
+  "beats": [
+   [
+    "Enron'un hesaplarını dünyanın en büyük denetim firmalarından biri onaylıyordu.",
+    "K",
+    {
+     "v": "DENETÇİ ONAYI",
+     "k": "DÜNYANIN EN BÜYÜKLERİNDEN"
+    }
+   ],
+   [
+    "Sonunda o firma da skandalın içinde çöktü.",
+    "K",
+    {
+     "red": 1,
+     "v": "DENETÇİ DE ÇÖKTÜ"
+    }
+   ],
+   [
+    "Peki sence bir şirketi kim denetlemeli? Devlet mi, bağımsız firmalar mı, yoksa gazeteciler mi?",
+    "L",
+    {
+     "i": [
+      "DEVLET",
+      "BAĞIMSIZ FİRMALAR",
+      "GAZETECİLER"
+     ]
+    }
+   ],
+   [
+    "Yorumlara yaz.",
+    "T",
+    {
+     "cta": "YORUMLARA YAZ"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "wirecard-0830-biliyor-muydun",
+  "co": {
+   "n": "WIRECARD",
+   "y": "1999 – 2020",
+   "c": "#4f8ff0"
+  },
+  "slot": "BİLİYOR MUYDUN?",
+  "beats": [
+   [
+    "2019'da İngiliz bir gazete Wirecard hakkında ciddi iddialar yayınladı.",
+    "Y",
+    {
+     "v": "2019",
+     "k": "İNGİLİZ BİR GAZETE"
+    }
+   ],
+   [
+    "Almanya'nın piyasa düzenleyicisi ne yaptı biliyor musun?",
+    "K",
+    {
+     "v": "DÜZENLEYİCİ NE YAPTI?",
+     "k": "ALMANYA"
+    }
+   ],
+   [
+    "Şirketi soruşturmak yerine Wirecard hisselerinde açığa satışı yasakladı ve gazetecilerle ilgili suç duyurusunda bulundu.",
+    "L",
+    {
+     "red": 1,
+     "i": [
+      "AÇIĞA SATIŞ YASAĞI",
+      "GAZETECİLERE SUÇ DUYURUSU"
+     ]
+    }
+   ],
+   [
+    "Bir yıl sonra gazetecilerin haklı olduğu ortaya çıktı.",
+    "K",
+    {
+     "v": "GAZETECİLER HAKLIYDI",
+     "k": "BİR YIL SONRA"
+    }
+   ],
+   [
+    "Bu akşam {19:00'da|saat yedide}.",
+    "T",
+    {
+     "cta": "BU AKŞAM 19:00"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "wirecard-1230-sok-rakam",
+  "co": {
+   "n": "WIRECARD",
+   "y": "1999 – 2020",
+   "c": "#4f8ff0"
+  },
+  "slot": "ŞOK RAKAM",
+  "beats": [
+   [
+    "Eylül 2018: Wirecard'ın piyasa değeri, Almanya'nın en büyük bankası Deutsche Bank'ı geçiyor.",
+    "C",
+    {
+     "a": "WIRECARD",
+     "b": "DEUTSCHE BANK",
+     "h": 0,
+     "v": "EYLÜL 2018",
+     "k": "PİYASA DEĞERİ"
+    }
+   ],
+   [
+    "Haziran 2020: Şirket iflas ediyor.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "İFLAS",
+     "k": "HAZİRAN 2020"
+    }
+   ],
+   [
+    "Arada kayıp olan 1,9 milyar euro.",
+    "P",
+    {
+     "red": 1,
+     "v": "1,9 MİLYAR €",
+     "k": "KAYIP"
+    }
+   ],
+   [
+    "Wirecard, Almanya'nın en büyük şirketlerinin endeksinden iflas eden ilk şirket oldu.",
+    "K",
+    {
+     "v": "BİR İLK",
+     "k": "ALMANYA'NIN EN BÜYÜKLER ENDEKSİ"
+    }
+   ],
+   [
+    "Kanalda.",
+    "T",
+    {
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "wirecard-1600-kotu-karar",
+  "co": {
+   "n": "WIRECARD",
+   "y": "1999 – 2020",
+   "c": "#4f8ff0"
+  },
+  "slot": "KÖTÜ KARAR",
+  "beats": [
+   [
+    "Wirecard'ın kârının önemli bir kısmının Dubai, Filipinler ve Singapur'daki ortak şirketlerden geldiği söyleniyordu.",
+    "L",
+    {
+     "i": [
+      "DUBAİ",
+      "FİLİPİNLER",
+      "SİNGAPUR"
+     ]
+    }
+   ],
+   [
+    "Bu işlerin parası da Filipinler'deki iki bankada, özel hesaplarda duruyordu.",
+    "K",
+    {
+     "v": "İKİ BANKA",
+     "k": "FİLİPİNLER · ÖZEL HESAPLAR"
+    }
+   ],
+   [
+    "Denetçiler yıllarca bu hesapları doğrudan bankalardan teyit etmeden onayladı.",
+    "K",
+    {
+     "red": 1,
+     "v": "TEYİT YOK",
+     "k": "DENETÇİLER YILLARCA"
+    }
+   ],
+   [
+    "Ta ki bir gün sordukları ana kadar.",
+    "T",
+    {
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "wirecard-2100-fragman",
+  "co": {
+   "n": "WIRECARD",
+   "y": "1999 – 2020",
+   "c": "#4f8ff0"
+  },
+  "slot": "FRAGMAN",
+  "beats": [
+   [
+    "Haziran 2020. Wirecard'ın CEO'su istifa ediyor ve birkaç gün sonra tutuklanıyor.",
+    "Y",
+    {
+     "v": "HAZİRAN 2020",
+     "k": "CEO İSTİFA EDİYOR"
+    }
+   ],
+   [
+    "Şirketin operasyon şefi ise ortadan kayboluyor.",
+    "K",
+    {
+     "red": 1,
+     "v": "KAYIP",
+     "k": "OPERASYON ŞEFİ"
+    }
+   ],
+   [
+    "Raporlara göre özel bir uçakla Avrupa'dan çıkıyor.",
+    "K",
+    {
+     "v": "ÖZEL UÇAK",
+     "k": "RAPORLARA GÖRE"
+    }
+   ],
+   [
+    "Bugün hâlâ aranıyor ve adı bir casusluk davasında da geçiyor.",
+    "K",
+    {
+     "v": "HÂLÂ ARANIYOR",
+     "k": "CASUSLUK DAVASINDA ADI GEÇİYOR"
+    }
+   ],
+   [
+    "Bir ödeme şirketi nasıl bir casus romanına dönüştü?",
+    "C",
+    {
+     "a": "ÖDEME ŞİRKETİ",
+     "b": "CASUS ROMANI",
+     "h": 1,
+     "v": "NASIL?"
+    }
+   ],
+   [
+    "Şimdi kanalda.",
+    "T",
+    {
+     "cta": "ŞİMDİ KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "wirecard-2300-tartisma",
+  "co": {
+   "n": "WIRECARD",
+   "y": "1999 – 2020",
+   "c": "#4f8ff0"
+  },
+  "slot": "TARTIŞMA",
+  "beats": [
+   [
+    "Bu hikâyenin kahramanları gazeteciler.",
+    "K",
+    {
+     "v": "GAZETECİLER",
+     "k": "BU HİKÂYENİN KAHRAMANLARI"
+    }
+   ],
+   [
+    "Şirket, düzenleyici kurum ve denetçiler yıllarca onlara inanmadı.",
+    "L",
+    {
+     "i": [
+      "ŞİRKET",
+      "DÜZENLEYİCİ",
+      "DENETÇİLER"
+     ]
+    }
+   ],
+   [
+    "Sence bugün bir şirketin gerçeğini öğrenmek için kime güvenmeli? Resmi kurumlara mı, gazetecilere mi, yoksa kimseye mi?",
+    "L",
+    {
+     "i": [
+      "RESMİ KURUMLAR",
+      "GAZETECİLER",
+      "KİMSE"
+     ]
+    }
+   ],
+   [
+    "Yorumlara yaz.",
+    "T",
+    {
+     "cta": "YORUMLARA YAZ"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "madoff-0830-biliyor-muydun",
+  "co": {
+   "n": "MADOFF",
+   "y": "1960 – 2008",
+   "c": "#d9d9d9"
+  },
+  "slot": "BİLİYOR MUYDUN?",
+  "beats": [
+   [
+    "Bernie Madoff, saadet zinciri kurmadan önce ne yapıyordu biliyor musun?",
+    "K",
+    {
+     "v": "ÖNCESİNDE?",
+     "k": "BERNIE MADOFF"
+    }
+   ],
+   [
+    "Nasdaq borsasının yönetim kurulu başkanlığı.",
+    "K",
+    {
+     "v": "NASDAQ BAŞKANI",
+     "k": "YÖNETİM KURULU"
+    }
+   ],
+   [
+    "Yani düzenleyicilerle masaya oturan, kuralları konuşan, Wall Street'in en güvenilir yüzlerinden biri.",
+    "K",
+    {
+     "v": "GÜVENİLİR YÜZ",
+     "k": "WALL STREET"
+    }
+   ],
+   [
+    "Tarihin en büyük finansal sahtekârlıklarından biri, işte bu kadar güvenilir bir yüzün arkasında saklanıyordu.",
+    "K",
+    {
+     "red": 1,
+     "v": "GÜVENİN ARKASINDA",
+     "k": "TARİHİN EN BÜYÜK SAHTEKÂRLIKLARINDAN"
+    }
+   ],
+   [
+    "Bu akşam {19:00'da|saat yedide}.",
+    "T",
+    {
+     "cta": "BU AKŞAM 19:00"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "madoff-1230-sok-rakam",
+  "co": {
+   "n": "MADOFF",
+   "y": "1960 – 2008",
+   "c": "#d9d9d9"
+  },
+  "slot": "ŞOK RAKAM",
+  "beats": [
+   [
+    "Madoff'un müşterilerinin hesap ekstrelerinde toplam yaklaşık 65 milyar dolar görünüyordu.",
+    "P",
+    {
+     "v": "~65 MİLYAR $",
+     "k": "EKSTRELERDE GÖRÜNEN"
+    }
+   ],
+   [
+    "Gerçekte bu paranın büyük bölümü hiç yoktu.",
+    "K",
+    {
+     "red": 1,
+     "v": "HİÇ YOKTU",
+     "k": "GERÇEKTE"
+    }
+   ],
+   [
+    "Mahkeme Madoff'a 150 yıl hapis cezası verdi.",
+    "P",
+    {
+     "red": 1,
+     "cnt": [
+      0,
+      150,
+      0,
+      " YIL"
+     ],
+     "k": "HAPİS CEZASI"
+    }
+   ],
+   [
+    "Ve işin şaşırtıcı yanı: Kurulan özel bir ekip, yıllar içinde kaybolan ana paranın büyük bölümünü geri toplamayı başardı.",
+    "K",
+    {
+     "v": "GERİ TOPLANDI",
+     "k": "ANA PARANIN BÜYÜK BÖLÜMÜ"
+    }
+   ],
+   [
+    "Nasıl mı? Kanalda.",
+    "T",
+    {
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "madoff-1600-kotu-karar",
+  "co": {
+   "n": "MADOFF",
+   "y": "1960 – 2008",
+   "c": "#d9d9d9"
+  },
+  "slot": "KÖTÜ KARAR",
+  "beats": [
+   [
+    "Harry Markopolos adında bir finans uzmanı, 2000 yılında Madoff'un getirilerini incelemeye başladı.",
+    "Y",
+    {
+     "v": "2000",
+     "k": "HARRY MARKOPOLOS"
+    }
+   ],
+   [
+    "Sonucu net: Bu rakamlar imkânsız.",
+    "K",
+    {
+     "red": 1,
+     "v": "İMKÂNSIZ",
+     "k": "SONUÇ"
+    }
+   ],
+   [
+    "Yıllarca ABD'nin piyasa düzenleyicisine defalarca başvurdu, bir raporunun başlığı neredeyse \"Dünyanın en büyük fonu bir sahtekârlık\" diyordu.",
+    "Q",
+    {
+     "v": "Dünyanın en büyük fonu bir sahtekârlık",
+     "k": "RAPORUN BAŞLIĞI (NEREDEYSE)"
+    }
+   ],
+   [
+    "Dinlenmedi.",
+    "K",
+    {
+     "red": 1,
+     "v": "DİNLENMEDİ"
+    }
+   ],
+   [
+    "Madoff sekiz yıl daha devam etti.",
+    "T",
+    {
+     "v": "+8 YIL",
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "madoff-2100-fragman",
+  "co": {
+   "n": "MADOFF",
+   "y": "1960 – 2008",
+   "c": "#d9d9d9"
+  },
+  "slot": "FRAGMAN",
+  "beats": [
+   [
+    "Aralık 2008. Madoff iki oğlunu odasına çağırıyor.",
+    "Y",
+    {
+     "v": "ARALIK 2008",
+     "k": "İKİ OĞUL"
+    }
+   ],
+   [
+    "Onlara şirketin aslında dev bir yalan olduğunu itiraf ediyor.",
+    "K",
+    {
+     "red": 1,
+     "v": "DEV BİR YALAN",
+     "k": "İTİRAF"
+    }
+   ],
+   [
+    "Oğulları ertesi gün avukatlarına gidiyor ve babalarını yetkililere bildiriyor.",
+    "K",
+    {
+     "v": "OĞULLARI BİLDİRİYOR",
+     "k": "ERTESİ GÜN"
+    }
+   ],
+   [
+    "Bir gün sonra Madoff kendi evinde tutuklanıyor.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "TUTUKLANDI",
+     "k": "BİR GÜN SONRA"
+    }
+   ],
+   [
+    "Tarihin en büyük saadet zinciri şimdi kanalda.",
+    "T",
+    {
+     "cta": "ŞİMDİ KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "madoff-2300-tartisma",
+  "co": {
+   "n": "MADOFF",
+   "y": "1960 – 2008",
+   "c": "#d9d9d9"
+  },
+  "slot": "TARTIŞMA",
+  "beats": [
+   [
+    "Biri sana gelip şunu söylese: \"Paranı bana ver, piyasa ne olursa olsun her yıl yüzde 10 kazandırırım, hiç kaybettirmem.\"",
+    "Q",
+    {
+     "v": "Her yıl yüzde 10 kazandırırım, hiç kaybettirmem.",
+     "k": "BİR TEKLİF"
+    }
+   ],
+   [
+    "Ne yaparsın?",
+    "K",
+    {
+     "v": "NE YAPARSIN?"
+    }
+   ],
+   [
+    "Bugün de benzer vaatler sosyal medyada dolaşıyor.",
+    "K",
+    {
+     "red": 1,
+     "v": "SOSYAL MEDYADA",
+     "k": "BUGÜN DE"
+    }
+   ],
+   [
+    "Senin karşına çıkan en şüpheli yatırım teklifi neydi? Yorumlara yaz.",
+    "T",
+    {
+     "cta": "YORUMLARA YAZ"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "wework-0830-biliyor-muydun",
+  "co": {
+   "n": "WEWORK",
+   "y": "2010 – 2023",
+   "c": "#ffffff"
+  },
+  "slot": "BİLİYOR MUYDUN?",
+  "beats": [
+   [
+    "WeWork'ün kurucusu \"We\" markasının haklarını kendi kontrolündeki bir şirket üzerinden tescil ettirmişti.",
+    "K",
+    {
+     "v": "\"WE\" MARKASI",
+     "k": "KURUCUNUN KONTROLÜNDE"
+    }
+   ],
+   [
+    "Sonra WeWork, kendi adını kullanabilmek için bu haklara yaklaşık 5,9 milyon dolar ödedi.",
+    "P",
+    {
+     "red": 1,
+     "v": "~5,9 MİLYON $",
+     "k": "KENDİ ADI İÇİN"
+    }
+   ],
+   [
+    "Eleştiriler yükselince para iade edildi.",
+    "K",
+    {
+     "v": "İADE",
+     "k": "ELEŞTİRİLER YÜKSELİNCE"
+    }
+   ],
+   [
+    "Ama bu hikâye, WeWork'ün nasıl yönetildiğinin küçük bir özetiydi.",
+    "K",
+    {
+     "v": "KÜÇÜK BİR ÖZET",
+     "k": "NASIL YÖNETİLDİĞİ"
+    }
+   ],
+   [
+    "Bu akşam {19:00'da|saat yedide}.",
+    "T",
+    {
+     "cta": "BU AKŞAM 19:00"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "wework-1230-sok-rakam",
+  "co": {
+   "n": "WEWORK",
+   "y": "2010 – 2023",
+   "c": "#ffffff"
+  },
+  "slot": "ŞOK RAKAM",
+  "beats": [
+   [
+    "Ocak 2019: WeWork'ün değeri yaklaşık 47 milyar dolar.",
+    "P",
+    {
+     "cnt": [
+      0,
+      47,
+      0,
+      " MİLYAR $"
+     ],
+     "k": "OCAK 2019 · DEĞER"
+    }
+   ],
+   [
+    "Eylül 2019: Halka arz iptal ediliyor, değer tahminleri 10 milyar doların altına iniyor.",
+    "P",
+    {
+     "red": 1,
+     "cnt": [
+      47,
+      10,
+      0,
+      " MİLYAR $"
+     ],
+     "k": "EYLÜL 2019 · 10 MİLYARIN ALTI"
+    }
+   ],
+   [
+    "Kasım 2023: İflas başvurusu.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "İFLAS",
+     "k": "KASIM 2023"
+    }
+   ],
+   [
+    "Bir ofis kiralama şirketinin 47 milyar dolarlık hikâyesi kanalda.",
+    "T",
+    {
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "wework-1600-kotu-karar",
+  "co": {
+   "n": "WEWORK",
+   "y": "2010 – 2023",
+   "c": "#ffffff"
+  },
+  "slot": "KÖTÜ KARAR",
+  "beats": [
+   [
+    "WeWork'ün iş modeli şuydu: Binaları {10-15|on on beş} yıllığına kirala, sonra masaları aylık olarak kirala.",
+    "C",
+    {
+     "a": "BİNAYI 10-15 YIL",
+     "b": "MASAYI AYLIK",
+     "h": -1,
+     "v": "İŞ MODELİ"
+    }
+   ],
+   [
+    "İşler iyi giderken harika.",
+    "K",
+    {
+     "v": "HARİKA",
+     "k": "İŞLER İYİ GİDERKEN"
+    }
+   ],
+   [
+    "Ama bir kriz geldiğinde müşteriler bir ayda çıkıp gidebilir.",
+    "K",
+    {
+     "red": 1,
+     "v": "BİR AYDA GİDER",
+     "k": "KRİZDE MÜŞTERİ"
+    }
+   ],
+   [
+    "WeWork ise yıllarca kira ödemeye devam etmek zorundadır.",
+    "C",
+    {
+     "a": "MÜŞTERİ: 1 AY",
+     "b": "WEWORK: YILLARCA",
+     "h": 1,
+     "v": "KİRA YÜKÜ"
+    }
+   ],
+   [
+    "Pandemi geldiğinde, bu modelin ne kadar kırılgan olduğu herkes tarafından görüldü.",
+    "T",
+    {
+     "v": "KIRILGAN",
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "wework-2100-fragman",
+  "co": {
+   "n": "WEWORK",
+   "y": "2010 – 2023",
+   "c": "#ffffff"
+  },
+  "slot": "FRAGMAN",
+  "beats": [
+   [
+    "Ağustos 2019. WeWork halka arz için belgelerini yayınlıyor.",
+    "Y",
+    {
+     "v": "AĞUSTOS 2019",
+     "k": "HALKA ARZ BELGELERİ"
+    }
+   ],
+   [
+    "Yüzlerce sayfa.",
+    "K",
+    {
+     "v": "YÜZLERCE SAYFA"
+    }
+   ],
+   [
+    "Analistler, gazeteciler, yatırımcılar okumaya başlıyor.",
+    "L",
+    {
+     "i": [
+      "ANALİSTLER",
+      "GAZETECİLER",
+      "YATIRIMCILAR"
+     ]
+    }
+   ],
+   [
+    "Zararlar, kira yükümlülükleri, kurucuyla ilgili ilişkiler.",
+    "L",
+    {
+     "red": 1,
+     "i": [
+      "ZARARLAR",
+      "KİRA YÜKÜ",
+      "KURUCU İLİŞKİLERİ"
+     ]
+    }
+   ],
+   [
+    "Birkaç hafta içinde 47 milyar dolarlık hikâye dağılıyor.",
+    "K",
+    {
+     "red": 1,
+     "v": "HİKÂYE DAĞILIYOR",
+     "k": "BİRKAÇ HAFTA"
+    }
+   ],
+   [
+    "WeWork'ün çöküşü şimdi kanalda.",
+    "T",
+    {
+     "cta": "ŞİMDİ KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "wework-2300-tartisma",
+  "co": {
+   "n": "WEWORK",
+   "y": "2010 – 2023",
+   "c": "#ffffff"
+  },
+  "slot": "TARTIŞMA",
+  "beats": [
+   [
+    "Sen hangisini seçersin: Ofiste çalışmak mı, evden çalışmak mı, yoksa kafede, ortak çalışma alanında mı?",
+    "L",
+    {
+     "i": [
+      "OFİS",
+      "EV",
+      "KAFE"
+     ]
+    }
+   ],
+   [
+    "Pandemiden sonra çalışma hayatı tamamen değişti.",
+    "K",
+    {
+     "v": "HER ŞEY DEĞİŞTİ",
+     "k": "PANDEMİDEN SONRA"
+    }
+   ],
+   [
+    "Senin için en verimli ortam hangisi? Yorumlara yaz.",
+    "T",
+    {
+     "cta": "YORUMLARA YAZ"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "fyre-0830-biliyor-muydun",
+  "co": {
+   "n": "FYRE",
+   "y": "2016 – 2017",
+   "c": "#ff8a3d"
+  },
+  "slot": "BİLİYOR MUYDUN?",
+  "beats": [
+   [
+    "Fyre Festival'in tanıtımında, ada bir zamanlar ünlü uyuşturucu baronu Pablo Escobar'ın sahip olduğu yer olarak anlatıldı.",
+    "K",
+    {
+     "v": "ESCOBAR'IN ADASI?",
+     "k": "TANITIMDA"
+    }
+   ],
+   [
+    "Adanın sahibi organizatörlerle sözleşmede bu ismin kullanılmayacağını şart koşmuştu.",
+    "K",
+    {
+     "v": "BU İSİM YASAK",
+     "k": "SÖZLEŞMEDE ŞART"
+    }
+   ],
+   [
+    "Tanıtım çıktı ve anlaşma bozuldu.",
+    "K",
+    {
+     "red": 1,
+     "stamp": 1,
+     "v": "BOZULDU",
+     "k": "ANLAŞMA"
+    }
+   ],
+   [
+    "Festivalin yeri, daha başlamadan kaybedilmişti.",
+    "K",
+    {
+     "red": 1,
+     "v": "YER YOK",
+     "k": "DAHA BAŞLAMADAN"
+    }
+   ],
+   [
+    "Bu akşam {19:00'da|saat yedide}.",
+    "T",
+    {
+     "cta": "BU AKŞAM 19:00"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "fyre-1230-sok-rakam",
+  "co": {
+   "n": "FYRE",
+   "y": "2016 – 2017",
+   "c": "#ff8a3d"
+  },
+  "slot": "ŞOK RAKAM",
+  "beats": [
+   [
+    "Fyre Festival biletleri birkaç yüz dolardan başlayıp on binlerce dolarlık paketlere kadar çıkıyordu.",
+    "C",
+    {
+     "a": "BİRKAÇ YÜZ $",
+     "b": "ON BİNLERCE $",
+     "h": 1,
+     "v": "BİLETLER"
+    }
+   ],
+   [
+    "Tanıtım için yüzlerce sosyal medya fenomeni aynı anda turuncu bir kare paylaştı.",
+    "K",
+    {
+     "v": "TURUNCU KARE",
+     "k": "YÜZLERCE FENOMEN AYNI ANDA"
+    }
+   ],
+   [
+    "Bir ünlü mankene tek bir paylaşım için yüz binlerce dolar ödendiği anlatıldı.",
+    "P",
+    {
+     "v": "YÜZ BİNLERCE $",
+     "k": "TEK PAYLAŞIM (ANLATILANA GÖRE)"
+    }
+   ],
+   [
+    "Sonuç: köpük kutuda peynirli sandviç. Kanalda.",
+    "T",
+    {
+     "v": "PEYNİRLİ SANDVİÇ",
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "fyre-1600-kotu-karar",
+  "co": {
+   "n": "FYRE",
+   "y": "2016 – 2017",
+   "c": "#ff8a3d"
+  },
+  "slot": "KÖTÜ KARAR",
+  "beats": [
+   [
+    "Fyre Festival'in ekibine birçok kişi uyarıda bulundu:",
+    "K",
+    {
+     "v": "UYARILAR",
+     "k": "BİRÇOK KİŞİDEN"
+    }
+   ],
+   [
+    "Bu kadar kısa sürede, bu altyapıyla bir adada binlerce kişilik festival yapılamaz.",
+    "K",
+    {
+     "red": 1,
+     "v": "YAPILAMAZ",
+     "k": "BU SÜREDE, BU ALTYAPIYLA"
+    }
+   ],
+   [
+    "Ertele.",
+    "K",
+    {
+     "v": "ERTELE"
+    }
+   ],
+   [
+    "Organizatörler ertelemek yerine bilet satmaya devam etti.",
+    "C",
+    {
+     "a": "ERTELE",
+     "b": "SATMAYA DEVAM",
+     "h": 1,
+     "v": "KARAR"
+    }
+   ],
+   [
+    "Konuklar uçağa bindiğinde, adada onları bekleyen şey yağmurdan ıslanmış çadırlardı.",
+    "T",
+    {
+     "v": "ISLAK ÇADIRLAR",
+     "cta": "TAM HİKÂYE KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "fyre-2100-fragman",
+  "co": {
+   "n": "FYRE",
+   "y": "2016 – 2017",
+   "c": "#ff8a3d"
+  },
+  "slot": "FRAGMAN",
+  "beats": [
+   [
+    "28 Nisan 2017. Uçaklar Bahamalar'a iniyor.",
+    "Y",
+    {
+     "v": "28 NİSAN 2017",
+     "k": "BAHAMALAR"
+    }
+   ],
+   [
+    "Konuklar lüks villa bekliyor.",
+    "C",
+    {
+     "a": "LÜKS VİLLA",
+     "b": "AFET ÇADIRI",
+     "h": 1,
+     "v": "BEKLENEN VS GERÇEK"
+    }
+   ],
+   [
+    "Karşılarına çıkan şey: afet bölgesi çadırları, kaybolan bavullar, ışıksız bir alan.",
+    "L",
+    {
+     "red": 1,
+     "i": [
+      "AFET ÇADIRLARI",
+      "KAYIP BAVULLAR",
+      "IŞIKSIZ ALAN"
+     ]
+    }
+   ],
+   [
+    "Bir konuk, yemeğinin fotoğrafını çekip paylaşıyor.",
+    "K",
+    {
+     "v": "BİR FOTOĞRAF",
+     "k": "BİR KONUK"
+    }
+   ],
+   [
+    "O fotoğraf internetin en ünlü sandviçi oluyor.",
+    "K",
+    {
+     "v": "EN ÜNLÜ SANDVİÇ",
+     "k": "İNTERNETİN"
+    }
+   ],
+   [
+    "Fyre Festival şimdi kanalda.",
+    "T",
+    {
+     "cta": "ŞİMDİ KANALDA"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "fyre-2300-tartisma",
+  "co": {
+   "n": "FYRE",
+   "y": "2016 – 2017",
+   "c": "#ff8a3d"
+  },
+  "slot": "TARTIŞMA",
+  "beats": [
+   [
+    "Bir sosyal medya fenomeninin önerdiği bir ürünü ya da etkinliği satın aldın mı?",
+    "K",
+    {
+     "v": "FENOMEN ÖNERDİ",
+     "k": "SATIN ALDIN MI?"
+    }
+   ],
+   [
+    "Sonuç nasıl oldu?",
+    "K",
+    {
+     "v": "SONUÇ?"
+    }
+   ],
+   [
+    "Bence Fyre Festival, fenomen pazarlamasının en büyük dersiydi.",
+    "K",
+    {
+     "v": "EN BÜYÜK DERS",
+     "k": "FENOMEN PAZARLAMASI"
+    }
+   ],
+   [
+    "Senin \"fenomene kandım\" hikâyen var mı? Yorumlara yaz.",
+    "T",
+    {
+     "cta": "YORUMLARA YAZ"
+    }
+   ]
+  ]
+ }
+]

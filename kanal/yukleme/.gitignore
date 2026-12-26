@@ -1,0 +1,5 @@
+client.json
+token.json
+device.json
+*.log
+__pycache__/
